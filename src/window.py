@@ -173,6 +173,7 @@ class NucleusWindow(Adw.ApplicationWindow):
     def close_element_details(self, _clicked_button=None, last_selected_element=None):
         if not last_selected_element == None:
             last_selected_element.props.active = False
+            last_selected_element.grab_focus()
 
         self.split_view.props.show_sidebar = False
         self.bottom_sheet.props.open = False
@@ -204,5 +205,11 @@ class NucleusWindow(Adw.ApplicationWindow):
     def load_chem_info(self, data) -> None:
         self.element_source_link = data['source']
         info = NucleusElementInfo(data)
+
+        if self.close_sidebar_button.props.visible == True:
+            self.close_sidebar_button.grab_focus()
+        else:
+            self.source_button.grab_focus()
+
         self.sidebar_scrolled_window.props.child = info
 
