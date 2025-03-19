@@ -65,6 +65,12 @@ entry.big-search {
   color: currentColor;
 }
 
+.suggested-action:checked,
+.suggested-action:active,
+.suggested-action.keyboard-activating {
+  background: color-mix(in oklab, var(--accent-bg-color) 75%, currentColor);
+}
+
 .suggested-action.green {
   --accent-bg-color: var(--elements-green);
 }
