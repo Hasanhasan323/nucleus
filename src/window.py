@@ -76,13 +76,13 @@ class NucleusWindow(Adw.ApplicationWindow):
 
             row_symbol_center_box.set_center_widget(row_symbol)
             row.add_prefix(row_symbol_center_box)
-            row.connect("activated", self.on_search_row_clicked, element)
 
             self.search_listbox.append(row)
 
             card = NucleusGridCard(element)
             get_category_color(card, element['category'])
             card.connect("clicked", self.on_grid_card_clicked, element)
+            row.connect("activated", self.on_search_row_clicked, card, element)
 
             self.periodic_table.attach(
                 card,
@@ -161,8 +161,10 @@ class NucleusWindow(Adw.ApplicationWindow):
         self.search_listbox.invalidate_filter()
 
 
-    def on_search_row_clicked(self, row, data):
+    def on_search_row_clicked(self, row, grid_card, data):
         self.open_element_details(data)
+        self.last_selected_element = grid_card
+        self.last_selected_element.props.active = True
 
 
     def on_bottom_sheet_open_changed(self, _x, _y):
