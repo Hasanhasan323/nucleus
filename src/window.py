@@ -163,8 +163,11 @@ class NucleusWindow(Adw.ApplicationWindow):
 
     def on_search_row_clicked(self, row, grid_card, data):
         self.open_element_details(data)
-        self.last_selected_element = grid_card
-        self.last_selected_element.props.active = True
+
+        if self.last_selected_element:
+            self.last_selected_element.props.active = False
+            self.last_selected_element = grid_card
+            self.last_selected_element.props.active = True
 
 
     def on_bottom_sheet_open_changed(self, _x, _y):
