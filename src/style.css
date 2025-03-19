@@ -19,20 +19,8 @@ entry.big-search {
   padding-bottom: 3px;
 }
 
-.period-label-rotation {
-  transform: rotate(90deg);
-}
-
 .element-card {
   padding: 12px;
-}
-
-.element-card-inactive {
-  opacity: 0.2;
-}
-
-.elements-neutral {
-  background: var(--card-bg-color);
 }
 
 .elements-green {
