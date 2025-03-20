@@ -24,7 +24,7 @@ from gi.repository import Adw, Gtk, Gio
 from .utils import get_category_color
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/element-info.ui")
+@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/element-info.ui")
 class NucleusElementInfo(Gtk.Box):
     __gtype_name__ = "NucleusElementInfo"
 

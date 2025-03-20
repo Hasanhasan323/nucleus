@@ -6,8 +6,8 @@ blueprints = custom_target('blueprints',
   input: files(
     'gtk/help-overlay.blp',
     'window.blp',
-    'grid-card.blp',
-    'element-info.blp',
+    'ui/grid-card.blp',
+    'ui/element-info.blp',
   ),
   output: '.',
   command: [find_program('blueprint-compiler'), 'batch-compile', '@OUTPUT@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
@@ -42,8 +42,8 @@ nucleus_sources = [
   '__init__.py',
   'main.py',
   'window.py',
-  'grid_card.py',
-  'element_info.py',
+  'ui/grid_card.py',
+  'ui/element_info.py',
   'utils.py',
 ]
 
