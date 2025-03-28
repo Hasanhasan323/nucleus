@@ -1,7 +1,7 @@
 {
     "id" : "io.github.lo2dev.Nucleus",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "master",
+    "runtime-version" : "48",
     "sdk" : "org.gnome.Sdk",
     "command" : "nucleus",
     "finish-args" : [
