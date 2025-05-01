@@ -20,8 +20,16 @@
 import gi, json
 import re as regex
 
-from gi.repository import Adw, Gtk, Gio
+from gi.repository import Adw, Gtk, Gio, GObject
 from .utils import get_category_color
+
+
+@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/property-row.ui")
+class NucleusPropertyRow(Adw.ActionRow):
+    __gtype_name__ = "NucleusPropertyRow"
+
+    def __init__(self, **kwargs):
+        super().__init__(**kwargs)
 
 
 @Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/element-info.ui")
@@ -35,9 +43,16 @@ class NucleusElementInfo(Gtk.Box):
     element_name = Gtk.Template.Child()
     element_property = Gtk.Template.Child()
 
+    general_props = Gtk.Template.Child()
+    physical_props = Gtk.Template.Child()
+    other_props = Gtk.Template.Child()
+
+    data = None
 
     def __init__(self, data, **kwargs):
         super().__init__(**kwargs)
+
+        self.data = data
 
         self.atomic_number.props.label = str(data['number'])
         self.element_symbol.props.label = data['symbol']
@@ -45,68 +60,67 @@ class NucleusElementInfo(Gtk.Box):
         self.element_property.props.label = data['category'].capitalize()
         get_category_color(self.element_card, data['category'], activatable=False)
 
-        properties = {
-            'General Properties': [
-                'appearance',
-                'atomic_mass',
-                'summary',
-            ],
-            '': [
-                'group',
-                'period',
-                'block'
-            ],
-            'Physical Properties': [
-                'phase',
-                'density',
-                'melt',
-                'boil',
-                'molar_heat'
-            ],
-            'Other Properties': [
-                'discovered_by',
-                'named_by',
+        general_properties = [
+            {'title':'appearance'},
+            {'title':'atomic_mass', 'unit':'u'},
+            {'title':'summary'},
+        ]
 
-            ],
-        }
+        for property in general_properties:
+            self.add_property_row(property, self.general_props)
 
-        for category in properties:
-            group = Adw.PreferencesGroup(title=category)
+        # The Kelvin sign used here is Unicode K (U+212A)
 
-            for property in properties[category]:
-                row = Adw.ActionRow(
-                    title=regex.sub(r"_", " ", property.capitalize()),
-                    subtitle=data[property] if data[property] else "-",
-                    subtitle_selectable=True,
-                    css_classes=['property'],
-                    use_markup=True
-                )
+        physical_properties = [
+            {'title':'phase', 'icon':True},
+            {'title':'density', 'unit':'g/cm<sup>3</sup>'},
+            {'title':'melt', 'new_title':'Melting point', 'unit':'K'},
+            {'title':'boil', 'new_title':'Boilling point', 'unit':'K'},
+            {'title':'molar_heat', 'new_title':'Molar heat capacity', 'unit':'J/(mol·K)'},
+        ]
 
-                if property == 'phase':
-                    if data[property] == "Gas":
-                        row.add_suffix(Gtk.Image(icon_name="gas-symbolic"))
-                    elif data[property] == "Solid":
-                        row.add_suffix(Gtk.Image(icon_name="weight-symbolic"))
-                    elif data[property] == "Liquid":
-                        row.add_suffix(Gtk.Image(icon_name="liquid-symbolic"))
-                elif property == 'appearance':
-                    row.props.subtitle = row.props.subtitle.title()
-                elif property == 'density':
-                    row.props.subtitle = f"{data[property]} g/cm<sup>3</sup>"
-                elif property == 'melt' or property == 'boil':
-                    row.props.title = f"{row.props.title}s at"
-                    if data[property] is not None:
-                        celcius = float(data[property]) - 273.15
-                        fahrenheit = (celcius * 1.8) + 32
-                        row.props.subtitle = f"{celcius:.2f} °C = {fahrenheit:.2f} °F = {data[property]} K"
-                elif property == 'atomic_mass':
-                    row.props.subtitle = f"{data[property]} u"
-                elif property == 'molar_heat':
-                    row.props.title = "Molar Heat Capacity"
-                    if data[property] is not None:
-                        row.props.subtitle = f"{data[property]} J/(mol·K)"
+        for property in physical_properties:
+            self.add_property_row(property, self.physical_props)
 
-                group.add(row)
+        other_properties = [
+            {'title':'discovered_by'},
+            {'title':'named_by'},
+        ]
 
-            self.append(group)
+        for property in other_properties:
+            self.add_property_row(property, self.other_props)
+
+
+    def add_property_row(self, property, group):
+        row = NucleusPropertyRow(
+            title=regex.sub(r"_", " ", property['title'].capitalize()),
+            subtitle=f"{self.data[property['title']]}",
+        )
+
+        if 'new_title' in property:
+            row.props.title = property['new_title']
+
+        if self.data[property['title']] == "" or self.data[property['title']] is None:
+            row.props.subtitle = "-"
+            group.add(row)
+            return
+
+        if 'unit' in property:
+            row.props.subtitle += f" {property['unit']}"
+
+            if property['unit'] == 'K':
+                row.props.subtitle = self.convert_temp(self.data[property['title']])
+
+        if 'icon' in property:
+            row.add_suffix(Gtk.Image(icon_name=f"{self.data['phase'].lower()}-symbolic"))
+
+        group.add(row)
+
+    def convert_temp(self, kelvin) -> str:
+        fahrenheit = ((kelvin - 273.15) * 1.8) + 32
+        celcius = kelvin - 273.15
+
+        return f"{kelvin} K = {fahrenheit:.2f} ℉ = {celcius:.2f} ℃"
+
+
 
