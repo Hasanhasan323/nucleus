@@ -45,6 +45,7 @@ class NucleusElementInfo(Gtk.Box):
 
     general_props = Gtk.Template.Child()
     physical_props = Gtk.Template.Child()
+    atomic_props = Gtk.Template.Child()
     other_props = Gtk.Template.Child()
 
     data = None
@@ -82,6 +83,15 @@ class NucleusElementInfo(Gtk.Box):
         for property in physical_properties:
             self.add_property_row(property, self.physical_props)
 
+        atomic_properties = [
+            {'title':'electron_configuration_semantic', 'new_title':'Electron configuration'},
+            {'title':'electron_affinity', 'unit':'kJ/mol'},
+            {'title':'electronegativity_pauling', 'new_title':'Electronegativity'},
+        ]
+
+        for property in atomic_properties:
+            self.add_property_row(property, self.atomic_props)
+
         other_properties = [
             {'title':'discovered_by'},
             {'title':'named_by'},
@@ -115,6 +125,7 @@ class NucleusElementInfo(Gtk.Box):
             row.add_suffix(Gtk.Image(icon_name=f"{self.data['phase'].lower()}-symbolic"))
 
         group.add(row)
+
 
     def convert_temp(self, kelvin) -> str:
         fahrenheit = ((kelvin - 273.15) * 1.8) + 32
