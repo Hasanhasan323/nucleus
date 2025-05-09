@@ -116,7 +116,10 @@ class NucleusElementInfo(Gtk.Box):
             return
 
         if 'unit' in property:
-            row.props.subtitle += f" {property['unit']}"
+            if self.data['phase'] == 'Gas':
+                row.props.subtitle += f" g/L"
+            else:
+                row.props.subtitle += f" {property['unit']}"
 
             if property['unit'] == 'K':
                 row.props.subtitle = self.convert_temp(self.data[property['title']])
