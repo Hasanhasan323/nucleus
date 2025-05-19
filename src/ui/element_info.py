@@ -67,11 +67,7 @@ class NucleusElementInfo(Gtk.Box):
             {'title':'summary'},
         ]
 
-        for property in general_properties:
-            self.add_property_row(property, self.general_props)
-
         # The Kelvin sign used here is Unicode K (U+212A)
-
         physical_properties = [
             {'title':'phase', 'icon':True},
             {'title':'density', 'unit':'g/cm<sup>3</sup>'},
@@ -80,22 +76,26 @@ class NucleusElementInfo(Gtk.Box):
             {'title':'molar_heat', 'new_title':'Molar heat capacity', 'unit':'J/(mol·K)'},
         ]
 
-        for property in physical_properties:
-            self.add_property_row(property, self.physical_props)
-
         atomic_properties = [
             {'title':'electron_configuration_semantic', 'new_title':'Electron configuration'},
             {'title':'electron_affinity', 'unit':'kJ/mol'},
             {'title':'electronegativity_pauling', 'new_title':'Electronegativity'},
         ]
 
-        for property in atomic_properties:
-            self.add_property_row(property, self.atomic_props)
-
         other_properties = [
             {'title':'discovered_by'},
             {'title':'named_by'},
         ]
+
+
+        for property in general_properties:
+            self.add_property_row(property, self.general_props)
+
+        for property in physical_properties:
+            self.add_property_row(property, self.physical_props)
+
+        for property in atomic_properties:
+            self.add_property_row(property, self.atomic_props)
 
         for property in other_properties:
             self.add_property_row(property, self.other_props)
