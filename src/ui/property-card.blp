@@ -1,0 +1,43 @@
+using Gtk 4.0;
+
+template $NucleusPropertyCard : Box {
+  orientation: horizontal;
+  spacing: 6;
+
+  styles [
+    "card",
+    "property-card"
+  ]
+
+  Image {
+    icon-name: bind template.icon_name;
+    icon-size: large;
+    halign: start;
+  }
+
+  Box {
+    spacing: 3;
+    orientation: vertical;
+    halign: start;
+
+    Label title {
+      label: bind template.title;
+      halign: start;
+
+      styles [
+        "dimmed"
+      ]
+    }
+
+    Label value {
+      label: bind template.value;
+      halign: start;
+      valign: end;
+      selectable: true;
+
+      styles [
+        "title-4"
+      ]
+    }
+  }
+}

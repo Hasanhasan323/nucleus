@@ -65,6 +65,30 @@ template $NucleusElementInfo : Box {
 
   Adw.PreferencesGroup general_props {
     title: _("General Properties");
+
+    Adw.WrapBox {
+      margin-top: 12;
+      line-homogeneous: true;
+      child-spacing: 6;
+      line-spacing: 6;
+      justify: fill;
+      justify-last-line: true;
+
+      $NucleusPropertyCard group_card {
+        title: _("Group");
+        icon-name: "arrow1-down-symbolic";
+      }
+
+      $NucleusPropertyCard period_card {
+        title: _("Period");
+        icon-name: "arrow1-right-symbolic";
+      }
+
+      $NucleusPropertyCard block_card {
+        title: _("Block");
+        icon-name: "box-small-outline-symbolic";
+      }
+    }
   }
 
   Adw.PreferencesGroup physical_props {

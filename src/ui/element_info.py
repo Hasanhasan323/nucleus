@@ -24,6 +24,18 @@ from gi.repository import Adw, Gtk, Gio, GObject
 from .utils import get_category_color
 
 
+@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/property-card.ui")
+class NucleusPropertyCard(Gtk.Box):
+    __gtype_name__ = "NucleusPropertyCard"
+
+    title = GObject.Property(type=str)
+    value = GObject.Property(type=str)
+    icon_name = GObject.Property(type=str)
+
+    def __init__(self, **kwargs):
+        super().__init__(**kwargs)
+
+
 @Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/property-row.ui")
 class NucleusPropertyRow(Adw.ActionRow):
     __gtype_name__ = "NucleusPropertyRow"
@@ -43,6 +55,10 @@ class NucleusElementInfo(Gtk.Box):
     element_name = Gtk.Template.Child()
     element_property = Gtk.Template.Child()
 
+    group_card = Gtk.Template.Child()
+    period_card = Gtk.Template.Child()
+    block_card = Gtk.Template.Child()
+
     general_props = Gtk.Template.Child()
     physical_props = Gtk.Template.Child()
     atomic_props = Gtk.Template.Child()
@@ -54,6 +70,10 @@ class NucleusElementInfo(Gtk.Box):
         super().__init__(**kwargs)
 
         self.data = data
+
+        self.group_card.props.value = self.data['group']
+        self.period_card.props.value = self.data['period']
+        self.block_card.props.value = self.data['block']
 
         self.atomic_number.props.label = str(data['number'])
         self.element_symbol.props.label = data['symbol']

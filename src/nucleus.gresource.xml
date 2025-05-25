@@ -5,6 +5,7 @@
     <file preprocess="xml-stripblanks">ui/grid-card.ui</file>
     <file preprocess="xml-stripblanks">ui/element-info.ui</file>
     <file preprocess="xml-stripblanks">ui/property-row.ui</file>
+    <file preprocess="xml-stripblanks">ui/property-card.ui</file>
     <file preprocess="xml-stripblanks">gtk/help-overlay.ui</file>
     <file preprocess="json-stripblanks" alias="PeriodicTableJSON.json">../data/PeriodicTableJSON.json</file>
     <file>style.css</file>
@@ -17,5 +18,8 @@
     <file preprocess="xml-stripblanks" alias="solid-symbolic.svg">../data/icons/scalable/actions/weight-symbolic.svg</file>
     <file preprocess="xml-stripblanks" alias="external-link-symbolic.svg">../data/icons/scalable/actions/external-link-symbolic.svg</file>
     <file preprocess="xml-stripblanks" alias="loupe-large-symbolic.svg">../data/icons/scalable/actions/loupe-large-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="arrow1-down-symbolic.svg">../data/icons/scalable/actions/arrow1-down-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="arrow1-right-symbolic.svg">../data/icons/scalable/actions/arrow1-right-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="box-small-outline-symbolic.svg">../data/icons/scalable/actions/box-small-outline-symbolic.svg</file>
   </gresource>
 </gresources>

@@ -19,6 +19,10 @@ entry.big-search {
   padding-bottom: 3px;
 }
 
+.property-card {
+  padding: 6px 12px;
+}
+
 .element-card {
   padding: 12px;
 }
