@@ -133,12 +133,6 @@ class NucleusWindow(Adw.ApplicationWindow):
 
         self.search_entry.connect("search-changed", self.on_search_changed)
 
-        self.close_sidebar_button.connect(
-            "clicked",
-            self.close_element_details,
-            self.last_selected_element
-        )
-
 
     @Gtk.Template.Callback()
     def launch_source(self, _button) -> None:
@@ -170,13 +164,14 @@ class NucleusWindow(Adw.ApplicationWindow):
 
     def on_bottom_sheet_open_changed(self, _x, _y):
         if self.bottom_sheet.props.open == False:
-            self.close_element_details(None, self.last_selected_element)
+            self.close_element_details()
 
 
-    def close_element_details(self, _clicked_button=None, last_selected_element=None):
-        if not last_selected_element == None:
-            last_selected_element.props.active = False
-            last_selected_element.grab_focus()
+    @Gtk.Template.Callback()
+    def close_element_details(self, _clicked_button=None):
+        if not self.last_selected_element == None:
+            self.last_selected_element.props.active = False
+            self.last_selected_element.grab_focus()
 
         self.split_view.props.show_sidebar = False
         self.bottom_sheet.props.open = False
@@ -202,7 +197,7 @@ class NucleusWindow(Adw.ApplicationWindow):
             if self.split_view.props.show_sidebar == False:
                 self.open_element_details(data)
             else:
-                self.close_element_details(self.last_selected_element)
+                self.close_element_details()
 
 
     def load_chem_info(self, data) -> None:
@@ -211,8 +206,6 @@ class NucleusWindow(Adw.ApplicationWindow):
 
         if self.close_sidebar_button.props.visible == True:
             self.close_sidebar_button.grab_focus()
-        else:
-            self.source_button.grab_focus()
 
         self.sidebar_scrolled_window.props.child = info
 

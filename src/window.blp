@@ -166,7 +166,8 @@ template $NucleusWindow: Adw.ApplicationWindow {
         [start]
         Button close_sidebar_button {
           icon-name: "sidebar-show-right-symbolic";
-          tooltip-text: _("Close Sidebar");
+          tooltip-text: _("Close Details");
+          clicked => $close_element_details();
         }
 
         [end]
