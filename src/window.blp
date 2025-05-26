@@ -172,7 +172,8 @@ template $NucleusWindow: Adw.ApplicationWindow {
         [end]
         Button source_button {
           icon-name: "external-link-symbolic";
-          tooltip-text: "Wikipedia";
+          tooltip-text: "Go to Source";
+          clicked => $launch_source();
         }
       }
 

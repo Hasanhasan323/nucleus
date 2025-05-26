@@ -19,7 +19,7 @@
 
 import gi, json
 import re as regex
-from gi.repository import Adw, Gtk, Gio
+from gi.repository import Adw, Gtk, Gio, GObject
 
 
 from .grid_card import NucleusGridCard
@@ -41,11 +41,10 @@ class NucleusWindow(Adw.ApplicationWindow):
     split_view = Gtk.Template.Child()
     sidebar_scrolled_window = Gtk.Template.Child()
     close_sidebar_button = Gtk.Template.Child()
-    source_button = Gtk.Template.Child()
     legend = Gtk.Template.Child()
 
     last_selected_element: Gtk.ToggleButton = None
-    element_source_link: str = None
+    element_source_link: str = GObject.Property(type=str)
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
@@ -123,13 +122,6 @@ class NucleusWindow(Adw.ApplicationWindow):
 
         self.bottom_sheet.connect("notify::open", self.on_bottom_sheet_open_changed)
 
-        self.source_button.connect(
-            "clicked",
-            lambda _: Gtk.UriLauncher(uri=self.element_source_link).launch(
-                self, None
-            ),
-        )
-
         self.search_listbox.set_filter_func(self.search_filter)
         self.searchbar.connect_entry(self.search_entry)
         self.searchbar.connect(
@@ -146,6 +138,11 @@ class NucleusWindow(Adw.ApplicationWindow):
             self.close_element_details,
             self.last_selected_element
         )
+
+
+    @Gtk.Template.Callback()
+    def launch_source(self, _button) -> None:
+        Gtk.UriLauncher(uri=self.props.element_source_link).launch(self, None)
 
 
     def search_filter(self, row):
@@ -209,7 +206,7 @@ class NucleusWindow(Adw.ApplicationWindow):
 
 
     def load_chem_info(self, data) -> None:
-        self.element_source_link = data['source']
+        self.props.element_source_link = data['source']
         info = NucleusElementInfo(data)
 
         if self.close_sidebar_button.props.visible == True:
