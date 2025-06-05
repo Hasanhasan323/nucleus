@@ -136,7 +136,7 @@ class NucleusElementInfo(Gtk.Box):
             return
 
         if 'unit' in property:
-            if self.data['phase'] == 'Gas':
+            if self.data['phase'] == 'Gas' and property['title'] == 'density':
                 row.props.subtitle += f" g/L"
             else:
                 row.props.subtitle += f" {property['unit']}"
