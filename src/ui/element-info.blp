@@ -97,6 +97,16 @@ template $NucleusElementInfo : Box {
 
   Adw.PreferencesGroup atomic_props {
     title: _("Atomic Properties");
+
+    Adw.ActionRow electron_shell_row {
+      title: _("Electron shell");
+      activatable: true;
+
+      [suffix]
+      Image {
+        icon-name: "go-next-symbolic";
+      }
+    }
   }
 
   Adw.PreferencesGroup other_props {

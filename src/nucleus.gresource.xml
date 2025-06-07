@@ -6,6 +6,7 @@
     <file preprocess="xml-stripblanks">ui/element-info.ui</file>
     <file preprocess="xml-stripblanks">ui/property-row.ui</file>
     <file preprocess="xml-stripblanks">ui/property-card.ui</file>
+    <file preprocess="xml-stripblanks">ui/electron-shell-dialog.ui</file>
     <file preprocess="xml-stripblanks">gtk/help-overlay.ui</file>
     <file preprocess="json-stripblanks" alias="PeriodicTableJSON.json">../data/PeriodicTableJSON.json</file>
     <file>style.css</file>

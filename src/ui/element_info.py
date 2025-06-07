@@ -64,6 +64,8 @@ class NucleusElementInfo(Gtk.Box):
     atomic_props = Gtk.Template.Child()
     other_props = Gtk.Template.Child()
 
+    electron_shell_row = Gtk.Template.Child()
+
     data = None
 
     def __init__(self, data, **kwargs):

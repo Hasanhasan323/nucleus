@@ -10,6 +10,7 @@ blueprints = custom_target('blueprints',
     'ui/element-info.blp',
     'ui/property-row.blp',
     'ui/property-card.blp',
+    'ui/electron-shell-dialog.blp',
   ),
   output: '.',
   command: [find_program('blueprint-compiler'), 'batch-compile', '@OUTPUT@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
@@ -46,6 +47,7 @@ nucleus_sources = [
   'window.py',
   'ui/grid_card.py',
   'ui/element_info.py',
+  'ui/electron_shell_dialog.py',
   'utils.py',
 ]
 

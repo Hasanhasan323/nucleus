@@ -1,0 +1,46 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $ElectronShellDialog : Adw.Dialog {
+  follows-content-size: true;
+  title: bind template.element_name;
+
+  child: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {
+      show-title: true;
+    }
+
+    ScrolledWindow {
+      propagate-natural-width: true;
+      propagate-natural-height: true;
+
+      child: Box {
+        halign: center;
+        valign: center;
+        orientation: vertical;
+        margin-bottom: 12;
+
+        DrawingArea drawing_area {
+          content-width: 350;
+          content-height: 350;
+        }
+
+        ListBox {
+          selection-mode: none;
+          margin-end: 12;
+          margin-start: 12;
+
+          Adw.ActionRow electron_pet_shell_row {
+            title: _("Electron shell");
+            subtitle-selectable: true;
+
+            styles ["property"]
+          }
+
+          styles ["boxed-list"]
+        }
+      };
+    }
+  };
+}

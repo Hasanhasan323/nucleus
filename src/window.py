@@ -24,6 +24,7 @@ from gi.repository import Adw, Gtk, Gio, GObject
 
 from .grid_card import NucleusGridCard
 from .element_info import NucleusElementInfo
+from .electron_shell_dialog import ElectronShellDialog
 from .utils import get_category_color
 
 
@@ -204,8 +205,15 @@ class NucleusWindow(Adw.ApplicationWindow):
         self.props.element_source_link = data['source']
         info = NucleusElementInfo(data)
 
+        info.electron_shell_row.connect("activated", self._present_shell_dialog, data)
+
         if self.close_sidebar_button.props.visible == True:
             self.close_sidebar_button.grab_focus()
 
         self.sidebar_scrolled_window.props.child = info
+
+
+    def _present_shell_dialog(self, _x, data) -> None:
+        dialog = ElectronShellDialog(data['name'], data['shells'])
+        dialog.present(self)
 
