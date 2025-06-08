@@ -11,6 +11,14 @@
   --elements-slate: color-mix(in oklab, var(--accent-slate), var(--window-bg-color) var(--color-mix-combination));
 }
 
+.cpk-preview {
+  border-radius: 999px;
+}
+
+.cpk-color {
+  border: 1px solid var(--window-bg-color);
+}
+
 entry.big-search {
   border-radius: 999px;
   padding-left: 12px;

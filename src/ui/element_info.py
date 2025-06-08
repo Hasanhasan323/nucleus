@@ -65,6 +65,8 @@ class NucleusElementInfo(Gtk.Box):
     other_props = Gtk.Template.Child()
 
     electron_shell_row = Gtk.Template.Child()
+    cpk_color_row = Gtk.Template.Child()
+    cpk_color_preview = Gtk.Template.Child()
 
     data = None
 
@@ -82,6 +84,19 @@ class NucleusElementInfo(Gtk.Box):
         self.element_name.props.label = data['name']
         self.element_property.props.label = data['category'].capitalize()
         get_category_color(self.element_card, data['category'], activatable=False)
+
+        if not data['cpk-hex'] is None:
+            self.cpk_color_row.props.subtitle = f"#{data['cpk-hex']}"
+            self.cpk_color_row.props.sensitive = True
+
+            css_provider = Gtk.CssProvider()
+            thing = css_provider.load_from_string(f".cpk-color {{background: #{data['cpk-hex']};}}")
+            self.cpk_color_preview.get_style_context().add_provider(
+                css_provider,
+                Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION
+            )
+            self.cpk_color_preview.add_css_class('cpk-color')
+            self.cpk_color_preview.props.visible = True
 
         general_properties = [
             {'title':'appearance'},
@@ -132,7 +147,7 @@ class NucleusElementInfo(Gtk.Box):
         if 'new_title' in property:
             row.props.title = property['new_title']
 
-        if self.data[property['title']] == "" or self.data[property['title']] is None:
+        if (self.data[property['title']] == "" or self.data[property['title']] is None):
             row.props.subtitle = "-"
             row.props.sensitive = False
             group.add(row)

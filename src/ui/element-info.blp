@@ -111,5 +111,24 @@ template $NucleusElementInfo : Box {
 
   Adw.PreferencesGroup other_props {
     title: _("Other Properties");
+
+    $NucleusPropertyRow cpk_color_row {
+      title: _("CPK Color");
+      subtitle: "-";
+      sensitive: false;
+
+      [suffix]
+      Box cpk_color_preview {
+        visible: false;
+        width-request: 20;
+        height-request: 20;
+        valign: center;
+
+        styles [
+          "card",
+          "cpk-preview"
+        ]
+      }
+    }
   }
 }
