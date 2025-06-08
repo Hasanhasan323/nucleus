@@ -18,7 +18,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 import gi, math
-import re as regex
 
 from gi.repository import Adw, Gtk, Gio, GObject
 
