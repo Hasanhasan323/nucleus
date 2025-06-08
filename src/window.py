@@ -44,7 +44,7 @@ class NucleusWindow(Adw.ApplicationWindow):
     close_sidebar_button = Gtk.Template.Child()
     legend = Gtk.Template.Child()
 
-    last_selected_element: Gtk.ToggleButton = None
+    last_selected_element: Gtk.ToggleButton = GObject.Property(type=Gtk.ToggleButton, default=None)
     element_source_link: str = GObject.Property(type=str)
 
     def __init__(self, **kwargs):
