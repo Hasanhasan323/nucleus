@@ -45,6 +45,8 @@ class NucleusWindow(Adw.ApplicationWindow):
     legend = Gtk.Template.Child()
 
     last_selected_element: Gtk.ToggleButton = GObject.Property(type=Gtk.ToggleButton, default=None)
+    current_element_name: str = GObject.Property(type=str, default=" ")
+    show_sidebar_title: bool = GObject.Property(type=bool, default=False)
     element_source_link: str = GObject.Property(type=str)
 
     def __init__(self, **kwargs):
@@ -133,6 +135,14 @@ class NucleusWindow(Adw.ApplicationWindow):
         )
 
         self.search_entry.connect("search-changed", self.on_search_changed)
+        self.sidebar_scrolled_window.props.vadjustment.connect("value-changed", self._on_vadjustment_value_changed)
+
+
+    def _on_vadjustment_value_changed(self, vadjustment) -> None:
+        if vadjustment.props.value > 120:
+            self.show_sidebar_title = True
+        else:
+            self.show_sidebar_title = False
 
 
     @Gtk.Template.Callback()
@@ -206,6 +216,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         info = NucleusElementInfo(data)
 
         info.electron_shell_row.connect("activated", self._present_shell_dialog, data)
+        self.current_element_name = data['name']
 
         if self.close_sidebar_button.props.visible == True:
             self.close_sidebar_button.grab_focus()

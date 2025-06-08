@@ -33,7 +33,7 @@ template $NucleusWindow: Adw.ApplicationWindow {
         };
 
         sidebar: Adw.NavigationPage {
-          title: _("Element");
+          title: bind template.current_element_name;
           tag: "sidebar";
 
           child: Adw.LayoutSlot {
@@ -161,7 +161,12 @@ template $NucleusWindow: Adw.ApplicationWindow {
     Adw.ToolbarView {
       [top]
       Adw.HeaderBar element_view_header {
-        show-title: false;
+        show-title: bind template.show_sidebar_title;
+        // The bottom sheet takes the main window title as that's the only parent with a title so we need this title widget
+        title-widget: Adw.WindowTitle {
+          title: bind template.current_element_name;
+        };
+
 
         [start]
         Button close_sidebar_button {
