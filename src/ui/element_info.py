@@ -134,6 +134,7 @@ class NucleusElementInfo(Gtk.Box):
 
         if self.data[property['title']] == "" or self.data[property['title']] is None:
             row.props.subtitle = "-"
+            row.props.sensitive = False
             group.add(row)
             return
 
