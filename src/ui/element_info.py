@@ -99,9 +99,9 @@ class NucleusElementInfo(Gtk.Box):
             self.cpk_color_preview.props.visible = True
 
         general_properties = [
+            {'title':'summary'},
             {'title':'appearance'},
             {'title':'atomic_mass', 'unit':'u'},
-            {'title':'summary'},
         ]
 
         for property in general_properties:
