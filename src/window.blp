@@ -108,24 +108,26 @@ template $NucleusWindow: Adw.ApplicationWindow {
           StackPage {
             name: "table-view";
 
-            child: ScrolledWindow {
-              propagate-natural-width: true;
+            child: WindowHandle  {
+              child: ScrolledWindow {
+                propagate-natural-width: true;
 
-              Box {
-                orientation: vertical;
-                spacing: 12;
-                margin-start: 14;
-                margin-end: 14;
-                margin-top: 14;
-                margin-bottom: 14;
-                valign: center;
-                halign: center;
+                Box {
+                  orientation: vertical;
+                  spacing: 12;
+                  margin-start: 14;
+                  margin-end: 14;
+                  margin-top: 14;
+                  margin-bottom: 14;
+                  valign: center;
+                  halign: center;
 
-                Grid periodic_table {
-                  column-spacing: 6;
-                  row-spacing: 6;
+                  Grid periodic_table {
+                    column-spacing: 6;
+                    row-spacing: 6;
+                  }
                 }
-              }
+              };
             };
           }
 
@@ -133,25 +135,28 @@ template $NucleusWindow: Adw.ApplicationWindow {
             name: "search-view";
             visible: bind search_button.active;
 
-            child: ScrolledWindow {
-              propagate-natural-height: true;
+            child: WindowHandle {
 
-              Adw.Clamp {
-                valign: start;
-                margin-top: 12;
-                margin-bottom: 12;
-                margin-start: 12;
-                margin-end: 12;
+              child: ScrolledWindow {
+                propagate-natural-height: true;
 
-                ListBox search_listbox {
+                Adw.Clamp {
+                  valign: start;
+                  margin-top: 12;
+                  margin-bottom: 12;
+                  margin-start: 12;
+                  margin-end: 12;
 
-                  selection-mode: none;
+                  ListBox search_listbox {
 
-                  styles [
-                    "boxed-list"
-                  ]
+                    selection-mode: none;
+
+                    styles [
+                      "boxed-list"
+                    ]
+                  }
                 }
-              }
+              };
             };
           }
         };
