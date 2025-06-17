@@ -132,7 +132,7 @@ class NucleusElementInfo(Gtk.Box):
         atomic_properties = [
             {'title':'electron_configuration_semantic', 'new_title':'Electron configuration'},
             {'title':'electron_affinity', 'unit':'kJ/mol'},
-            {'title':'electronegativity_pauling', 'new_title':'Electronegativity'},
+            {'title':'electronegativity_pauling', 'new_title':'Pauling electronegativity'},
         ]
 
         for property in atomic_properties:
