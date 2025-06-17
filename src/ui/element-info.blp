@@ -98,6 +98,33 @@ template $NucleusElementInfo : Box {
   Adw.PreferencesGroup atomic_props {
     title: _("Atomic Properties");
 
+    Adw.WrapBox {
+      margin-top: 12;
+      line-homogeneous: true;
+      child-spacing: 6;
+      line-spacing: 6;
+      justify: fill;
+      justify-last-line: true;
+
+      $NucleusPropertyCard protons_card {
+        title: _("Protons");
+        icon-name: "arrow1-down-symbolic";
+        has-icon: false;
+      }
+
+      $NucleusPropertyCard electrons_card {
+        title: _("Electrons");
+        icon-name: "arrow1-right-symbolic";
+        has-icon: false;
+      }
+
+      $NucleusPropertyCard neutrons_card {
+        title: _("Neutrons");
+        icon-name: "box-small-outline-symbolic";
+        has-icon: false;
+      }
+    }
+
     Adw.ActionRow electron_shell_row {
       title: _("Electron shell");
       activatable: true;

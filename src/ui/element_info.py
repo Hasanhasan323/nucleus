@@ -31,6 +31,7 @@ class NucleusPropertyCard(Gtk.Box):
     title = GObject.Property(type=str)
     value = GObject.Property(type=str)
     icon_name = GObject.Property(type=str)
+    has_icon = GObject.Property(type=bool, default=True)
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
@@ -59,6 +60,10 @@ class NucleusElementInfo(Gtk.Box):
     period_card = Gtk.Template.Child()
     block_card = Gtk.Template.Child()
 
+    protons_card = Gtk.Template.Child()
+    electrons_card = Gtk.Template.Child()
+    neutrons_card = Gtk.Template.Child()
+
     general_props = Gtk.Template.Child()
     physical_props = Gtk.Template.Child()
     atomic_props = Gtk.Template.Child()
@@ -78,6 +83,10 @@ class NucleusElementInfo(Gtk.Box):
         self.group_card.props.value = self.data['group']
         self.period_card.props.value = self.data['period']
         self.block_card.props.value = self.data['block']
+
+        self.protons_card.props.value = self.data['number']
+        self.electrons_card.props.value = self.data['number']
+        self.neutrons_card.props.value = round(self.data['atomic_mass'] - self.data['number'])
 
         self.atomic_number.props.label = str(data['number'])
         self.element_symbol.props.label = data['symbol']
