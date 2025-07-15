@@ -2,7 +2,7 @@ using Gtk 4.0;
 using Adw 1;
 
 template $NucleusWindow: Adw.ApplicationWindow {
-  title: _('Nucleus');
+  title: _("Nucleus");
   default-width: 1610;
   default-height: 980;
 
@@ -70,6 +70,7 @@ template $NucleusWindow: Adw.ApplicationWindow {
           [start]
           ToggleButton search_button {
             icon-name: "loupe-large-symbolic";
+            tooltip-text: _("Search Elements");
           }
 
           [end]
@@ -178,7 +179,7 @@ template $NucleusWindow: Adw.ApplicationWindow {
         [end]
         Button source_button {
           icon-name: "external-link-symbolic";
-          tooltip-text: "Go to Source";
+          tooltip-text: _("Go to Source");
           clicked => $launch_source();
         }
       }
