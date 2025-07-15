@@ -93,14 +93,14 @@ class NucleusWindow(Adw.ApplicationWindow):
 
             self.periodic_table.attach(
                 card,
-                element['xpos'],
-                element['ypos'],
+                element['wxpos'],
+                element['wypos'],
                 width=1,
                 height=1
             )
 
         #Grid numbers
-        for number in range(1, 19):
+        for number in range(1, 33):
             self.periodic_table.attach(
                 child=Gtk.Label(
                     label=number,
