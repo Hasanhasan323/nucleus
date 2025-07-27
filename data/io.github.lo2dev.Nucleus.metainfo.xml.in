@@ -29,11 +29,11 @@
 
   <screenshots>
     <screenshot type="default">
-      <image>https://codeberg.org/lo-vely/nucleus/src/branch/master/data/screenshots/1.png</image>
+      <image>https://codeberg.org/lo-vely/nucleus/raw/commit/3ab15be06cbdc5e41062b0e2e92d08ff54e67264/data/screenshots/1.png</image>
       <caption>Main page containing the periodic table and a sidebar with element properties</caption>
     </screenshot>
     <screenshot>
-      <image>https://codeberg.org/lo-vely/nucleus/src/branch/master/data/screenshots/2.png</image>
+      <image>https://codeberg.org/lo-vely/nucleus/raw/commit/3ab15be06cbdc5e41062b0e2e92d08ff54e67264/data/screenshots/2.png</image>
       <caption>Search page containing a list of elements and the sidebar with more properties</caption>
     </screenshot>
   </screenshots>
