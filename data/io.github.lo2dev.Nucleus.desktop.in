@@ -5,6 +5,6 @@ Icon=io.github.lo2dev.Nucleus
 Terminal=false
 Type=Application
 Categories=GNOME;GTK;Utility;
-Keywords=periodic;table;elements;chemestry;
+Keywords=periodic;table;elements;chemistry;
 StartupNotify=true
 DBusActivatable=true
