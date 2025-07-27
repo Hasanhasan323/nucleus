@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="nucleus">
 	<schema id="io.github.lo2dev.Nucleus" path="/io/github/lo2dev/Nucleus/">
+	  <key name="width" type="i">
+	    <default>1610</default>
+	  </key>
+	  <key name="height" type="i">
+	    <default>980</default>
+	  </key>
+    <key name="is-maximized" type="b">
+      <default>false</default>
+    </key>
 	</schema>
 </schemalist>
