@@ -1,5 +1,5 @@
 {
-    "id" : "io.github.lo2dev.Nucleus",
+    "id" : "page.codeberg.lo_vely.Nucleus",
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "48",
     "sdk" : "org.gnome.Sdk",

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="nucleus">
-	<schema id="io.github.lo2dev.Nucleus" path="/io/github/lo2dev/Nucleus/">
+	<schema id="page.codeberg.lo_vely.Nucleus" path="/page/codeberg/lo_vely/Nucleus/">
 	  <key name="width" type="i">
 	    <default>1610</default>
 	  </key>

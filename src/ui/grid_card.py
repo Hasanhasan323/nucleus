@@ -21,7 +21,7 @@ import gi, json
 from gi.repository import Gtk
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/grid-card.ui")
+@Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/ui/grid-card.ui")
 class NucleusGridCard(Gtk.ToggleButton):
     __gtype_name__ = "NucleusGridCard"
 

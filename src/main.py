@@ -31,7 +31,7 @@ class NucleusApplication(Adw.Application):
     """The main application singleton class."""
 
     def __init__(self):
-        super().__init__(application_id='io.github.lo2dev.Nucleus',
+        super().__init__(application_id='page.codeberg.lo_vely.Nucleus',
                          flags=Gio.ApplicationFlags.DEFAULT_FLAGS)
         self.create_action('quit', lambda *_: self.quit(), ['<primary>q'])
         self.create_action('about', self.on_about_action)
@@ -51,7 +51,7 @@ class NucleusApplication(Adw.Application):
 
     def on_about_action(self, *args):
         about = Adw.AboutDialog.new_from_appdata(
-            "/io/github/lo2dev/Nucleus/io.github.lo2dev.Nucleus.metainfo.xml"
+            "/page/codeberg/lo_vely/Nucleus/page.codeberg.lo_vely.Nucleus.metainfo.xml"
         )
         about.set_copyright("© 2024 Lo")
         # Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.

@@ -1,4 +1,4 @@
-application_id = 'io.github.lo2dev.Nucleus'
+application_id = 'page.codeberg.lo_vely.Nucleus'
 
 scalable_dir = 'hicolor' / 'scalable' / 'apps'
 install_data(

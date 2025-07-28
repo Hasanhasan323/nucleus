@@ -1,7 +1,7 @@
 [Desktop Entry]
 Name=Nucleus
 Exec=nucleus
-Icon=io.github.lo2dev.Nucleus
+Icon=page.codeberg.lo_vely.Nucleus
 Terminal=false
 Type=Application
 Categories=GNOME;GTK;Utility;

@@ -28,7 +28,7 @@ from .electron_shell_dialog import ElectronShellDialog
 from .utils import get_category_color
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/window.ui")
+@Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/window.ui")
 class NucleusWindow(Adw.ApplicationWindow):
     __gtype_name__ = "NucleusWindow"
 
@@ -52,13 +52,13 @@ class NucleusWindow(Adw.ApplicationWindow):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
 
-        self.settings = Gio.Settings(schema_id="io.github.lo2dev.Nucleus")
+        self.settings = Gio.Settings(schema_id="page.codeberg.lo_vely.Nucleus")
         self.settings.bind("width", self, "default-width", Gio.SettingsBindFlags.DEFAULT)
         self.settings.bind("height", self, "default-height", Gio.SettingsBindFlags.DEFAULT)
         self.settings.bind("is-maximized", self, "maximized", Gio.SettingsBindFlags.DEFAULT)
 
         data_file = Gio.resources_lookup_data(
-            "/io/github/lo2dev/Nucleus/PeriodicTableJSON.json",
+            "/page/codeberg/lo_vely/Nucleus/PeriodicTableJSON.json",
             Gio.ResourceLookupFlags.NONE,
         )
 

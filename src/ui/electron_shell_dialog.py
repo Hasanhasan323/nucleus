@@ -22,7 +22,7 @@ import gi, math
 from gi.repository import Adw, Gtk, Gio, GObject
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/electron-shell-dialog.ui")
+@Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/ui/electron-shell-dialog.ui")
 class ElectronShellDialog(Adw.Dialog):
     __gtype_name__ = "ElectronShellDialog"
 

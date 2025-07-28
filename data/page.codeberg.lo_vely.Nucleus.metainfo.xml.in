@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.lo2dev.Nucleus</id>
+  <id>page.codeberg.lo_vely.Nucleus</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
 
@@ -10,7 +10,7 @@
     <p>Nuclues gives you the ability to view the periodic table of the elements, as well as a variety of properties for each element, some with a visual representation. There is also search functionality which gives you the elements in a list for efficient viewing</p>
   </description>
 
-  <developer id="io.github.lo2dev">
+  <developer id="page.codeberg.lo_vely">
     <name trasnlate="no">Lo</name>
   </developer>
 
@@ -19,7 +19,7 @@
   <url type="bugtracker">https://codeberg.org/lo-vely/nucleus/issues</url>
 
   <translation type="gettext">nucleus</translation>
-  <launchable type="desktop-id">io.github.lo2dev.Nucleus.desktop</launchable>
+  <launchable type="desktop-id">page.codeberg.lo_vely.Nucleus.desktop</launchable>
   <content_rating type="oars-1.1" />
 
   <branding>
