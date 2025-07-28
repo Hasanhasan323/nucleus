@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/io/github/lo2dev/Nucleus">
+  <gresource prefix="/page/codeberg/lo_vely/Nucleus">
     <file preprocess="xml-stripblanks">window.ui</file>
     <file preprocess="xml-stripblanks">ui/grid-card.ui</file>
     <file preprocess="xml-stripblanks">ui/element-info.ui</file>
@@ -9,11 +9,11 @@
     <file preprocess="xml-stripblanks">ui/electron-shell-dialog.ui</file>
     <file preprocess="xml-stripblanks">gtk/help-overlay.ui</file>
     <file preprocess="json-stripblanks" alias="PeriodicTableJSON.json">../data/PeriodicTableJSON.json</file>
-    <file preprocess="xml-stripblanks" alias="io.github.lo2dev.Nucleus.metainfo.xml">../data/io.github.lo2dev.Nucleus.metainfo.xml</file>
+    <file preprocess="xml-stripblanks" alias="page.codeberg.lo_vely.Nucleus.metainfo.xml">../data/page.codeberg.lo_vely.Nucleus.metainfo.xml</file>
     <file>style.css</file>
   </gresource>
 
-  <gresource prefix="/io/github/lo2dev/Nucleus/icons/scalable/actions/">
+  <gresource prefix="/page/codeberg/lo_vely/Nucleus/icons/scalable/actions/">
     <file preprocess="xml-stripblanks" alias="info-outline-symbolic.svg">../data/icons/scalable/actions/info-outline-symbolic.svg</file>
     <file preprocess="xml-stripblanks" alias="liquid-symbolic.svg">../data/icons/scalable/actions/blur-symbolic.svg</file>
     <file preprocess="xml-stripblanks" alias="gas-symbolic.svg">../data/icons/scalable/actions/cloud-filled-symbolic.svg</file>

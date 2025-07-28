@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="data/icons/hicolor/scalable/apps/io.github.lo2dev.Nucleus.svg" width="128" height="128">
+  <img src="data/icons/hicolor/scalable/apps/page.codeberg.lo_vely.Nucleus.svg" width="128" height="128">
 
   # Nucleus
 

@@ -1,8 +1,8 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
-data/io.github.lo2dev.Nucleus.desktop.in
-data/io.github.lo2dev.Nucleus.metainfo.xml.in
-data/io.github.lo2dev.Nucleus.gschema.xml
+data/page.codeberg.lo_vely.Nucleus.desktop.in
+data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in
+data/page.codeberg.lo_vely.Nucleus.gschema.xml
 src/main.py
 src/window.py
 src/window.blp

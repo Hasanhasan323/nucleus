@@ -24,7 +24,7 @@ from gi.repository import Adw, Gtk, Gio, GObject
 from .utils import get_category_color
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/property-card.ui")
+@Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/ui/property-card.ui")
 class NucleusPropertyCard(Gtk.Box):
     __gtype_name__ = "NucleusPropertyCard"
 
@@ -37,7 +37,7 @@ class NucleusPropertyCard(Gtk.Box):
         super().__init__(**kwargs)
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/property-row.ui")
+@Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/ui/property-row.ui")
 class NucleusPropertyRow(Adw.ActionRow):
     __gtype_name__ = "NucleusPropertyRow"
 
@@ -45,7 +45,7 @@ class NucleusPropertyRow(Adw.ActionRow):
         super().__init__(**kwargs)
 
 
-@Gtk.Template(resource_path="/io/github/lo2dev/Nucleus/ui/element-info.ui")
+@Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/ui/element-info.ui")
 class NucleusElementInfo(Gtk.Box):
     __gtype_name__ = "NucleusElementInfo"
 
