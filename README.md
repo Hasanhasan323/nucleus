@@ -8,7 +8,7 @@
   <img src="data/screenshots/1.png">
 </div>
 
-# Bulding instructions
+# Building instructions
 1. Clone the repository
 2. Press play in GNOME Builder
 
