@@ -4,7 +4,16 @@
   # Nucleus
 
   Browse the chemical elements
+  
+  <img src="data/screenshots/1.png">
 </div>
+
+# Bulding instructions
+1. Clone the repository
+2. Press play in GNOME Builder
+
+# Credits
+Periodic table data JSON provided by Bowserinator at https://github.com/Bowserinator/Periodic-Table-JSON
 
 # Code of Conduct
 
