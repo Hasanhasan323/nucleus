@@ -6,3 +6,7 @@ data/page.codeberg.lo_vely.Nucleus.gschema.xml
 src/main.py
 src/window.py
 src/window.blp
+src/ui/electron-shell-dialog.blp
+src/ui/electron_shell_dialog.py
+src/ui/element-info.blp
+src/ui/element_info.py
