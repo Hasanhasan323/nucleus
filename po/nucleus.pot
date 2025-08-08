@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-07 15:45+0300\n"
+"POT-Creation-Date: 2025-08-08 16:24+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -54,7 +54,7 @@ msgid ""
 msgstr ""
 
 #. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
-#: src/main.py:58
+#: src/main.py:55
 msgid "translator-credits"
 msgstr ""
 
@@ -91,7 +91,7 @@ msgid "Atomic Mass"
 msgstr ""
 
 #: src/ui/electron-shell-dialog.blp:35 src/ui/element-info.blp:129
-msgid "Electron shell"
+msgid "Electron Shell"
 msgstr ""
 
 #: src/ui/element-info.blp:67
