@@ -121,18 +121,18 @@ class NucleusElementInfo(Gtk.Box):
         physical_properties = [
             {'title':'phase', 'icon':True},
             {'title':'density', 'unit':'g/cm<sup>3</sup>'},
-            {'title':'melt', 'new_title':'Melting point', 'unit':'K'},
-            {'title':'boil', 'new_title':'Boilling point', 'unit':'K'},
-            {'title':'molar_heat', 'new_title':'Molar heat capacity', 'unit':'J/(mol·K)'},
+            {'title':'melt', 'new_title':'Melting Point', 'unit':'K'},
+            {'title':'boil', 'new_title':'Boilling Point', 'unit':'K'},
+            {'title':'molar_heat', 'new_title':'Molar Heat Capacity', 'unit':'J/(mol·K)'},
         ]
 
         for property in physical_properties:
             self.add_property_row(property, self.physical_props)
 
         atomic_properties = [
-            {'title':'electron_configuration_semantic', 'new_title':'Electron configuration'},
+            {'title':'electron_configuration_semantic', 'new_title':'Electron Configuration'},
             {'title':'electron_affinity', 'unit':'kJ/mol'},
-            {'title':'electronegativity_pauling', 'new_title':'Pauling electronegativity'},
+            {'title':'electronegativity_pauling', 'new_title':'Pauling Electronegativity'},
         ]
 
         for property in atomic_properties:
@@ -149,7 +149,7 @@ class NucleusElementInfo(Gtk.Box):
 
     def add_property_row(self, property, group):
         row = NucleusPropertyRow(
-            title=regex.sub(r"_", " ", property['title'].capitalize()),
+            title=regex.sub(r"_", " ", property['title'].title()),
             subtitle=f"{self.data[property['title']]}",
         )
 
