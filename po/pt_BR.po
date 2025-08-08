@@ -1,0 +1,150 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nucleus package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: nucleus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-08 16:24+0300\n"
+"PO-Revision-Date: 2025-08-08 20:52-0300\n"
+"Last-Translator: John peter sa <johnppetersa@gmail.com>\n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
+msgid "Nucleus"
+msgstr "Núcleo"
+
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+msgid "periodic;table;elements;chemistry;"
+msgstr "periódico; tabela; elementos; química;"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
+msgid "Browse the chemical elements"
+msgstr "Navegue pelos elementos químicos"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
+msgid ""
+"Nuclues gives you the ability to view the periodic table of the elements, as "
+"well as a variety of properties for each element, some with a visual "
+"representation. There is also search functionality which gives you the "
+"elements in a list for efficient viewing"
+msgstr ""
+"Os nuclues oferecem a capacidade de visualizar a tabela periódica dos "
+"elementos, bem como uma variedade de propriedades para cada elemento, "
+"algumas com uma representação visual. Há também funcionalidade de pesquisa "
+"que fornece os elementos em uma lista para visualização eficiente"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
+msgid "Lo"
+msgstr "Isto"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:33
+msgid ""
+"Main page containing the periodic table and a sidebar with element properties"
+msgstr ""
+"Página principal que contém a tabela periódica e uma barra lateral com "
+"propriedades do elemento"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:37
+msgid ""
+"Search page containing a list of elements and the sidebar with more "
+"properties"
+msgstr ""
+"Página de pesquisa contendo uma lista de elementos e a barra lateral com "
+"mais propriedades"
+
+#. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
+#: src/main.py:55
+msgid "translator-credits"
+msgstr ""
+"Tradutores: john peter sa, seu\n"
+"nome <johnppetersa@gmail.com>"
+
+#: src/window.blp:73
+msgid "Search Elements"
+msgstr "Elementos de pesquisa"
+
+#: src/window.blp:79
+msgid "About Nucleus"
+msgstr "Sobre núcleo"
+
+#: src/window.blp:93
+msgid "Search elements"
+msgstr "Elementos de pesquisa"
+
+#: src/window.blp:175
+msgid "Close Details"
+msgstr "Detalhes próximos"
+
+#: src/window.blp:182
+msgid "Go to Source"
+msgstr "Vá para a fonte"
+
+#: src/window.blp:203 src/ui/element-info.blp:28
+msgid "Atomic Number"
+msgstr "Número atômico"
+
+#: src/window.blp:216
+msgid "Symbol"
+msgstr "Símbolo"
+
+#: src/window.blp:224
+msgid "Atomic Mass"
+msgstr "Massa atômica"
+
+#: src/ui/electron-shell-dialog.blp:35 src/ui/element-info.blp:129
+msgid "Electron Shell"
+msgstr "Concha de elétrons"
+
+#: src/ui/element-info.blp:67
+msgid "General Properties"
+msgstr "Propriedades gerais"
+
+#: src/ui/element-info.blp:78
+msgid "Group"
+msgstr "Grupo"
+
+#: src/ui/element-info.blp:83
+msgid "Period"
+msgstr "Período"
+
+#: src/ui/element-info.blp:88
+msgid "Block"
+msgstr "Bloquear"
+
+#: src/ui/element-info.blp:95
+msgid "Physical Properties"
+msgstr "Propriedades físicas"
+
+#: src/ui/element-info.blp:99
+msgid "Atomic Properties"
+msgstr "Propriedades atômicas"
+
+#: src/ui/element-info.blp:110
+msgid "Protons"
+msgstr "Prótons"
+
+#: src/ui/element-info.blp:116
+msgid "Electrons"
+msgstr "Elétrons"
+
+#: src/ui/element-info.blp:122
+msgid "Neutrons"
+msgstr "Nêutrons"
+
+#: src/ui/element-info.blp:140
+msgid "Other Properties"
+msgstr "Outras propriedades"
+
+#: src/ui/element-info.blp:143
+msgid "CPK Color"
+msgstr "Cor cpk"
