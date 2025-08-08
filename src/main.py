@@ -28,21 +28,18 @@ from .window import NucleusWindow
 
 
 class NucleusApplication(Adw.Application):
-    """The main application singleton class."""
-
     def __init__(self):
         super().__init__(application_id='page.codeberg.lo_vely.Nucleus',
                          flags=Gio.ApplicationFlags.DEFAULT_FLAGS)
         self.create_action('quit', lambda *_: self.quit(), ['<primary>q'])
         self.create_action('about', self.on_about_action)
+        self.create_action('search',
+            lambda *_: self.props.active_window.searchbar.set_search_mode(True),
+            ['<primary>f']
+        )
 
 
     def do_activate(self):
-        """Called when the application is activated.
-
-        We raise the application's main window, creating it if
-        necessary.
-        """
         win = self.props.active_window
         if not win:
             win = NucleusWindow(application=self)
