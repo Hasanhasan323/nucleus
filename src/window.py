@@ -33,9 +33,11 @@ class NucleusWindow(Adw.ApplicationWindow):
     __gtype_name__ = "NucleusWindow"
 
     stack = Gtk.Template.Child()
+    results_stack = Gtk.Template.Child()
     searchbar = Gtk.Template.Child()
     search_entry = Gtk.Template.Child()
     search_listbox = Gtk.Template.Child()
+    results_count = 0
 
     bottom_sheet = Gtk.Template.Child()
     periodic_table = Gtk.Template.Child()
@@ -164,11 +166,20 @@ class NucleusWindow(Adw.ApplicationWindow):
             row.props.title +  row.props.subtitle,
             regex.IGNORECASE
         )
+        if match:
+            self.results_count += 1
         return match
 
 
     def on_search_changed(self, _search_widget):
         self.search_listbox.invalidate_filter()
+
+        if self.results_count == 0:
+            self.results_stack.set_visible_child_name("no-results")
+        else:
+            self.results_stack.set_visible_child_name("results")
+
+        self.results_count = 0
 
 
     def on_search_row_clicked(self, row, grid_card, data):
