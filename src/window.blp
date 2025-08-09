@@ -136,20 +136,34 @@ template $NucleusWindow: Adw.ApplicationWindow {
             child: ScrolledWindow {
               propagate-natural-height: true;
 
-              Adw.Clamp {
-                valign: start;
-                margin-top: 12;
-                margin-bottom: 12;
-                margin-start: 12;
-                margin-end: 12;
+              Stack results_stack {
+                StackPage {
+                  name: "results";
+                  child: Adw.Clamp {
+                    valign: start;
+                    margin-top: 12;
+                    margin-bottom: 12;
+                    margin-start: 12;
+                    margin-end: 12;
 
-                ListBox search_listbox {
+                    ListBox search_listbox {
 
-                  selection-mode: none;
+                      selection-mode: none;
 
-                  styles [
-                    "boxed-list"
-                  ]
+                      styles [
+                        "boxed-list"
+                      ]
+                    }
+                  };
+                }
+
+                StackPage {
+                  name: "no-results";
+                  child: Adw.StatusPage {
+                    icon-name: "loupe-large-symbolic";
+                    title: _("Nothing found");
+                    description: _("Try another search");
+                  };
                 }
               }
             };
