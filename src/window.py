@@ -144,7 +144,11 @@ class NucleusWindow(Adw.ApplicationWindow):
         self.search_entry.connect("search-changed", self.on_search_changed)
         self.sidebar_scrolled_window.props.vadjustment.connect("value-changed", self._on_vadjustment_value_changed)
 
-        if self.props.default_width <= 445:
+        self.connect("map", self._check_window_size)
+
+
+    def _check_window_size(self, window) -> None:
+        if window.props.default_width <= 445:
             self.searchbar.set_search_mode(True)
 
 
