@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-08 16:24+0300\n"
+"POT-Creation-Date: 2025-08-11 15:49+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -58,6 +58,10 @@ msgstr ""
 msgid "translator-credits"
 msgstr ""
 
+#: src/window.py:71
+msgid "en"
+msgstr ""
+
 #: src/window.blp:73
 msgid "Search Elements"
 msgstr ""
@@ -70,23 +74,31 @@ msgstr ""
 msgid "Search elements"
 msgstr ""
 
-#: src/window.blp:175
+#: src/window.blp:164
+msgid "Nothing found"
+msgstr ""
+
+#: src/window.blp:165
+msgid "Try another search"
+msgstr ""
+
+#: src/window.blp:189
 msgid "Close Details"
 msgstr ""
 
-#: src/window.blp:182
+#: src/window.blp:196
 msgid "Go to Source"
 msgstr ""
 
-#: src/window.blp:203 src/ui/element-info.blp:28
+#: src/window.blp:217 src/ui/element-info.blp:28
 msgid "Atomic Number"
 msgstr ""
 
-#: src/window.blp:216
+#: src/window.blp:230
 msgid "Symbol"
 msgstr ""
 
-#: src/window.blp:224
+#: src/window.blp:238
 msgid "Atomic Mass"
 msgstr ""
 
