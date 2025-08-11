@@ -26,6 +26,7 @@ from .grid_card import NucleusGridCard
 from .element_info import NucleusElementInfo
 from .electron_shell_dialog import ElectronShellDialog
 from .utils import get_category_color
+from .translate_data import translate as translate_data
 
 
 @Gtk.Template(resource_path="/page/codeberg/lo_vely/Nucleus/window.ui")
@@ -66,6 +67,9 @@ class NucleusWindow(Adw.ApplicationWindow):
 
         decoded_text = data_file.unref_to_array().decode("utf-8")
         json_file = json.loads(decoded_text)
+
+        json_file = translate_data(json_file, _("en")) # Translate Database
+
 
         for element in json_file["elements"]:
             row_symbol_center_box = Gtk.CenterBox(
@@ -246,4 +250,3 @@ class NucleusWindow(Adw.ApplicationWindow):
     def _present_shell_dialog(self, _x, data) -> None:
         dialog = ElectronShellDialog(data['name'], data['shells'])
         dialog.present(self)
-
