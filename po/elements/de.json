@@ -1,8 +1,13 @@
 {
 	"Hydrogen": {
 		"name": "Wasserstoff",
-		"appearance": "Farbloses Gas",
-     	        "summary": "Hydrogen is a chemical element with chemical symbol H and atomic number 1. With an atomic weight of 1.00794 u, hydrogen is the lightest element on the periodic table. Its monatomic form (H) is the most abundant chemical substance in the Universe, constituting roughly 75% of all baryonic mass.",
+		"appearance": "Farbloses Gas",        
 		"source": "https://de.wikipedia.org/wiki/Wasserstoff"
+	},
+	"Boron": {
+		"name": "Bor"
+	},
+	"Carbon": {
+		"name": "Kohlenstoff"
 	}
 }
