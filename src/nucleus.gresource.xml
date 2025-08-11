@@ -9,6 +9,7 @@
     <file preprocess="xml-stripblanks">ui/electron-shell-dialog.ui</file>
     <file preprocess="xml-stripblanks">gtk/help-overlay.ui</file>
     <file preprocess="json-stripblanks" alias="PeriodicTableJSON.json">../data/PeriodicTableJSON.json</file>
+    <file preprocess="json-stripblanks" alias="PeriodicTableJSON_de.json">../po/elements/de.json</file>
     <file preprocess="xml-stripblanks" alias="page.codeberg.lo_vely.Nucleus.metainfo.xml">../data/page.codeberg.lo_vely.Nucleus.metainfo.xml</file>
     <file>style.css</file>
   </gresource>
