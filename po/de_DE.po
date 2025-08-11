@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-11 15:49+0200\n"
-"PO-Revision-Date: 2025-08-11 15:37+0200\n"
+"POT-Creation-Date: 2025-08-11 17:17+0200\n"
+"PO-Revision-Date: 2025-08-11 17:14+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
 msgid "periodic;table;elements;chemistry;"
-msgstr ""
+msgstr "Periodensystem;Elemente;Chemie;Atom"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
 msgid "Browse the chemical elements"
@@ -61,13 +61,41 @@ msgstr ""
 msgid "translator-credits"
 msgstr ""
 
+#: src/translate_data.py:15
+msgid "Solid"
+msgstr "Fest"
+
+#: src/translate_data.py:16
+msgid "Gas"
+msgstr "Gasförmig"
+
+#: src/translate_data.py:17
+msgid "Liquid"
+msgstr "Flüssig"
+
+#: src/translate_data.py:21
+msgid "diatomic nonmetal"
+msgstr ""
+
+#: src/translate_data.py:22
+msgid "noble gas"
+msgstr "Edelgas"
+
+#: src/translate_data.py:23
+msgid "transition metal"
+msgstr ""
+
+#: src/translate_data.py:24
+msgid "alkali metal"
+msgstr ""
+
 #: src/window.py:71
 msgid "en"
 msgstr "de"
 
 #: src/window.blp:73
 msgid "Search Elements"
-msgstr ""
+msgstr "Elemente durchsuchen"
 
 #: src/window.blp:79
 msgid "About Nucleus"
@@ -83,7 +111,7 @@ msgstr "Nichts gefunden"
 
 #: src/window.blp:165
 msgid "Try another search"
-msgstr ""
+msgstr "Versuche einen anderen Suchbegriff"
 
 #: src/window.blp:189
 msgid "Close Details"
@@ -152,3 +180,6 @@ msgstr "Andere Eigenschaften"
 #: src/ui/element-info.blp:143
 msgid "CPK Color"
 msgstr ""
+
+#~ msgid "phase"
+#~ msgstr "Aggregatzustand"
