@@ -49,6 +49,7 @@ nucleus_sources = [
   'ui/element_info.py',
   'ui/electron_shell_dialog.py',
   'utils.py',
+  'translate_data.py',
 ]
 
 install_data(nucleus_sources, install_dir: moduledir)
