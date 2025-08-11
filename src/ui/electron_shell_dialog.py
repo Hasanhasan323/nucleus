@@ -46,8 +46,7 @@ class ElectronShellDialog(Adw.Dialog):
         for idx, shell in enumerate(self.shells):
             self.electron_pet_shell_row.props.subtitle += f"{shell_letter[idx]}{str(shell)} "
 
-        if len(self.shells) <= 3:
-            self.drawing_area.set_content_height(150)
+        self.drawing_area.set_content_height(len(self.shells) * 40 + 45)
 
         style_manager = Adw.StyleManager().get_default()
         style_manager.connect("notify::dark", self._on_color_scheme_changed)
