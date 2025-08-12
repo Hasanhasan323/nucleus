@@ -59,13 +59,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         self.settings.bind("height", self, "default-height", Gio.SettingsBindFlags.DEFAULT)
         self.settings.bind("is-maximized", self, "maximized", Gio.SettingsBindFlags.DEFAULT)
 
-        data_file = Gio.resources_lookup_data(
-            "/page/codeberg/lo_vely/Nucleus/PeriodicTableJSON.json",
-            Gio.ResourceLookupFlags.NONE,
-        )
-
-        decoded_text = data_file.unref_to_array().decode("utf-8")
-        json_file = json.loads(decoded_text)
+        from .data import data as json_file # Import translatable database
 
         for element in json_file["elements"]:
             row_symbol_center_box = Gtk.CenterBox(
@@ -246,4 +240,3 @@ class NucleusWindow(Adw.ApplicationWindow):
     def _present_shell_dialog(self, _x, data) -> None:
         dialog = ElectronShellDialog(data['name'], data['shells'])
         dialog.present(self)
-
