@@ -43,6 +43,7 @@ configure_file(
 
 nucleus_sources = [
   '__init__.py',
+  'data.py',
   'main.py',
   'window.py',
   'ui/grid_card.py',
