@@ -3,6 +3,7 @@
 data/page.codeberg.lo_vely.Nucleus.desktop.in
 data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in
 data/page.codeberg.lo_vely.Nucleus.gschema.xml
+src/data.py
 src/main.py
 src/window.py
 src/window.blp
