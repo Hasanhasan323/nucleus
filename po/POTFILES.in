@@ -3,7 +3,6 @@
 data/page.codeberg.lo_vely.Nucleus.desktop.in
 data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in
 data/page.codeberg.lo_vely.Nucleus.gschema.xml
-src/data.py
 src/main.py
 src/window.py
 src/window.blp
@@ -13,5 +12,6 @@ src/ui/element-info.blp
 src/ui/element_info.py
 src/ui/grid-card.blp
 src/ui/grid_card.py
+src/periodic_table_data.py
 src/ui/property-card.blp
 src/ui/property-row.blp
