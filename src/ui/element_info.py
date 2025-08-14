@@ -19,6 +19,7 @@
 
 import gi, json
 import re as regex
+from gettext import gettext
 
 from gi.repository import Adw, Gtk, Gio, GObject
 from .utils import get_category_color
@@ -108,40 +109,39 @@ class NucleusElementInfo(Gtk.Box):
             self.cpk_color_preview.props.visible = True
 
         general_properties = [
-            {'title':'summary'},
-            {'title':'appearance'},
-            {'title':'atomic_mass', 'unit':'u'},
+            {'property_name':'summary', 'title':gettext("Summary")},
+            {'property_name':'appearance', 'title':gettext("Appearance")},
+            {'property_name':'atomic_mass', 'title':gettext("Atomic Mass"), 'unit':'u'},
+        ]
+
+        # The Kelvin sign used here is Unicode K (U+212A)
+        physical_properties = [
+            {'property_name':'phase', 'title':gettext("Phase"), 'icon':True},
+            {'property_name':'density', 'title':gettext("Density"), 'unit':'g/cm<sup>3</sup>'},
+            {'property_name':'melt', 'title':gettext("Melting Point"), 'unit':'K'},
+            {'property_name':'boil', 'title':gettext("Boilling Point"), 'unit':'K'},
+            {'property_name':'molar_heat', 'title':gettext("Molar Heat Capacity"), 'unit':'J/(mol·K)'},
+        ]
+
+        atomic_properties = [
+            {'property_name':'electron_configuration_semantic', 'title':gettext("Electron Configuration")},
+            {'property_name':'electron_affinity', 'title':gettext("Electron Affinity"), 'unit':'kJ/mol'},
+            {'property_name':'electronegativity_pauling', 'title':gettext("Pauling Electronegativity")},
+        ]
+
+        other_properties = [
+            {'property_name':'discovered_by', 'title':gettext("Discovered by")},
+            {'property_name':'named_by', 'title':gettext("Named by")},
         ]
 
         for property in general_properties:
             self.add_property_row(property, self.general_props)
 
-        # The Kelvin sign used here is Unicode K (U+212A)
-
-        physical_properties = [
-            {'title':'phase', 'icon':True},
-            {'title':'density', 'unit':'g/cm<sup>3</sup>'},
-            {'title':'melt', 'new_title':'Melting Point', 'unit':'K'},
-            {'title':'boil', 'new_title':'Boilling Point', 'unit':'K'},
-            {'title':'molar_heat', 'new_title':'Molar Heat Capacity', 'unit':'J/(mol·K)'},
-        ]
-
         for property in physical_properties:
             self.add_property_row(property, self.physical_props)
 
-        atomic_properties = [
-            {'title':'electron_configuration_semantic', 'new_title':'Electron Configuration'},
-            {'title':'electron_affinity', 'unit':'kJ/mol'},
-            {'title':'electronegativity_pauling', 'new_title':'Pauling Electronegativity'},
-        ]
-
         for property in atomic_properties:
             self.add_property_row(property, self.atomic_props)
-
-        other_properties = [
-            {'title':'discovered_by'},
-            {'title':'named_by'},
-        ]
 
         for property in other_properties:
             self.add_property_row(property, self.other_props)
@@ -149,27 +149,24 @@ class NucleusElementInfo(Gtk.Box):
 
     def add_property_row(self, property, group):
         row = NucleusPropertyRow(
-            title=regex.sub(r"_", " ", property['title'].title()),
-            subtitle=f"{self.data[property['title']]}",
+            title=property['title'],
+            subtitle=f"{self.data[property['property_name']]}",
         )
 
-        if 'new_title' in property:
-            row.props.title = property['new_title']
-
-        if (self.data[property['title']] == "" or self.data[property['title']] is None):
+        if (self.data[property['property_name']] == "" or self.data[property['property_name']] is None):
             row.props.subtitle = "-"
             row.props.sensitive = False
             group.add(row)
             return
 
         if 'unit' in property:
-            if self.data['phase'] == 'Gas' and property['title'] == 'density':
+            if self.data['phase'] == 'Gas' and property['property_name'] == 'density':
                 row.props.subtitle += f" g/L"
             else:
                 row.props.subtitle += f" {property['unit']}"
 
             if property['unit'] == 'K':
-                row.props.subtitle = self.convert_temp(self.data[property['title']])
+                row.props.subtitle = self.convert_temp(self.data[property['property_name']])
 
         if 'icon' in property:
             row.add_suffix(Gtk.Image(icon_name=f"{self.data['phase'].lower()}-symbolic"))
