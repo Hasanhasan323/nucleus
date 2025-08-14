@@ -12,5 +12,6 @@ src/ui/element-info.blp
 src/ui/element_info.py
 src/ui/grid-card.blp
 src/ui/grid_card.py
+src/periodic_table_data.py
 src/ui/property-card.blp
 src/ui/property-row.blp
