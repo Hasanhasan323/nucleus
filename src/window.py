@@ -59,7 +59,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         self.settings.bind("height", self, "default-height", Gio.SettingsBindFlags.DEFAULT)
         self.settings.bind("is-maximized", self, "maximized", Gio.SettingsBindFlags.DEFAULT)
 
-        from .data import data as json_file # Import translatable database
+        from .periodic_table_data import data as json_file # Import translatable database
 
         for element in json_file["elements"]:
             row_symbol_center_box = Gtk.CenterBox(
