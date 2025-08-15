@@ -19,8 +19,6 @@
 
 import gi, json
 import re as regex
-from gettext import gettext
-
 from gi.repository import Adw, Gtk, Gio, GObject
 from .utils import get_category_color
 
@@ -109,29 +107,29 @@ class NucleusElementInfo(Gtk.Box):
             self.cpk_color_preview.props.visible = True
 
         general_properties = [
-            {'property_name':'summary', 'title':gettext("Summary")},
-            {'property_name':'appearance', 'title':gettext("Appearance")},
-            {'property_name':'atomic_mass', 'title':gettext("Atomic Mass"), 'unit':'u'},
+            {'property_name':'summary', 'title':_("Summary")},
+            {'property_name':'appearance', 'title':_("Appearance")},
+            {'property_name':'atomic_mass', 'title':_("Atomic Mass"), 'unit':'u'},
         ]
 
         # The Kelvin sign used here is Unicode K (U+212A)
         physical_properties = [
-            {'property_name':'phase', 'title':gettext("Phase"), 'icon':True},
-            {'property_name':'density', 'title':gettext("Density"), 'unit':'g/cm<sup>3</sup>'},
-            {'property_name':'melt', 'title':gettext("Melting Point"), 'unit':'K'},
-            {'property_name':'boil', 'title':gettext("Boilling Point"), 'unit':'K'},
-            {'property_name':'molar_heat', 'title':gettext("Molar Heat Capacity"), 'unit':'J/(mol·K)'},
+            {'property_name':'phase', 'title':_("Phase"), 'icon':True},
+            {'property_name':'density', 'title':_("Density"), 'unit':'g/cm<sup>3</sup>'},
+            {'property_name':'melt', 'title':_("Melting Point"), 'unit':'K'},
+            {'property_name':'boil', 'title':_("Boilling Point"), 'unit':'K'},
+            {'property_name':'molar_heat', 'title':_("Molar Heat Capacity"), 'unit':'J/(mol·K)'},
         ]
 
         atomic_properties = [
-            {'property_name':'electron_configuration_semantic', 'title':gettext("Electron Configuration")},
-            {'property_name':'electron_affinity', 'title':gettext("Electron Affinity"), 'unit':'kJ/mol'},
-            {'property_name':'electronegativity_pauling', 'title':gettext("Pauling Electronegativity")},
+            {'property_name':'electron_configuration_semantic', 'title':_("Electron Configuration")},
+            {'property_name':'electron_affinity', 'title':_("Electron Affinity"), 'unit':'kJ/mol'},
+            {'property_name':'electronegativity_pauling', 'title':_("Pauling Electronegativity")},
         ]
 
         other_properties = [
-            {'property_name':'discovered_by', 'title':gettext("Discovered by")},
-            {'property_name':'named_by', 'title':gettext("Named by")},
+            {'property_name':'discovered_by', 'title':_("Discovered by")},
+            {'property_name':'named_by', 'title':_("Named by")},
         ]
 
         for property in general_properties:
@@ -179,6 +177,5 @@ class NucleusElementInfo(Gtk.Box):
         celcius = kelvin - 273.15
 
         return f"{kelvin} K = {fahrenheit:.2f} ℉ = {celcius:.2f} ℃"
-
 
 
