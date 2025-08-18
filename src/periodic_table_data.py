@@ -4968,7 +4968,12 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Ames_Process_uranium_biscuit.jpg",
                 "attribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "radioactivity": {
+                "half-life": 24550,
+                "unit": "years",
+                "isotope": 234
+            }
         },
         {
             "name": _("Neptunium"),
