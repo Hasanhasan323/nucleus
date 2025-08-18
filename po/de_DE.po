@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-18 16:03+0200\n"
-"PO-Revision-Date: 2025-08-14 20:55+0200\n"
+"PO-Revision-Date: 2025-08-18 16:06+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -71,7 +71,7 @@ msgstr "Über Nucleus"
 
 #: src/window.blp:93
 msgid "Search elements"
-msgstr ""
+msgstr "Elemente durchsuchen"
 
 #: src/window.blp:164
 msgid "Nothing found"
@@ -179,7 +179,7 @@ msgstr ""
 
 #: src/ui/element_info.py:124
 msgid "Half-life"
-msgstr ""
+msgstr "Halbwertszeit"
 
 #: src/ui/element_info.py:127
 msgid "Electron Configuration"
@@ -2064,7 +2064,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:4973
 msgid "years"
-msgstr ""
+msgstr "Jahre"
 
 #: src/periodic_table_data.py:4977
 msgid "Neptunium"
@@ -2517,7 +2517,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6176
 msgid "Oganesson"
-msgstr ""
+msgstr "Oganesson"
 
 #: src/periodic_table_data.py:6180
 msgid "unknown, predicted to be noble gas"
