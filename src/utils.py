@@ -22,26 +22,25 @@ from gi.repository import Gtk
 def get_category_color(card, category: str, activatable: bool = True):
     color: str = ""
 
-    if category == 'diatomic nonmetal' or category == 'polyatomic nonmetal':
+    if category == _('diatomic nonmetal') or category == _('polyatomic nonmetal'):
         color = "green"
 
-    match category:
-        case 'alkali metal':
-            color = "red"
-        case 'transition metal':
-            color = "blue"
-        case 'noble gas':
-            color = "orange"
-        case 'metalloid':
-            color = "yellow"
-        case 'alkaline earth metal':
-            color = "purple"
-        case 'lanthanide':
-            color = "teal"
-        case 'post-transition metal':
-            color = "pink"
-        case 'actinide':
-            color = "slate"
+    if category == _('alkali metal'):
+        color = "red"
+    elif category == _('transition metal'):
+        color = "blue"
+    elif category == _('noble gas'):
+        color = "orange"
+    elif category == _('metalloid'):
+        color = "yellow"
+    elif category == _('alkaline earth metal'):
+        color = "purple"
+    elif category == _('lanthanide'):
+        color = "teal"
+    elif category == _('post-transition metal'):
+        color = "pink"
+    elif category == _('actinide'):
+        color = "slate"
 
     if not color == "":
         if activatable:
