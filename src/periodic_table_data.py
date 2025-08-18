@@ -4969,11 +4969,9 @@ data = {
                 "attribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
             },
             "block": "f",
-            "radioactivity": {
-                "half-life": 24550,
-                "unit": "years",
-                "isotope": 234
-            }
+            "half-life": 24550,
+            "half-life:unit": _("years"),
+            "half-life:isotope": 234,
         },
         {
             "name": _("Neptunium"),

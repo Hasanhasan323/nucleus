@@ -118,8 +118,10 @@ class NucleusElementInfo(Gtk.Box):
             {'property_name':'density', 'title':_("Density"), 'unit':'g/cm<sup>3</sup>'},
             {'property_name':'melt', 'title':_("Melting Point"), 'unit':'K'},
             {'property_name':'boil', 'title':_("Boilling Point"), 'unit':'K'},
-            {'property_name':'molar_heat', 'title':_("Molar Heat Capacity"), 'unit':'J/(mol·K)'},
+            {'property_name':'molar_heat', 'title':_("Molar Heat Capacity"), 'unit':'J/(mol·K)'}
         ]
+        if "half-life" in self.data:
+            physical_properties.append({'property_name':'half-life', 'title': _("Half-life") + f" ({self.data['symbol']}-{self.data['half-life:isotope']})", 'unit': self.data['half-life:unit']})
 
         atomic_properties = [
             {'property_name':'electron_configuration_semantic', 'title':_("Electron Configuration")},
