@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-14 20:49+0300\n"
+"POT-Creation-Date: 2025-08-15 13:20+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Symbol"
 msgstr ""
 
-#: src/window.blp:238 src/ui/element_info.py:114
+#: src/window.blp:238 src/ui/element_info.py:112
 msgid "Atomic Mass"
 msgstr ""
 
@@ -146,51 +146,51 @@ msgstr ""
 msgid "CPK Color"
 msgstr ""
 
-#: src/ui/element_info.py:112
+#: src/ui/element_info.py:110
 msgid "Summary"
 msgstr ""
 
-#: src/ui/element_info.py:113
+#: src/ui/element_info.py:111
 msgid "Appearance"
 msgstr ""
 
-#: src/ui/element_info.py:119
+#: src/ui/element_info.py:117
 msgid "Phase"
 msgstr ""
 
-#: src/ui/element_info.py:120
+#: src/ui/element_info.py:118
 msgid "Density"
 msgstr ""
 
-#: src/ui/element_info.py:121
+#: src/ui/element_info.py:119
 msgid "Melting Point"
 msgstr ""
 
-#: src/ui/element_info.py:122
+#: src/ui/element_info.py:120
 msgid "Boilling Point"
 msgstr ""
 
-#: src/ui/element_info.py:123
+#: src/ui/element_info.py:121
 msgid "Molar Heat Capacity"
 msgstr ""
 
-#: src/ui/element_info.py:127
+#: src/ui/element_info.py:125
 msgid "Electron Configuration"
 msgstr ""
 
-#: src/ui/element_info.py:128
+#: src/ui/element_info.py:126
 msgid "Electron Affinity"
 msgstr ""
 
-#: src/ui/element_info.py:129
+#: src/ui/element_info.py:127
 msgid "Pauling Electronegativity"
 msgstr ""
 
-#: src/ui/element_info.py:133
+#: src/ui/element_info.py:131
 msgid "Discovered by"
 msgstr ""
 
-#: src/ui/element_info.py:134
+#: src/ui/element_info.py:132
 msgid "Named by"
 msgstr ""
 
