@@ -49,3 +49,60 @@ def get_category_color(card, category: str, activatable: bool = True):
         else:
             card.add_css_class(f"elements-{color}")
 
+def toSubscripted(text):
+    new = ""
+    for char in text:
+        match char:
+            case 1:
+                new += "₁"
+            case 2:
+                new += "₂"
+            case 3:
+                new += "₃"
+            case 4:
+                new += "₄"
+            case 5:
+                new += "₅"
+            case 6:
+                new += "₆"
+            case 7:
+                new += "₇"
+            case 8:
+                new += "₈"
+            case 9:
+                new += "₉"
+            case 0:
+                new += "₀"
+            case _:
+                new += char
+    return new
+
+
+def toSuperscripted(text):
+    new = ""
+    for char in text:
+        match char:
+            case 1:
+                new += "¹"
+            case 2:
+                new += "₂"
+            case 3:
+                new += "₃"
+            case 4:
+                new += "⁴"
+            case 5:
+                new += "⁵"
+            case 6:
+                new += "⁶"
+            case 7:
+                new += "⁷"
+            case 8:
+                new += "⁸"
+            case 9:
+                new += "⁹"
+            case 0:
+                new += "⁰"
+            case _:
+                new += char
+    return new
+
