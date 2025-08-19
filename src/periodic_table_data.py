@@ -2505,7 +2505,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Technetium-sample-cropped.jpg",
                 "attribution": "GFDL, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 211100,
+            "half-life:isotope": 99
         },
         {
             "name": _("Ruthenium"),
@@ -4572,7 +4574,10 @@ data = {
                 "url": "https://images-of-elements.com/polonium.jpg",
                 "attribution": "Chemical ELements A Virtual Museum, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0> source: https://images-of-elements.com/polonium.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 138.376,
+            "half-life:unit": _("days"),
+            "half-life:isotope": 210
         },
         {
             "name": _("Astatine"),
@@ -4620,7 +4625,10 @@ data = {
                 "url": "https://images-of-elements.com/astatine.jpg",
                 "attribution": "Chemical ELements A Virtual Museum, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0> source: https://images-of-elements.com/astatine.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 56,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 219
         },
         {
             "name": _("Radon"),
@@ -4668,7 +4676,10 @@ data = {
                 "url": "https://images-of-elements.com/radon.jpg",
                 "attribution": "Chemical ELements A Virtual Museum, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0> source: https://images-of-elements.com/radon.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 3.824,
+            "half-life:unit": _("days"),
+            "half-life:isotope": 222
         },
         {
             "name": _("Francium"),
@@ -4717,7 +4728,10 @@ data = {
                 "url": "https://images-of-elements.com/francium.jpg",
                 "attribution": "Chemical ELements A Virtual Museum, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0> source: https://images-of-elements.com/francium.jpg"
             },
-            "block": "s"
+            "block": "s",
+            "half-life": 21.8,
+            "half-life:unit": _("minutes"),
+            "half-life:isotope": 223
         },
         {
             "name": _("Radium"),
@@ -4767,7 +4781,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Radium226.jpg",
                 "attribution": "grenadier, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0>, via Wikimedia Commons"
             },
-            "block": "s"
+            "block": "s",
+            "half-life": 1602,
+            "half-life:isotope": 226
         },
         {
             "name": _("Actinium"),
@@ -4970,8 +4986,7 @@ data = {
             },
             "block": "f",
             "half-life": 24550,
-            "half-life:unit": _("years"),
-            "half-life:isotope": 234,
+            "half-life:isotope": 234
         },
         {
             "name": _("Neptunium"),

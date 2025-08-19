@@ -121,7 +121,10 @@ class NucleusElementInfo(Gtk.Box):
             {'property_name':'molar_heat', 'title':_("Molar Heat Capacity"), 'unit':'J/(mol·K)'}
         ]
         if "half-life" in self.data:
-            physical_properties.append({'property_name':'half-life', 'title': _("Half-life") + f" (<sup>{self.data['half-life:isotope']}</sup>{self.data['symbol']})", 'unit': self.data['half-life:unit']})
+            unit = _("years") # Default unit
+            if "half-life:unit" in self.data:
+                unit = self.data["half-life:unit"]
+            physical_properties.append({'property_name':'half-life', 'title': _("Half-life") + f" (<sup>{self.data['half-life:isotope']}</sup>{self.data['symbol']})", 'unit': unit})
 
         atomic_properties = [
             {'property_name':'electron_configuration_semantic', 'title':_("Electron Configuration")},
