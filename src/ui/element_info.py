@@ -78,6 +78,14 @@ class NucleusElementInfo(Gtk.Box):
         super().__init__(**kwargs)
 
         self.data = data
+        self.loadIsotope()
+
+    def loadIsotope(self, isotope = None):
+        if isotope is None:
+            data = self.data
+        else:
+            data = self.data["isotopes"][isotope]
+
 
         self.group_card.props.value = self.data['group']
         self.period_card.props.value = self.data['period']
@@ -87,11 +95,11 @@ class NucleusElementInfo(Gtk.Box):
         self.electrons_card.props.value = self.data['number']
         self.neutrons_card.props.value = round(self.data['atomic_mass'] - self.data['number'])
 
-        self.atomic_number.props.label = str(data['number'])
-        self.element_symbol.props.label = data['symbol']
-        self.element_name.props.label = data['name']
-        self.element_property.props.label = data['category'].capitalize()
-        get_category_color(self.element_card, data['category'], activatable=False)
+        self.atomic_number.props.label = str(self.data['number'])
+        self.element_symbol.props.label = self.data['symbol']
+        self.element_name.props.label = self.data['name']
+        self.element_property.props.label = self.data['category'].capitalize()
+        get_category_color(self.element_card, self.data['category'], activatable=False)
 
         if not data['cpk-hex'] is None:
             self.cpk_color_row.props.subtitle = f"#{data['cpk-hex']}"

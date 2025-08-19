@@ -196,6 +196,18 @@ template $NucleusWindow: Adw.ApplicationWindow {
           tooltip-text: _("Go to Source");
           clicked => $launch_source();
         }
+
+        [end]
+        DropDown drop_down {
+          model: StringList {
+            strings [
+              "Grapes",
+              "Apples",
+              "Bananas",
+              "Tomatoes"
+            ]
+          };
+        }
       }
 
       content: ScrolledWindow sidebar_scrolled_window {
