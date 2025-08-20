@@ -4888,7 +4888,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Thorium-1.jpg",
                 "attribution": "W. Oelen, CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0>, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 14050000000,
+            "half-life:isotope": 232
         },
         {
             "name": _("Protactinium"),
@@ -4937,7 +4939,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Protactinium-233.jpg",
                 "attribution": "ENERGY.GOV, Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 32760,
+            "half-life:isotope": 231
         },
         {
             "name": _("Uranium"),
@@ -4988,8 +4992,8 @@ data = {
                 "attribution": "Unknown authorUnknown author, Public domain, via Wikimedia Commons"
             },
             "block": "f",
-            "half-life": 24550,
-            "half-life:isotope": 234
+            "half-life": 446400000,
+            "half-life:isotope": 238
         },
         {
             "name": _("Neptunium"),
@@ -5038,7 +5042,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Neptunium2.jpg",
                 "attribution": "Los Alamos National Laboratory,, Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 2140000,
+            "half-life:isotope": 237
         },
         {
             "name": _("Plutonium"),
@@ -5087,7 +5093,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Plutonium_ring.jpg",
                 "attribution": "Los Alamos National Laboratory, Attribution, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 80000000,
+            "half-life:isotope": 244
         },
         {
             "name": _("Americium"),
