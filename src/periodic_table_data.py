@@ -5144,7 +5144,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Americium_microscope.jpg",
                 "attribution": "Bionerd, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0>, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 7370,
+            "half-life:isotope": 243
         },
         {
             "name": _("Curium"),
@@ -5193,7 +5195,9 @@ data = {
                 "url": "https://images-of-elements.com/s/curium-glow.jpg",
                 "attribution": "European Union, The Actinide Group, Institute for Transuranium Elements (JRC-ITU), source: https://images-of-elements.com/curium.php"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 15600000,
+            "half-life:isotope": 247
         },
         {
             "name": _("Berkelium"),
@@ -5242,7 +5246,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Berkelium.jpg",
                 "attribution": "ORNL, Department of Energy, Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 1380,
+            "half-life:isotope": 247
         },
         {
             "name": _("Californium"),
@@ -5291,7 +5297,9 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Californium.jpg",
                 "attribution": "United States Department of Energy (see File:Einsteinium.jpg), Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 13.08,
+            "half-life:isotope": 250
         },
         {
             "name": _("Einsteinium"),
@@ -5340,7 +5348,10 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Einsteinium.jpg",
                 "attribution": "Haire, R. G., US Department of Energy.Touched up by Materialscientist at en.wikipedia., Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 471.7,
+            "half-life:unit": _("days"),
+            "half-life:isotopes": 252
         },
         {
             "name": _("Fermium"),
@@ -5389,7 +5400,10 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Ivy_Mike_-_mushroom_cloud.jpg",
                 "attribution": "U.S. Department of Energy, Public domain, via Wikimedia Commons"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 100.5,
+            "half-life:unit": _("days"),
+            "half-life:isotope": 257
         },
         {
             "name": _("Mendelevium"),
@@ -5438,7 +5452,10 @@ data = {
                 "url": "https://images-of-elements.com/s/mendelevium.jpg",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/mendelevium.php"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 27.8,
+            "half-life:unit": _("days"),
+            "half-life:isotope": 260
         },
         {
             "name": _("Nobelium"),
@@ -5487,7 +5504,10 @@ data = {
                 "url": "https://images-of-elements.com/nobelium.jpg",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/nobelium.php"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 58,
+            "half-life:unit": _("minutes"),
+            "half-life:isotope": 259
         },
         {
             "name": _("Lawrencium"),
@@ -5536,7 +5556,10 @@ data = {
                 "url": "https://images-of-elements.com/lawrencium.jpg",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/lawrencium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 11,
+            "half-life:unit": _("hours"),
+            "half-life:isotope": 266
         },
         {
             "name": _("Rutherfordium"),
@@ -5585,7 +5608,10 @@ data = {
                 "url": "https://images-of-elements.com/s/rutherfordium.jpg",
                 "attribution": "Image © CERN, Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/rutherfordium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 65,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 261
         },
         {
             "name": _("Dubnium"),
@@ -5632,7 +5658,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/dubnium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 29,
+            "half-life:unit": _("hours"),
+            "half-life:isotope": 268
         },
         {
             "name": _("Seaborgium"),
@@ -5679,7 +5708,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/seaborgium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 5,
+            "half-life:unit": _("minutes"),
+            "half-life:isotope": 269
         },
         {
             "name": _("Bohrium"),
