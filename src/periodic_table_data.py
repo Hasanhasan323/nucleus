@@ -5758,7 +5758,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/bohrium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 3.8,
+            "half-life:unit": _("minutes"),
+            "half-life:isotopes": 270
         },
         {
             "name": _("Hassium"),
@@ -5805,7 +5808,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/hassium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 22,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 270
         },
         {
             "name": _("Meitnerium"),
@@ -5852,7 +5858,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/meitnerium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 8,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 278
         },
         {
             "name": _("Darmstadtium"),
@@ -5899,7 +5908,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/darmstadtium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 11,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 281
         },
         {
             "name": _("Roentgenium"),
@@ -5946,7 +5958,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/roentgenium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 3.6,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 280
         },
         {
             "name": _("Copernicium"),
@@ -5993,7 +6008,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/copernicium.php"
             },
-            "block": "d"
+            "block": "d",
+            "half-life": 34,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 285
         },
         {
             "name": _("Nihonium"),
@@ -6040,7 +6058,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/nihonium.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 12,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 286
         },
         {
             "name": _("Flerovium"),
@@ -6087,7 +6108,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/flerovium.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 1.9,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 289
         },
         {
             "name": _("Moscovium"),
@@ -6134,7 +6158,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/moscovium.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 0.84,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 290
         },
         {
             "name": _("Livermorium"),
@@ -6181,7 +6208,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/livermorium.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 0.07,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 293
         },
         {
             "name": _("Tennessine"),
@@ -6228,7 +6258,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/tenessine.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 0.07,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 294
         },
         {
             "name": _("Oganesson"),
@@ -6275,7 +6308,10 @@ data = {
                 "url": "https://images-of-elements.com/s/transactinoid.png",
                 "attribution": "Chemical Elements A Virtual Museum under a Creative Commons Attribution 3.0 Unported License, source: https://images-of-elements.com/oganesson.php"
             },
-            "block": "p"
+            "block": "p",
+            "half-life": 0.007,
+            "half-life:unit": _("seconds"),
+            "half-life:isotope": 294
         },
         {
             "name": _("Ununennium"),
