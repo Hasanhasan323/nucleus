@@ -4833,7 +4833,10 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Actinium_sample_%2831481701837%29.png",
                 "attribution": "Oak Ridge National Laboratory, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons, source: https://www.flickr.com/photos/oakridgelab/31481701837/"
             },
-            "block": "f"
+            "block": "f",
+            "half-life": 6.15,
+            "half-life:unit": _("hours"),
+            "half-life:isotope": 228
         },
         {
             "name": _("Thorium"),
