@@ -1,0 +1,1924 @@
+# Turkish translations for nucleus package.
+# Copyright (C) 2025 THE nucleus'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the nucleus package.
+# erdem <uygun.erdem@proton.me>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: nucleus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-15 13:20+0200\n"
+"PO-Revision-Date: 2025-08-21 13:37+0300\n"
+"Last-Translator: Erdem Uygun <uygun.erdem@proton.me>\n"
+"Language-Team: Turkish <gnome-turk@gnome.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
+
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3 data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
+msgid "Nucleus"
+msgstr "Nucleus"
+
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+msgid "periodic;table;elements;chemistry;"
+msgstr "periyodik;tablo;elementler;kimya;"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
+msgid "Browse the chemical elements"
+msgstr "Kimyasal elementlere göz at"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
+msgid ""
+"Nuclues gives you the ability to view the periodic table of the elements, as well as a variety of properties for each element, some with a visual representation. There is also search "
+"functionality which gives you the elements in a list for efficient viewing"
+msgstr ""
+"Nucleus, elementlerin periyodik tablosunu görüntülemenin yanı sıra, her bir element için bazıları görsel gösterime sahip çeşitli özellikleri inceleme olanağı sağlar. Ayrıca, elementleri verimli "
+"görüntüleme için liste halinde sunan bir arama işlevi de bulunmaktadır"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
+msgid "Lo"
+msgstr "Lo"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:33
+msgid "Main page containing the periodic table and a sidebar with element properties"
+msgstr "Periyodik tabloyu ve element özelliklerini içeren bir kenar çubuğunu barındıran ana sayfa"
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:37
+msgid "Search page containing a list of elements and the sidebar with more properties"
+msgstr "Elementlerin listesini ve daha fazla özelliğin bulunduğu kenar çubuğunu içeren arama sayfası"
+
+#. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
+#: src/main.py:55
+msgid "translator-credits"
+msgstr "çevirmen-katkıları"
+
+#: src/window.blp:73
+msgid "Search Elements"
+msgstr "Elementleri Ara"
+
+#: src/window.blp:79
+msgid "About Nucleus"
+msgstr "Nucleus Hakkında"
+
+#: src/window.blp:93
+msgid "Search elements"
+msgstr "Elementleri ara"
+
+#: src/window.blp:164
+msgid "Nothing found"
+msgstr "Hiçbir şey bulunamadı"
+
+#: src/window.blp:165
+msgid "Try another search"
+msgstr "Başka bir arama dene"
+
+#: src/window.blp:189
+msgid "Close Details"
+msgstr "Ayrıntıları Kapat"
+
+#: src/window.blp:196
+msgid "Go to Source"
+msgstr "Kaynağa Git"
+
+#: src/window.blp:217 src/ui/element-info.blp:28
+msgid "Atomic Number"
+msgstr "Atom Numarası"
+
+#: src/window.blp:230
+msgid "Symbol"
+msgstr "Sembol"
+
+#: src/window.blp:238 src/ui/element_info.py:112
+msgid "Atomic Mass"
+msgstr "Atom Kütlesi"
+
+#: src/ui/electron-shell-dialog.blp:35 src/ui/element-info.blp:129
+msgid "Electron Shell"
+msgstr "Elektron Kabuğu"
+
+#: src/ui/element-info.blp:67
+msgid "General Properties"
+msgstr "Genel Özellikler"
+
+#: src/ui/element-info.blp:78
+msgid "Group"
+msgstr "Grup"
+
+#: src/ui/element-info.blp:83
+msgid "Period"
+msgstr "Periyot"
+
+#: src/ui/element-info.blp:88
+msgid "Block"
+msgstr "Blok"
+
+#: src/ui/element-info.blp:95
+msgid "Physical Properties"
+msgstr "Fiziksel Özellikler"
+
+#: src/ui/element-info.blp:99
+msgid "Atomic Properties"
+msgstr "Atomik Özellikler"
+
+#: src/ui/element-info.blp:110
+msgid "Protons"
+msgstr "Protonlar"
+
+#: src/ui/element-info.blp:116
+msgid "Electrons"
+msgstr "Elektronlar"
+
+#: src/ui/element-info.blp:122
+msgid "Neutrons"
+msgstr "Nötronlar"
+
+#: src/ui/element-info.blp:140
+msgid "Other Properties"
+msgstr "Diğer Özellikler"
+
+#: src/ui/element-info.blp:143
+msgid "CPK Color"
+msgstr "CPK Rengi"
+
+#: src/ui/element_info.py:110
+msgid "Summary"
+msgstr "Özet"
+
+#: src/ui/element_info.py:111
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: src/ui/element_info.py:117
+msgid "Phase"
+msgstr "Faz"
+
+#: src/ui/element_info.py:118
+msgid "Density"
+msgstr "Yoğunluk"
+
+#: src/ui/element_info.py:119
+msgid "Melting Point"
+msgstr "Erime Noktası"
+
+#: src/ui/element_info.py:120
+msgid "Boilling Point"
+msgstr "Kaynama Noktası"
+
+#: src/ui/element_info.py:121
+msgid "Molar Heat Capacity"
+msgstr "Mol Isı Kapasitesi"
+
+#: src/ui/element_info.py:125
+msgid "Electron Configuration"
+msgstr "Elektron Dizilimi"
+
+#: src/ui/element_info.py:126
+msgid "Electron Affinity"
+msgstr "Elektron İlgisi"
+
+#: src/ui/element_info.py:127
+msgid "Pauling Electronegativity"
+msgstr "Pauling Elektronegatiflik"
+
+#: src/ui/element_info.py:131
+msgid "Discovered by"
+msgstr "Keşfeden:"
+
+#: src/ui/element_info.py:132
+msgid "Named by"
+msgstr "Adını Veren:"
+
+#: src/periodic_table_data.py:4
+msgid "Hydrogen"
+msgstr "Hidrojen"
+
+#: src/periodic_table_data.py:5
+msgid "colorless gas"
+msgstr "renksiz gaz"
+
+#: src/periodic_table_data.py:8 src/periodic_table_data.py:285 src/periodic_table_data.py:335 src/periodic_table_data.py:386 src/periodic_table_data.py:836 src/periodic_table_data.py:1986
+#: src/periodic_table_data.py:2965
+msgid "diatomic nonmetal"
+msgstr "iki atomlu ametal"
+
+#: src/periodic_table_data.py:17 src/periodic_table_data.py:60 src/periodic_table_data.py:294 src/periodic_table_data.py:344 src/periodic_table_data.py:395 src/periodic_table_data.py:447
+#: src/periodic_table_data.py:845 src/periodic_table_data.py:906 src/periodic_table_data.py:2048 src/periodic_table_data.py:3023 src/periodic_table_data.py:4639
+msgid "Gas"
+msgstr "Gaz"
+
+#: src/periodic_table_data.py:18
+msgid "https://en.wikipedia.org/wiki/Hydrogen"
+msgstr "https://tr.wikipedia.org/wiki/Hidrojen"
+
+#: src/periodic_table_data.py:22
+#, python-format
+msgid ""
+"Hydrogen is a chemical element with chemical symbol H and atomic number 1. With an atomic weight of 1.00794 u, hydrogen is the lightest element on the periodic table. Its monatomic form (H) is "
+"the most abundant chemical substance in the Universe, constituting roughly 75% of all baryonic mass."
+msgstr ""
+"Hidrojen, kimyasal sembolü H ve atom numarası 1 olan bir kimyasal elementtir. 1,00794 u atom ağırlığıyla hidrojen, periyodik tablodaki en hafif elementtir. Tek atomlu formu (H), tüm baryonik "
+"kütlenin yaklaşık 75% ini oluşturarak Evren'deki en bol kimyasal maddedir."
+
+#: src/periodic_table_data.py:47
+msgid "Helium"
+msgstr "Helyum"
+
+#: src/periodic_table_data.py:48
+msgid "colorless gas, exhibiting a red-orange glow when placed in a high-voltage electric field"
+msgstr "renksiz gaz, yüksek voltajlı bir elektrik alanına yerleştirildiğinde kırmızı-turuncu bir parıltı yayar"
+
+#: src/periodic_table_data.py:51 src/periodic_table_data.py:438 src/periodic_table_data.py:897 src/periodic_table_data.py:2039 src/periodic_table_data.py:3014 src/periodic_table_data.py:4630
+msgid "noble gas"
+msgstr "soygaz"
+
+#: src/periodic_table_data.py:61
+msgid "https://en.wikipedia.org/wiki/Helium"
+msgstr "https://tr.wikipedia.org/wiki/Helyum"
+
+#: src/periodic_table_data.py:65
+msgid ""
+"Helium is a chemical element with symbol He and atomic number 2. It is a colorless, odorless, tasteless, non-toxic, inert, monatomic gas that heads the noble gas group in the periodic table. "
+"Its boiling and melting points are the lowest among all the elements."
+msgstr ""
+"Helyum, He kimyasal sembolüne ve 2 atom numarasına sahip bir kimyasal elementtir. Renksiz, kokusuz, tatsız, zehirli olmayan, asal ve tek atomlu bir gazdır ve periyodik tabloda soygaz grubunun "
+"başında yer alır. Tüm elementler arasında kaynama ve erime noktaları en düşük olanıdır."
+
+#: src/periodic_table_data.py:91
+msgid "Lithium"
+msgstr "Lityum"
+
+#: src/periodic_table_data.py:92
+msgid "silvery-white"
+msgstr "gümüşi-beyaz"
+
+#: src/periodic_table_data.py:95 src/periodic_table_data.py:491 src/periodic_table_data.py:959 src/periodic_table_data.py:2114 src/periodic_table_data.py:3063 src/periodic_table_data.py:4678
+msgid "alkali metal"
+msgstr "alkali metal"
+
+#: src/periodic_table_data.py:104 src/periodic_table_data.py:150 src/periodic_table_data.py:197 src/periodic_table_data.py:245 src/periodic_table_data.py:500 src/periodic_table_data.py:555
+#: src/periodic_table_data.py:611 src/periodic_table_data.py:668 src/periodic_table_data.py:726 src/periodic_table_data.py:785 src/periodic_table_data.py:968 src/periodic_table_data.py:1032
+#: src/periodic_table_data.py:1097 src/periodic_table_data.py:1163 src/periodic_table_data.py:1230 src/periodic_table_data.py:1298 src/periodic_table_data.py:1367 src/periodic_table_data.py:1437
+#: src/periodic_table_data.py:1508 src/periodic_table_data.py:1580 src/periodic_table_data.py:1653 src/periodic_table_data.py:1727 src/periodic_table_data.py:1793 src/periodic_table_data.py:1842
+#: src/periodic_table_data.py:1892 src/periodic_table_data.py:1943 src/periodic_table_data.py:2123 src/periodic_table_data.py:2179 src/periodic_table_data.py:2236 src/periodic_table_data.py:2294
+#: src/periodic_table_data.py:2346 src/periodic_table_data.py:2399 src/periodic_table_data.py:2475 src/periodic_table_data.py:2524 src/periodic_table_data.py:2573 src/periodic_table_data.py:2622
+#: src/periodic_table_data.py:2670 src/periodic_table_data.py:2719 src/periodic_table_data.py:2768 src/periodic_table_data.py:2818 src/periodic_table_data.py:2869 src/periodic_table_data.py:2921
+#: src/periodic_table_data.py:2974 src/periodic_table_data.py:3072 src/periodic_table_data.py:3122 src/periodic_table_data.py:3172 src/periodic_table_data.py:3224 src/periodic_table_data.py:3277
+#: src/periodic_table_data.py:3329 src/periodic_table_data.py:3380 src/periodic_table_data.py:3431 src/periodic_table_data.py:3482 src/periodic_table_data.py:3533 src/periodic_table_data.py:3584
+#: src/periodic_table_data.py:3635 src/periodic_table_data.py:3686 src/periodic_table_data.py:3737 src/periodic_table_data.py:3788 src/periodic_table_data.py:3839 src/periodic_table_data.py:3890
+#: src/periodic_table_data.py:3942 src/periodic_table_data.py:3993 src/periodic_table_data.py:4042 src/periodic_table_data.py:4091 src/periodic_table_data.py:4142 src/periodic_table_data.py:4191
+#: src/periodic_table_data.py:4240 src/periodic_table_data.py:4289 src/periodic_table_data.py:4388 src/periodic_table_data.py:4438 src/periodic_table_data.py:4490 src/periodic_table_data.py:4543
+#: src/periodic_table_data.py:4591 src/periodic_table_data.py:4687 src/periodic_table_data.py:4736 src/periodic_table_data.py:4786 src/periodic_table_data.py:4836 src/periodic_table_data.py:4888
+#: src/periodic_table_data.py:4937 src/periodic_table_data.py:4987 src/periodic_table_data.py:5036 src/periodic_table_data.py:5085 src/periodic_table_data.py:5134 src/periodic_table_data.py:5183
+#: src/periodic_table_data.py:5232 src/periodic_table_data.py:5281 src/periodic_table_data.py:5330 src/periodic_table_data.py:5379 src/periodic_table_data.py:5428 src/periodic_table_data.py:5477
+#: src/periodic_table_data.py:5526 src/periodic_table_data.py:5575 src/periodic_table_data.py:5622 src/periodic_table_data.py:5669 src/periodic_table_data.py:5716 src/periodic_table_data.py:5763
+#: src/periodic_table_data.py:5810 src/periodic_table_data.py:5857 src/periodic_table_data.py:5951 src/periodic_table_data.py:5998 src/periodic_table_data.py:6045 src/periodic_table_data.py:6092
+#: src/periodic_table_data.py:6139 src/periodic_table_data.py:6186 src/periodic_table_data.py:6233
+msgid "Solid"
+msgstr "Katı"
+
+#: src/periodic_table_data.py:105
+msgid "https://en.wikipedia.org/wiki/Lithium"
+msgstr "https://tr.wikipedia.org/wiki/Lityum"
+
+#: src/periodic_table_data.py:137
+msgid "Beryllium"
+msgstr "Berilyum"
+
+#: src/periodic_table_data.py:138
+msgid "white-gray metallic"
+msgstr "beyaz-gri metalik"
+
+#: src/periodic_table_data.py:141 src/periodic_table_data.py:546 src/periodic_table_data.py:1023 src/periodic_table_data.py:2170 src/periodic_table_data.py:3113 src/periodic_table_data.py:4727
+msgid "alkaline earth metal"
+msgstr "toprak alkali metal"
+
+#: src/periodic_table_data.py:151
+msgid "https://en.wikipedia.org/wiki/Beryllium"
+msgstr "https://tr.wikipedia.org/wiki/Berilyum"
+
+#: src/periodic_table_data.py:155
+msgid ""
+"Beryllium is a chemical element with symbol Be and atomic number 4. It is created through stellar nucleosynthesis and is a relatively rare element in the universe. It is a divalent element "
+"which occurs naturally only in combination with other elements in minerals."
+msgstr ""
+"Berilyum, Be kimyasal sembolüne ve 4 atom numarasına sahip bir kimyasal elementtir. Yıldız nükleosenteziyle oluşur ve evrende nispeten nadir bulunan bir elementtir. Doğada yalnızca minerallerde "
+"diğer elementlerle birleşim halinde bulunabilen iki değerlikli bir elementtir."
+
+#: src/periodic_table_data.py:184
+msgid "Boron"
+msgstr "Bor"
+
+#: src/periodic_table_data.py:185
+msgid "black-brown"
+msgstr "siyah-kahverengi"
+
+#: src/periodic_table_data.py:188 src/periodic_table_data.py:659 src/periodic_table_data.py:1833 src/periodic_table_data.py:1883 src/periodic_table_data.py:2860 src/periodic_table_data.py:2912
+#: src/periodic_table_data.py:4582
+msgid "metalloid"
+msgstr "yarı metal"
+
+#: src/periodic_table_data.py:198
+msgid "https://en.wikipedia.org/wiki/Boron"
+msgstr "https://tr.wikipedia.org/wiki/Bor"
+
+#: src/periodic_table_data.py:202
+msgid ""
+"Boron is a metalloid chemical element with symbol B and atomic number 5. Produced entirely by cosmic ray spallation and supernovae and not by stellar nucleosynthesis, it is a low-abundance "
+"element in both the Solar system and the Earth's crust. Boron is concentrated on Earth by the water-solubility of its more common naturally occurring compounds, the borate minerals."
+msgstr ""
+"Bor, B kimyasal sembolüne ve 5 atom numarasına sahip yarı metal bir kimyasal elementtir. Tümüyle kozmik ışın parçalanması ve süpernovalarla üretilir, yıldız nükleosenteziyle değil. Hem Güneş "
+"sisteminde hem de Dünya’nın kabuğunda düşük bollukta bulunan bir elementtir. Bor, Dünya’da daha yaygın olarak bulunan borat minerallerinin suda çözünürlüğü sayesinde yoğunlaşır."
+
+#: src/periodic_table_data.py:232
+msgid "Carbon"
+msgstr "Karbon"
+
+#: src/periodic_table_data.py:236 src/periodic_table_data.py:717 src/periodic_table_data.py:776 src/periodic_table_data.py:1934
+msgid "polyatomic nonmetal"
+msgstr "çok atomlu ametal"
+
+#: src/periodic_table_data.py:246
+msgid "https://en.wikipedia.org/wiki/Carbon"
+msgstr "https://tr.wikipedia.org/wiki/Karbon"
+
+#: src/periodic_table_data.py:281
+msgid "Nitrogen"
+msgstr "Azot"
+
+#: src/periodic_table_data.py:282
+msgid "colorless gas, liquid or solid"
+msgstr "renksiz gaz, sıvı veya katı"
+
+#: src/periodic_table_data.py:295
+msgid "https://en.wikipedia.org/wiki/Nitrogen"
+msgstr "https://tr.wikipedia.org/wiki/Azot"
+
+#: src/periodic_table_data.py:299
+msgid ""
+"Nitrogen is a chemical element with symbol N and atomic number 7. It is the lightest pnictogen and at room temperature, it is a transparent, odorless diatomic gas. Nitrogen is a common element "
+"in the universe, estimated at about seventh in total abundance in the Milky Way and the Solar System."
+msgstr ""
+"Azot, N kimyasal sembolüne ve 7 atom numarasına sahip bir kimyasal elementtir. En hafif pniktogendir ve oda sıcaklığında şeffaf, kokusuz, iki atomlu bir gazdır. Azot, Evren’de yaygın bir "
+"elementtir; Samanyolu’nda ve Güneş Sistemi’nde toplam bolluk açısından yaklaşık yedinci sırada olduğu tahmin edilmektedir."
+
+#: src/periodic_table_data.py:331
+msgid "Oxygen"
+msgstr "Oksijen"
+
+#: src/periodic_table_data.py:345
+msgid "https://en.wikipedia.org/wiki/Oxygen"
+msgstr "https://tr.wikipedia.org/wiki/Oksijen"
+
+#: src/periodic_table_data.py:349
+msgid ""
+"Oxygen is a chemical element with symbol O and atomic number 8. It is a member of the chalcogen group on the periodic table and is a highly reactive nonmetal and oxidizing agent that readily "
+"forms compounds (notably oxides) with most elements. By mass, oxygen is the third-most abundant element in the universe, after hydrogen and helium."
+msgstr ""
+"Oksijen, O kimyasal sembolüne ve 8 atom numarasına sahip bir kimyasal elementtir. Periyodik tablodaki kalkojen grubunun bir üyesidir ve yüksek derecede reaktif bir ametal ve oksitleyici "
+"ajandır; çoğu elementle kolayca bileşikler (özellikle oksitler) oluşturur. Kütlece, oksijen evrende hidrojen ve helyumdan sonra en bol bulunan üçüncü elementtir."
+
+#: src/periodic_table_data.py:382
+msgid "Fluorine"
+msgstr "Flor"
+
+#: src/periodic_table_data.py:396
+msgid "https://en.wikipedia.org/wiki/Fluorine"
+msgstr "https://tr.wikipedia.org/wiki/Flor"
+
+#: src/periodic_table_data.py:400
+msgid ""
+"Fluorine is a chemical element with symbol F and atomic number 9. It is the lightest halogen and exists as a highly toxic pale yellow diatomic gas at standard conditions. As the most "
+"electronegative element, it is extremely reactive:almost all other elements, including some noble gases, form compounds with fluorine."
+msgstr ""
+"Flor, F kimyasal sembolüne ve 9 atom numarasına sahip bir kimyasal elementtir. En hafif halojendir ve standart koşullarda son derece zehirli, soluk sarı renkte iki atomlu bir gaz halinde "
+"bulunur. En elektronegatif element olarak son derece reaktiftir; bazı soygazlar da dahil olmak üzere hemen hemen tüm elementler flor ile bileşik oluşturur."
+
+#: src/periodic_table_data.py:434
+msgid "Neon"
+msgstr "Neon"
+
+#: src/periodic_table_data.py:435
+msgid "colorless gas exhibiting an orange-red glow when placed in a high voltage electric field"
+msgstr "renksiz gaz, yüksek voltajlı bir elektrik alanına yerleştirildiğinde turuncu-kırmızı bir parıltı yayar"
+
+#: src/periodic_table_data.py:448
+msgid "https://en.wikipedia.org/wiki/Neon"
+msgstr "https://tr.wikipedia.org/wiki/Neon"
+
+#: src/periodic_table_data.py:452
+msgid ""
+"Neon is a chemical element with symbol Ne and atomic number 10. It is in group 18 (noble gases) of the periodic table. Neon is a colorless, odorless, inert monatomic gas under standard "
+"conditions, with about two-thirds the density of air."
+msgstr ""
+"Neon, Ne kimyasal sembolüne ve 10 atom numarasına sahip bir kimyasal elementtir. Periyodik tablonun 18. grubunda (soygazlar) yer alır. Standart koşullarda renksiz, kokusuz, asal ve tek atomlu "
+"bir gazdır ve yoğunluğu havanın yaklaşık üçte ikisidir."
+
+#: src/periodic_table_data.py:487
+msgid "Sodium"
+msgstr "Sodyum"
+
+#: src/periodic_table_data.py:488 src/periodic_table_data.py:2512 src/periodic_table_data.py:2561 src/periodic_table_data.py:4724
+msgid "silvery white metallic"
+msgstr "gümüşi beyaz metalik"
+
+#: src/periodic_table_data.py:501
+msgid "https://en.wikipedia.org/wiki/Sodium"
+msgstr "https://tr.wikipedia.org/wiki/Sodyum"
+
+#: src/periodic_table_data.py:505
+msgid ""
+"Sodium /ˈsoʊdiəm/ is a chemical element with symbol Na (from Ancient Greek Νάτριο) and atomic number 11. It is a soft, silver-white, highly reactive metal. In the Periodic table it is in column "
+"1 (alkali metals), and shares with the other six elements in that column that it has a single electron in its outer shell, which it readily donates, creating a positively charged atom - a "
+"cation."
+msgstr ""
+"Sodyum, Na kimyasal sembolüne (Eski Yunanca Νάτριο’dan) ve 11 atom numarasına sahip bir kimyasal elementtir. Yumuşak, gümüşi beyaz, yüksek derecede reaktif bir metaldir. Periyodik tabloda 1. "
+"sütunda (alkali metaller) yer alır ve o sütundaki diğer altı element gibi, dış kabuğunda kolayca bağışladığı tek bir elektrona sahiptir; bu sayede pozitif yüklü bir atom, yani katyon oluşturur."
+
+#: src/periodic_table_data.py:542
+msgid "Magnesium"
+msgstr "Magnezyum"
+
+#: src/periodic_table_data.py:543
+msgid "shiny grey solid"
+msgstr "parlak gri katı"
+
+#: src/periodic_table_data.py:556
+msgid "https://en.wikipedia.org/wiki/Magnesium"
+msgstr "https://tr.wikipedia.org/wiki/Magnezyum"
+
+#: src/periodic_table_data.py:560
+msgid ""
+"Magnesium is a chemical element with symbol Mg and atomic number 12. It is a shiny gray solid which bears a close physical resemblance to the other five elements in the second column (Group 2, "
+"or alkaline earth metals) of the periodic table:they each have the same electron configuration in their outer electron shell producing a similar crystal structure. Magnesium is the ninth most "
+"abundant element in the universe."
+msgstr ""
+"Magnezyum, Mg kimyasal sembolüne ve 12 atom numarasına sahip bir kimyasal elementtir. Parlak gri katıdır ve periyodik tablodaki ikinci sütundaki (Grup 2, yani toprak alkali metaller) diğer beş "
+"elementle fiziksel açıdan büyük benzerlik gösterir; hepsinin dış elektron kabuğunda aynı elektron dizilimi bulunur ve bu benzer kristal yapı oluşturur. Magnezyum, evrende en bol bulunan "
+"dokuzuncu elementtir."
+
+#: src/periodic_table_data.py:598
+msgid "Aluminium"
+msgstr "Alüminyum"
+
+#: src/periodic_table_data.py:599
+msgid "silvery gray metallic"
+msgstr "gümüşi gri metalik"
+
+#: src/periodic_table_data.py:602 src/periodic_table_data.py:1784 src/periodic_table_data.py:2759 src/periodic_table_data.py:2809 src/periodic_table_data.py:4379 src/periodic_table_data.py:4429
+#: src/periodic_table_data.py:4481 src/periodic_table_data.py:4534 src/periodic_table_data.py:5989
+msgid "post-transition metal"
+msgstr "geçiş sonrası metal"
+
+#: src/periodic_table_data.py:612
+msgid "https://en.wikipedia.org/wiki/Aluminium"
+msgstr "https://tr.wikipedia.org/wiki/Al%C3%BCminyum"
+
+#: src/periodic_table_data.py:616
+msgid ""
+"Aluminium (or aluminum; see different endings) is a chemical element in the boron group with symbol Al and atomic number 13. It is a silvery-white, soft, nonmagnetic, ductile metal. Aluminium "
+"is the third most abundant element (after oxygen and silicon), and the most abundant metal, in the Earth's crust."
+msgstr ""
+"Alüminyum, Al kimyasal sembolüne ve 13 atom numarasına sahip, bor grubunda yer alan bir kimyasal elementtir. Gümüşi beyaz renkte, yumuşak, manyetik olmayan ve sünek bir metaldir. Alüminyum, "
+"oksijen ve silisyumdan sonra yer kabuğunda en bol bulunan üçüncü element ve en bol bulunan metaldir."
+
+#: src/periodic_table_data.py:655
+msgid "Silicon"
+msgstr "Silisyum"
+
+#: src/periodic_table_data.py:656
+msgid "crystalline, reflective with bluish-tinged faces"
+msgstr "kristal yapılı, mavimsi tonlu yüzeyleriyle yansıtıcı"
+
+#: src/periodic_table_data.py:669
+msgid "https://en.wikipedia.org/wiki/Silicon"
+msgstr "https://tr.wikipedia.org/wiki/Silisyum"
+
+#: src/periodic_table_data.py:673
+msgid ""
+"Silicon is a chemical element with symbol Si and atomic number 14. It is a tetravalent metalloid, more reactive than germanium, the metalloid directly below it in the table. Controversy about "
+"silicon's character dates to its discovery."
+msgstr ""
+"Silisyum, Si kimyasal sembolüne ve 14 atom numarasına sahip bir kimyasal elementtir. Dört değerlikli bir yarı metaldir ve tablodaki kendisinin hemen altında bulunan yarı metal olan germanyumdan "
+"daha reaktiftir. Silisyumun karakteri hakkındaki tartışmalar keşfine kadar uzanır."
+
+#: src/periodic_table_data.py:713
+msgid "Phosphorus"
+msgstr "Fosfor"
+
+#: src/periodic_table_data.py:714
+msgid "colourless, waxy white, yellow, scarlet, red, violet, black"
+msgstr "renksiz, mumsu beyaz, sarı, al, kırmızı, mor, siyah"
+
+#: src/periodic_table_data.py:727
+msgid "https://en.wikipedia.org/wiki/Phosphorus"
+msgstr "https://tr.wikipedia.org/wiki/Fosfor"
+
+#: src/periodic_table_data.py:731
+msgid ""
+"Phosphorus is a chemical element with symbol P and atomic number 15. As an element, phosphorus exists in two major forms—white phosphorus and red phosphorus—but due to its high reactivity, "
+"phosphorus is never found as a free element on Earth. Instead phosphorus-containing minerals are almost always present in their maximally oxidised state, as inorganic phosphate rocks."
+msgstr ""
+"Fosfor, P kimyasal sembolüne ve 15 atom numarasına sahip bir kimyasal elementtir. Fosfor, element olarak başlıca iki formda bulunur: beyaz fosfor ve kırmızı fosfor. Ancak yüksek reaktivitesi "
+"nedeniyle Dünya’da hiçbir zaman serbest element halinde bulunmaz. Bunun yerine fosfor içeren mineraller, neredeyse her zaman inorganik fosfat kayaları olarak, en yüksek oksitlenmiş hâlinde "
+"bulunur."
+
+#: src/periodic_table_data.py:772
+msgid "Sulfur"
+msgstr "Kükürt"
+
+#: src/periodic_table_data.py:773
+msgid "lemon yellow sintered microcrystals"
+msgstr "limon sarısı sinterlenmiş mikrokristaller"
+
+#: src/periodic_table_data.py:786
+msgid "https://en.wikipedia.org/wiki/Sulfur"
+msgstr "https://tr.wikipedia.org/wiki/K%C3%BCk%C3%BCrt"
+
+#: src/periodic_table_data.py:790
+msgid ""
+"Sulfur or sulphur (see spelling differences) is a chemical element with symbol S and atomic number 16. It is an abundant, multivalent non-metal. Under normal conditions, sulfur atoms form "
+"cyclic octatomic molecules with chemical formula S8."
+msgstr ""
+"Kükürt, S kimyasal sembolüne ve 16 atom numarasına sahip bir kimyasal elementtir. Bol bulunan, çok değerli bir ametaldir. Normal koşullar altında kükürt atomları, S8 kimyasal formülüne sahip "
+"döngüsel sekiz atomlu moleküller oluşturur."
+
+#: src/periodic_table_data.py:832
+msgid "Chlorine"
+msgstr "Klor"
+
+#: src/periodic_table_data.py:833
+msgid "pale yellow-green gas"
+msgstr "soluk sarı-yeşil gaz"
+
+#: src/periodic_table_data.py:846
+msgid "https://en.wikipedia.org/wiki/Chlorine"
+msgstr "https://tr.wikipedia.org/wiki/Klor"
+
+#: src/periodic_table_data.py:850
+msgid ""
+"Chlorine is a chemical element with symbol Cl and atomic number 17. It also has a relative atomic mass of 35.5. Chlorine is in the halogen group (17) and is the second lightest halogen "
+"following fluorine."
+msgstr ""
+"Klor, Cl kimyasal sembolüne ve 17 atom numarasına sahip bir kimyasal elementtir. Ayrıca 35,5 bağıl atom kütlesine sahiptir. Klor, halojen grubunda (17) yer alır ve flordan sonra en hafif ikinci "
+"halojendir."
+
+#: src/periodic_table_data.py:893
+msgid "Argon"
+msgstr "Argon"
+
+#: src/periodic_table_data.py:894
+msgid "colorless gas exhibiting a lilac/violet glow when placed in a high voltage electric field"
+msgstr "renksiz gaz, yüksek voltajlı bir elektrik alanına yerleştirildiğinde eflatun/mor bir parıltı yayar"
+
+#: src/periodic_table_data.py:907
+msgid "https://en.wikipedia.org/wiki/Argon"
+msgstr "https://tr.wikipedia.org/wiki/Argon"
+
+#: src/periodic_table_data.py:911
+msgid ""
+"Argon is a chemical element with symbol Ar and atomic number 18. It is in group 18 of the periodic table and is a noble gas. Argon is the third most common gas in the Earth's atmosphere, at "
+"0.934% (9,340 ppmv), making it over twice as abundant as the next most common atmospheric gas, water vapor (which averages about 4000 ppmv, but varies greatly), and 23 times as abundant as the "
+"next most common non-condensing atmospheric gas, carbon dioxide (400 ppmv), and more than 500 times as abundant as the next most common noble gas, neon (18 ppmv)."
+msgstr ""
+"Argon, Ar kimyasal sembolüne ve 18 atom numarasına sahip bir kimyasal elementtir. Periyodik tablonun 18. grubunda yer alır ve bir soygazdır. Argon, Dünya atmosferinde %0,934 (9.340 ppmv) "
+"oranıyla üçüncü en yaygın gazdır. Bu, atmosferde bir sonraki en yaygın gaz olan su buharının (ortalama 4000 ppmv, ancak büyük ölçüde değişir) iki katından fazla, bir sonraki en yaygın "
+"yoğunlaşmayan atmosfer gazı olan karbondioksitin (400 ppmv) 23 katı ve bir sonraki en yaygın soygaz olan neonun (18 ppmv) 500 katından fazladır."
+
+#: src/periodic_table_data.py:955
+msgid "Potassium"
+msgstr "Potasyum"
+
+#: src/periodic_table_data.py:956 src/periodic_table_data.py:3776
+msgid "silvery gray"
+msgstr "gümüşi gri"
+
+#: src/periodic_table_data.py:969
+msgid "https://en.wikipedia.org/wiki/Potassium"
+msgstr "https://tr.wikipedia.org/wiki/Potasyum"
+
+#: src/periodic_table_data.py:973
+msgid ""
+"Potassium is a chemical element with symbol K (derived from Neo-Latin, kalium) and atomic number 19. It was first isolated from potash, the ashes of plants, from which its name is derived. In "
+"the Periodic table, potassium is one of seven elements in column (group) 1 (alkali metals):they all have a single valence electron in their outer electron shell, which they readily give up to "
+"create an atom with a positive charge - a cation, and combine with anions to form salts."
+msgstr ""
+"Potasyum, K kimyasal sembolüne (Yeni Latince kalium’dan türemiştir) ve 19 atom numarasına sahip bir kimyasal elementtir. İlk olarak bitki küllerinden (potas) izole edilmiş olup adı buradan "
+"gelmektedir. Periyodik tabloda potasyum, 1. sütunda (alkali metaller) yer alan yedi elementten biridir; hepsinin dış kabuğunda kolayca verdikleri tek bir değerlik elektronu bulunur, bu sayede "
+"pozitif yüklü bir atom (katyon) oluşturur ve anyonlarla birleşerek tuzları meydana getirir."
+
+#: src/periodic_table_data.py:1019
+msgid "Calcium"
+msgstr "Kalsiyum"
+
+#: src/periodic_table_data.py:1033
+msgid "https://en.wikipedia.org/wiki/Calcium"
+msgstr "https://tr.wikipedia.org/wiki/Kalsiyum"
+
+#: src/periodic_table_data.py:1037
+msgid ""
+"Calcium is a chemical element with symbol Ca and atomic number 20. Calcium is a soft gray alkaline earth metal, fifth-most-abundant element by mass in the Earth's crust. The ion Ca2+ is also "
+"the fifth-most-abundant dissolved ion in seawater by both molarity and mass, after sodium, chloride, magnesium, and sulfate."
+msgstr ""
+"Kalsiyum, Ca kimyasal sembolüne ve 20 atom numarasına sahip bir kimyasal elementtir. Yumuşak, gri renkte bir toprak alkali metaldir ve kütle bakımından Dünya kabuğunda en bol bulunan beşinci "
+"elementtir. Ca²⁺ iyonu da deniz suyunda hem molarite hem de kütle açısından, sodyum, klorür, magnezyum ve sülfattan sonra, en bol bulunan beşinci çözünmüş iyondur."
+
+#: src/periodic_table_data.py:1084
+msgid "Scandium"
+msgstr "Skandiyum"
+
+#: src/periodic_table_data.py:1085 src/periodic_table_data.py:2224 src/periodic_table_data.py:2282 src/periodic_table_data.py:2610 src/periodic_table_data.py:3160 src/periodic_table_data.py:3212
+#: src/periodic_table_data.py:3317 src/periodic_table_data.py:3419 src/periodic_table_data.py:3521 src/periodic_table_data.py:3572 src/periodic_table_data.py:3623 src/periodic_table_data.py:3674
+#: src/periodic_table_data.py:3725 src/periodic_table_data.py:3878 src/periodic_table_data.py:4179 src/periodic_table_data.py:4228 src/periodic_table_data.py:4376 src/periodic_table_data.py:5073
+msgid "silvery white"
+msgstr "gümüşi beyaz"
+
+#: src/periodic_table_data.py:1088 src/periodic_table_data.py:1154 src/periodic_table_data.py:1221 src/periodic_table_data.py:1289 src/periodic_table_data.py:1358 src/periodic_table_data.py:1428
+#: src/periodic_table_data.py:1499 src/periodic_table_data.py:1571 src/periodic_table_data.py:1644 src/periodic_table_data.py:1718 src/periodic_table_data.py:2227 src/periodic_table_data.py:2285
+#: src/periodic_table_data.py:2337 src/periodic_table_data.py:2390 src/periodic_table_data.py:2466 src/periodic_table_data.py:2515 src/periodic_table_data.py:2564 src/periodic_table_data.py:2613
+#: src/periodic_table_data.py:2661 src/periodic_table_data.py:2710 src/periodic_table_data.py:3933 src/periodic_table_data.py:3984 src/periodic_table_data.py:4033 src/periodic_table_data.py:4082
+#: src/periodic_table_data.py:4133 src/periodic_table_data.py:4182 src/periodic_table_data.py:4231 src/periodic_table_data.py:4280 src/periodic_table_data.py:4329 src/periodic_table_data.py:5517
+#: src/periodic_table_data.py:5566 src/periodic_table_data.py:5613 src/periodic_table_data.py:5660 src/periodic_table_data.py:5707 src/periodic_table_data.py:5895
+msgid "transition metal"
+msgstr "geçiş metali"
+
+#: src/periodic_table_data.py:1098
+msgid "https://en.wikipedia.org/wiki/Scandium"
+msgstr "https://tr.wikipedia.org/wiki/Skandiyum"
+
+#: src/periodic_table_data.py:1102
+msgid ""
+"Scandium is a chemical element with symbol Sc and atomic number 21. A silvery-white metallic d-block element, it has historically been sometimes classified as a rare earth element, together "
+"with yttrium and the lanthanoids. It was discovered in 1879 by spectral analysis of the minerals euxenite and gadolinite from Scandinavia."
+msgstr ""
+"Skandiyum, Sc kimyasal sembolüne ve 21 atom numarasına sahip bir kimyasal elementtir. Gümüşi beyaz renkte, metalik bir d-blok elementtir ve tarihsel olarak itriyum ve lantanitlerle birlikte "
+"nadir toprak elementleri arasında sınıflandırılmıştır. 1879 yılında, İskandinavya’dan gelen euxenit ve gadolinit minerallerinin tayf analizi ile keşfedilmiştir."
+
+#: src/periodic_table_data.py:1150
+msgid "Titanium"
+msgstr "Titanyum"
+
+#: src/periodic_table_data.py:1151
+msgid "silvery grey-white metallic"
+msgstr "gümüşi gri-beyaz metalik"
+
+#: src/periodic_table_data.py:1164
+msgid "https://en.wikipedia.org/wiki/Titanium"
+msgstr "https://tr.wikipedia.org/wiki/Titanyum"
+
+#: src/periodic_table_data.py:1168
+msgid ""
+"Titanium is a chemical element with symbol Ti and atomic number 22. It is a lustrous transition metal with a silver color, low density and high strength. It is highly resistant to corrosion in "
+"sea water, aqua regia and chlorine."
+msgstr ""
+"Titanyum, Ti kimyasal sembolüne ve 22 atom numarasına sahip bir kimyasal elementtir. Gümüş renginde, parlak, düşük yoğunluklu ve yüksek dayanımlı bir geçiş metalidir. Deniz suyuna, kral suyuna "
+"ve klora karşı yüksek derecede korozyon direncine sahiptir."
+
+#: src/periodic_table_data.py:1217
+msgid "Vanadium"
+msgstr "Vanadyum"
+
+#: src/periodic_table_data.py:1218
+msgid "blue-silver-grey metal"
+msgstr "mavi-gümüşi-gri metal"
+
+#: src/periodic_table_data.py:1231
+msgid "https://en.wikipedia.org/wiki/Vanadium"
+msgstr "https://tr.wikipedia.org/wiki/Vanadyum"
+
+#: src/periodic_table_data.py:1235
+msgid ""
+"Vanadium is a chemical element with symbol V and atomic number 23. It is a hard, silvery grey, ductile and malleable transition metal. The element is found only in chemically combined form in "
+"nature, but once isolated artificially, the formation of an oxide layer stabilizes the free metal somewhat against further oxidation."
+msgstr ""
+"Vanadyum, V kimyasal sembolüne ve 23 atom numarasına sahip bir kimyasal elementtir. Sert, gümüşi gri renkte, sünek ve dövülebilir bir geçiş metalidir. Doğada yalnızca kimyasal bileşikler "
+"halinde bulunur, ancak yapay olarak izole edildiğinde, yüzeyinde oluşan oksit tabakası serbest metali kısmen daha fazla oksidasyona karşı dengeler."
+
+#: src/periodic_table_data.py:1285
+msgid "Chromium"
+msgstr "Krom"
+
+#: src/periodic_table_data.py:1286 src/periodic_table_data.py:1355 src/periodic_table_data.py:4975
+msgid "silvery metallic"
+msgstr "gümüşi metalik"
+
+#: src/periodic_table_data.py:1299
+msgid "https://en.wikipedia.org/wiki/Chromium"
+msgstr "https://tr.wikipedia.org/wiki/Krom"
+
+#: src/periodic_table_data.py:1303
+msgid ""
+"Chromium is a chemical element with symbol Cr and atomic number 24. It is the first element in Group 6. It is a steely-gray, lustrous, hard and brittle metal which takes a high polish, resists "
+"tarnishing, and has a high melting point."
+msgstr ""
+"Krom, Cr kimyasal sembolüne ve 24 atom numarasına sahip bir kimyasal elementtir. 6. grubun ilk elementidir. Çelik grisi renkte, parlak, sert ve kırılgan bir metaldir; yüksek derecede "
+"cilalanabilir, kararmaya karşı dirençlidir ve yüksek bir erime noktasına sahiptir."
+
+#: src/periodic_table_data.py:1354
+msgid "Manganese"
+msgstr "Manganez"
+
+#: src/periodic_table_data.py:1368
+msgid "https://en.wikipedia.org/wiki/Manganese"
+msgstr "https://tr.wikipedia.org/wiki/Manganez"
+
+#: src/periodic_table_data.py:1372
+msgid ""
+"Manganese is a chemical element with symbol Mn and atomic number 25. It is not found as a free element in nature; it is often found in combination with iron, and in many minerals. Manganese is "
+"a metal with important industrial metal alloy uses, particularly in stainless steels."
+msgstr ""
+"Manganez, Mn kimyasal sembolüne ve 25 atom numarasına sahip bir kimyasal elementtir. Doğada serbest element olarak bulunmaz; genellikle demirle birlikte ve birçok mineralde bulunur. Manganez, "
+"özellikle paslanmaz çeliklerde olmak üzere önemli endüstriyel alaşım uygulamalarına sahip bir metaldir."
+
+#: src/periodic_table_data.py:1424
+msgid "Iron"
+msgstr "Demir"
+
+#: src/periodic_table_data.py:1425
+msgid "lustrous metallic with a grayish tinge"
+msgstr "parlak, gri tonlu metalik"
+
+#: src/periodic_table_data.py:1438
+msgid "https://en.wikipedia.org/wiki/Iron"
+msgstr "https://tr.wikipedia.org/wiki/Demir"
+
+#: src/periodic_table_data.py:1442
+msgid ""
+"Iron is a chemical element with symbol Fe (from Latin:ferrum) and atomic number 26. It is a metal in the first transition series. It is by mass the most common element on Earth, forming much of "
+"Earth's outer and inner core."
+msgstr ""
+"Demir, Fe kimyasal sembolüne (Latince: ferrum) ve 26 atom numarasına sahip bir kimyasal elementtir. Birinci geçiş serisinde yer alan bir metaldir. Kütle bakımından Dünya’daki en yaygın "
+"elementtir ve Dünya’nın dış ve iç çekirdeğinin büyük bölümünü oluşturur."
+
+#: src/periodic_table_data.py:1495
+msgid "Cobalt"
+msgstr "Kobalt"
+
+#: src/periodic_table_data.py:1496
+msgid "hard lustrous gray metal"
+msgstr "sert, parlak gri metal"
+
+#: src/periodic_table_data.py:1509
+msgid "https://en.wikipedia.org/wiki/Cobalt"
+msgstr "https://tr.wikipedia.org/wiki/Kobalt"
+
+#: src/periodic_table_data.py:1513
+msgid ""
+"Cobalt is a chemical element with symbol Co and atomic number 27. Like nickel, cobalt in the Earth's crust is found only in chemically combined form, save for small deposits found in alloys of "
+"natural meteoric iron. The free element, produced by reductive smelting, is a hard, lustrous, silver-gray metal."
+msgstr ""
+"Kobalt, Co kimyasal sembolüne ve 27 atom numarasına sahip bir kimyasal elementtir. Nikel gibi, Dünya’nın kabuğunda yalnızca kimyasal bileşikler halinde bulunur; yalnızca doğal meteorit demiri "
+"alaşımlarında küçük birikintiler hâlinde serbest bulunur. İndirgeme ergitmesiyle elde edilen serbest element, sert, parlak, gümüşi gri bir metaldir."
+
+#: src/periodic_table_data.py:1567
+msgid "Nickel"
+msgstr "Nikel"
+
+#: src/periodic_table_data.py:1568
+msgid "lustrous, metallic, and silver with a gold tinge"
+msgstr "parlak, metalik, altın tonlu gümüş"
+
+#: src/periodic_table_data.py:1581
+msgid "https://en.wikipedia.org/wiki/Nickel"
+msgstr "https://tr.wikipedia.org/wiki/Nikel"
+
+#: src/periodic_table_data.py:1585
+msgid ""
+"Nickel is a chemical element with symbol Ni and atomic number 28. It is a silvery-white lustrous metal with a slight golden tinge. Nickel belongs to the transition metals and is hard and "
+"ductile."
+msgstr ""
+"Nikel, Ni kimyasal sembolüne ve 28 atom numarasına sahip bir kimyasal elementtir. Hafif altın tonlu, gümüşi beyaz renkte parlak bir metaldir. Nikel, geçiş metalleri grubuna aittir ve sert, "
+"sünek bir metaldir."
+
+#: src/periodic_table_data.py:1640
+msgid "Copper"
+msgstr "Bakır"
+
+#: src/periodic_table_data.py:1641
+msgid "red-orange metallic luster"
+msgstr "kırmızı-turuncu metalik parlaklık"
+
+#: src/periodic_table_data.py:1654
+msgid "https://en.wikipedia.org/wiki/Copper"
+msgstr "https://tr.wikipedia.org/wiki/Bak%C4%B1r"
+
+#: src/periodic_table_data.py:1658
+msgid ""
+"Copper is a chemical element with symbol Cu (from Latin:cuprum) and atomic number 29. It is a soft, malleable and ductile metal with very high thermal and electrical conductivity. A freshly "
+"exposed surface of pure copper has a reddish-orange color."
+msgstr ""
+"Bakır, Cu kimyasal sembolüne (Latince: cuprum) ve 29 atom numarasına sahip bir kimyasal elementtir. Yumuşak, dövülebilir ve sünek bir metaldir; çok yüksek ısıl ve elektriksel iletkenliğe "
+"sahiptir. Saf bakırın yeni açığa çıkmış yüzeyi kırmızımsı-turuncu renktedir."
+
+#: src/periodic_table_data.py:1714
+msgid "Zinc"
+msgstr "Çinko"
+
+#: src/periodic_table_data.py:1715
+msgid "silver-gray"
+msgstr "gümüşi gri"
+
+#: src/periodic_table_data.py:1728
+msgid "https://en.wikipedia.org/wiki/Zinc"
+msgstr "https://tr.wikipedia.org/wiki/%C3%87inko"
+
+#: src/periodic_table_data.py:1732
+msgid ""
+"Zinc, in commerce also spelter, is a chemical element with symbol Zn and atomic number 30. It is the first element of group 12 of the periodic table. In some respects zinc is chemically similar "
+"to magnesium:its ion is of similar size and its only common oxidation state is +2."
+msgstr ""
+"Çinko (ticarette spelter olarak da bilinir), Zn kimyasal sembolüne ve 30 atom numarasına sahip bir kimyasal elementtir. Periyodik tablonun 12. grubunun ilk elementidir. Bazı açılardan çinko "
+"kimyasal olarak magnezyuma benzer: iyonu benzer boyuttadır ve tek yaygın oksidasyon durumu +2’dir."
+
+#: src/periodic_table_data.py:1780
+msgid "Gallium"
+msgstr "Galyum"
+
+#: src/periodic_table_data.py:1781
+msgid "silver-white"
+msgstr "gümüşi beyaz"
+
+#: src/periodic_table_data.py:1794
+msgid "https://en.wikipedia.org/wiki/Gallium"
+msgstr "https://tr.wikipedia.org/wiki/Galyum"
+
+#: src/periodic_table_data.py:1798
+msgid ""
+"Gallium is a chemical element with symbol Ga and atomic number 31. Elemental gallium does not occur in free form in nature, but as the gallium(III) compounds that are in trace amounts in zinc "
+"ores and in bauxite. Gallium is a soft, silvery metal, and elemental gallium is a brittle solid at low temperatures, and melts at 29.76 °C (85.57 °F) (slightly above room temperature)."
+msgstr ""
+"Galyum, Ga kimyasal sembolüne ve 31 atom numarasına sahip bir kimyasal elementtir. Elementel galyum doğada serbest halde bulunmaz; çinko cevherlerinde ve boksitte eser miktarda bulunan "
+"galyum(III) bileşikleri halinde bulunur. Galyum yumuşak, gümüşi bir metaldir; elementel galyum düşük sıcaklıklarda kırılgan bir katı olup 29,76 °C’de (85,57 °F) erir (oda sıcaklığının biraz "
+"üzerinde)."
+
+#: src/periodic_table_data.py:1829
+msgid "Germanium"
+msgstr "Germanyum"
+
+#: src/periodic_table_data.py:1830
+msgid "grayish-white"
+msgstr "grimsi beyaz"
+
+#: src/periodic_table_data.py:1843
+msgid "https://en.wikipedia.org/wiki/Germanium"
+msgstr "https://tr.wikipedia.org/wiki/Germanyum"
+
+#: src/periodic_table_data.py:1847
+msgid ""
+"Germanium is a chemical element with symbol Ge and atomic number 32. It is a lustrous, hard, grayish-white metalloid in the carbon group, chemically similar to its group neighbors tin and "
+"silicon. Purified germanium is a semiconductor, with an appearance most similar to elemental silicon."
+msgstr ""
+"Germanyum, Ge kimyasal sembolüne ve 32 atom numarasına sahip bir kimyasal elementtir. Parlak, sert, grimsi beyaz bir yarı metal olup karbon grubunda yer alır ve kimyasal açıdan aynı gruptaki "
+"kalay ve silisyuma benzer. Arıtılmış germanyum bir yarı iletkendir ve görünüş olarak en çok elementel silisyuma benzer."
+
+#: src/periodic_table_data.py:1879
+msgid "Arsenic"
+msgstr "Arsenik"
+
+#: src/periodic_table_data.py:1880
+msgid "metallic grey"
+msgstr "metalik gri"
+
+#: src/periodic_table_data.py:1893
+msgid "https://en.wikipedia.org/wiki/Arsenic"
+msgstr "https://tr.wikipedia.org/wiki/Arsenik"
+
+#: src/periodic_table_data.py:1897
+msgid ""
+"Arsenic is a chemical element with symbol As and atomic number 33. Arsenic occurs in many minerals, usually in conjunction with sulfur and metals, and also as a pure elemental crystal. Arsenic "
+"is a metalloid."
+msgstr ""
+"Arsenik, As kimyasal sembolüne ve 33 atom numarasına sahip bir kimyasal elementtir. Pek çok mineralde bulunur, genellikle kükürt ve metallerle birlikte ve ayrıca saf elementel kristal halinde "
+"de rastlanır. Arsenik bir yarı metaldir."
+
+#: src/periodic_table_data.py:1930
+msgid "Selenium"
+msgstr "Selenyum"
+
+#: src/periodic_table_data.py:1931
+msgid "black, red, and gray (not pictured) allotropes"
+msgstr "siyah, kırmızı ve gri (gösterilmemiş) allotroplar"
+
+#: src/periodic_table_data.py:1944
+msgid "https://en.wikipedia.org/wiki/Selenium"
+msgstr "https://tr.wikipedia.org/wiki/Selenyum"
+
+#: src/periodic_table_data.py:1948
+msgid ""
+"Selenium is a chemical element with symbol Se and atomic number 34. It is a nonmetal with properties that are intermediate between those of its periodic table column-adjacent chalcogen elements "
+"sulfur and tellurium. It rarely occurs in its elemental state in nature, or as pure ore compounds."
+msgstr ""
+"Selenyum, Se kimyasal sembolüne ve 34 atom numarasına sahip bir kimyasal elementtir. Bir ametaldir ve özellikleri periyodik tablodaki aynı sütunda bulunan kükürt ve tellür arasındadır. Doğada "
+"elementel halde veya saf cevher bileşikleri halinde nadiren bulunur."
+
+#: src/periodic_table_data.py:1982
+msgid "Bromine"
+msgstr "Brom"
+
+#: src/periodic_table_data.py:1995 src/periodic_table_data.py:4338 src/periodic_table_data.py:5904
+msgid "Liquid"
+msgstr "Sıvı"
+
+#: src/periodic_table_data.py:1996
+msgid "https://en.wikipedia.org/wiki/Bromine"
+msgstr "https://tr.wikipedia.org/wiki/Brom"
+
+#: src/periodic_table_data.py:2035
+msgid "Krypton"
+msgstr "Kripton"
+
+#: src/periodic_table_data.py:2036
+msgid "colorless gas, exhibiting a whitish glow in a high electric field"
+msgstr "renksiz gaz, yüksek voltajlı bir elektrik alanında beyazımsı bir parıltı yayar"
+
+#: src/periodic_table_data.py:2049
+msgid "https://en.wikipedia.org/wiki/Krypton"
+msgstr "https://tr.wikipedia.org/wiki/Kripton"
+
+#: src/periodic_table_data.py:2110
+msgid "Rubidium"
+msgstr "Rubidyum"
+
+#: src/periodic_table_data.py:2111
+msgid "grey white"
+msgstr "gri beyaz"
+
+#: src/periodic_table_data.py:2124
+msgid "https://en.wikipedia.org/wiki/Rubidium"
+msgstr "https://tr.wikipedia.org/wiki/Rubidyum"
+
+#: src/periodic_table_data.py:2128
+msgid ""
+"Rubidium is a chemical element with symbol Rb and atomic number 37. Rubidium is a soft, silvery-white metallic element of the alkali metal group, with an atomic mass of 85.4678. Elemental "
+"rubidium is highly reactive, with properties similar to those of other alkali metals, such as very rapid oxidation in air."
+msgstr ""
+"Rubidyum, Rb kimyasal sembolüne ve 37 atom numarasına sahip bir kimyasal elementtir. Alkali metaller grubunda yer alan yumuşak, gümüşi beyaz metalik bir elementtir ve 85,4678 atom kütlesine "
+"sahiptir. Elementel rubidyum son derece reaktiftir; hava ile çok hızlı oksidasyon gibi diğer alkali metallerle benzer özellikler gösterir."
+
+#: src/periodic_table_data.py:2166
+msgid "Strontium"
+msgstr "Stronsiyum"
+
+#: src/periodic_table_data.py:2180
+msgid "https://en.wikipedia.org/wiki/Strontium"
+msgstr "https://tr.wikipedia.org/wiki/Stronsiyum"
+
+#: src/periodic_table_data.py:2184
+msgid ""
+"Strontium is a chemical element with symbol Sr and atomic number 38. An alkaline earth metal, strontium is a soft silver-white or yellowish metallic element that is highly reactive chemically. "
+"The metal turns yellow when it is exposed to air."
+msgstr ""
+"Stronsiyum, Sr kimyasal sembolüne ve 38 atom numarasına sahip bir kimyasal elementtir. Bir toprak alkali metal olan stronsiyum, yumuşak, gümüşi beyaz veya sarımsı renkte, kimyasal olarak yüksek "
+"derecede reaktif bir elementtir. Havaya maruz kaldığında sararır."
+
+#: src/periodic_table_data.py:2223
+msgid "Yttrium"
+msgstr "İtriyum"
+
+#: src/periodic_table_data.py:2237
+msgid "https://en.wikipedia.org/wiki/Yttrium"
+msgstr "https://tr.wikipedia.org/wiki/%C4%B0triyum"
+
+#: src/periodic_table_data.py:2281
+msgid "Zirconium"
+msgstr "Zirkonyum"
+
+#: src/periodic_table_data.py:2295
+msgid "https://en.wikipedia.org/wiki/Zirconium"
+msgstr "https://tr.wikipedia.org/wiki/Zirkonyum"
+
+#: src/periodic_table_data.py:2333
+msgid "Niobium"
+msgstr "Niyobyum"
+
+#: src/periodic_table_data.py:2334
+msgid "gray metallic, bluish when oxidized"
+msgstr "gri metalik, oksitlendiğinde mavimsi"
+
+#: src/periodic_table_data.py:2347
+msgid "https://en.wikipedia.org/wiki/Niobium"
+msgstr "https://tr.wikipedia.org/wiki/Niyobyum"
+
+#: src/periodic_table_data.py:2351
+msgid ""
+"Niobium, formerly columbium, is a chemical element with symbol Nb (formerly Cb) and atomic number 41. It is a soft, grey, ductile transition metal, which is often found in the pyrochlore "
+"mineral, the main commercial source for niobium, and columbite. The name comes from Greek mythology:Niobe, daughter of Tantalus since it is so similar to tantalum."
+msgstr ""
+"Niyobyum (eski adıyla kolumbiyum), Nb kimyasal sembolüne (eski adıyla Cb) ve 41 atom numarasına sahip bir kimyasal elementtir. Yumuşak, gri renkte, sünek bir geçiş metalidir ve genellikle "
+"niyobyumun ana ticari kaynağı olan piroklor minerali ile kolumbitte bulunur. Adı Yunan mitolojisinden gelir: Tantalos’un kızı Niobe’den, çünkü tantaluma büyük benzerlik gösterir."
+
+#: src/periodic_table_data.py:2386
+msgid "Molybdenum"
+msgstr "Molibden"
+
+#: src/periodic_table_data.py:2387
+msgid "gray metallic"
+msgstr "gri metalik"
+
+#: src/periodic_table_data.py:2400
+msgid "https://en.wikipedia.org/wiki/Molybdenum"
+msgstr "https://tr.wikipedia.org/wiki/Molibden"
+
+#: src/periodic_table_data.py:2404
+msgid ""
+"Molybdenum is a chemical element with symbol Mo and atomic number 42. The name is from Neo-Latin molybdaenum, from Ancient Greek Μόλυβδος molybdos, meaning lead, since its ores were confused "
+"with lead ores. Molybdenum minerals have been known throughout history, but the element was discovered (in the sense of differentiating it as a new entity from the mineral salts of other "
+"metals) in 1778 by Carl Wilhelm Scheele."
+msgstr ""
+"Molibden, Mo kimyasal sembolüne ve 42 atom numarasına sahip bir kimyasal elementtir. Adı Yeni Latince molybdaenum’dan, bu da Antik Yunanca Μόλυβδος (molybdos, kurşun) sözcüğünden türetilmiştir; "
+"çünkü cevherleri uzun süre kurşun cevherleriyle karıştırılmıştır. Molibden mineralleri tarih boyunca biliniyordu, ancak element olarak (diğer metallerin mineral tuzlarından ayrı, yeni bir "
+"varlık olarak) 1778’de Carl Wilhelm Scheele tarafından keşfedilmiştir."
+
+#: src/periodic_table_data.py:2462
+msgid "Technetium"
+msgstr "Teknetyum"
+
+#: src/periodic_table_data.py:2463
+msgid "shiny gray metal"
+msgstr "parlak gri metal"
+
+#: src/periodic_table_data.py:2476
+msgid "https://en.wikipedia.org/wiki/Technetium"
+msgstr "https://tr.wikipedia.org/wiki/Teknetyum"
+
+#: src/periodic_table_data.py:2480
+msgid ""
+"Technetium (/tɛkˈniːʃiəm/) is a chemical element with symbol Tc and atomic number 43. It is the element with the lowest atomic number in the periodic table that has no stable isotopes:every "
+"form of it is radioactive. Nearly all technetium is produced synthetically, and only minute amounts are found in nature."
+msgstr ""
+"Teknetyum (/tɛkˈniːʃiəm/), Tc kimyasal sembolüne ve 43 atom numarasına sahip bir kimyasal elementtir. Periyodik tablodaki en düşük atom numarasına sahip ve kararlı izotopu olmayan elementtir; "
+"tüm formları radyoaktiftir. Neredeyse tüm teknetyum yapay olarak üretilir, doğada yalnızca çok küçük miktarlarda bulunur."
+
+#: src/periodic_table_data.py:2511
+msgid "Ruthenium"
+msgstr "Rutenyum"
+
+#: src/periodic_table_data.py:2525
+msgid "https://en.wikipedia.org/wiki/Ruthenium"
+msgstr "https://tr.wikipedia.org/wiki/Rutenyum"
+
+#: src/periodic_table_data.py:2529
+msgid ""
+"Ruthenium is a chemical element with symbol Ru and atomic number 44. It is a rare transition metal belonging to the platinum group of the periodic table. Like the other metals of the platinum "
+"group, ruthenium is inert to most other chemicals."
+msgstr ""
+"Rutenyum, Ru kimyasal sembolüne ve 44 atom numarasına sahip bir kimyasal elementtir. Periyodik tablonun platin grubuna ait nadir bir geçiş metalidir. Platin grubundaki diğer metaller gibi, "
+"rutenyum da çoğu kimyasal maddeye karşı tepkisizdir."
+
+#: src/periodic_table_data.py:2560
+msgid "Rhodium"
+msgstr "Rodyum"
+
+#: src/periodic_table_data.py:2574
+msgid "https://en.wikipedia.org/wiki/Rhodium"
+msgstr "https://tr.wikipedia.org/wiki/Rodyum"
+
+#: src/periodic_table_data.py:2578
+msgid "Rhodium is a chemical element with symbol Rh and atomic number 45. It is a rare, silvery-white, hard, and chemically inert transition metal. It is a member of the platinum group."
+msgstr "Rodyum, Rh kimyasal sembolüne ve 45 atom numarasına sahip bir kimyasal elementtir. Nadir, gümüşi beyaz, sert ve kimyasal olarak tepkisiz bir geçiş metalidir. Platin grubunun bir üyesidir."
+
+#: src/periodic_table_data.py:2609
+msgid "Palladium"
+msgstr "Paladyum"
+
+#: src/periodic_table_data.py:2623
+msgid "https://en.wikipedia.org/wiki/Palladium"
+msgstr "https://tr.wikipedia.org/wiki/Paladyum"
+
+#: src/periodic_table_data.py:2627
+msgid ""
+"Palladium is a chemical element with symbol Pd and atomic number 46. It is a rare and lustrous silvery-white metal discovered in 1803 by William Hyde Wollaston. He named it after the asteroid "
+"Pallas, which was itself named after the epithet of the Greek goddess Athena, acquired by her when she slew Pallas."
+msgstr ""
+"Paladyum, Pd kimyasal sembolüne ve 46 atom numarasına sahip bir kimyasal elementtir. Nadir bulunan, parlak gümüşi beyaz bir metaldir ve 1803 yılında William Hyde Wollaston tarafından "
+"keşfedilmiştir. Adını, Pallas adlı asteroitten alır; bu asteroid de Yunan tanrıçası Athena’nın, Pallas’ı öldürdüğünde aldığı sıfattan esinlenmiştir."
+
+#: src/periodic_table_data.py:2657
+msgid "Silver"
+msgstr "Gümüş"
+
+#: src/periodic_table_data.py:2658
+msgid "lustrous white metal"
+msgstr "parlak beyaz metal"
+
+#: src/periodic_table_data.py:2671
+msgid "https://en.wikipedia.org/wiki/Silver"
+msgstr "https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F"
+
+#: src/periodic_table_data.py:2706
+msgid "Cadmium"
+msgstr "Kadmiyum"
+
+#: src/periodic_table_data.py:2707
+msgid "silvery bluish-gray metallic"
+msgstr "gümüşi mavimsi-gri metalik"
+
+#: src/periodic_table_data.py:2720
+msgid "https://en.wikipedia.org/wiki/Cadmium"
+msgstr "https://tr.wikipedia.org/wiki/Kadmiyum"
+
+#: src/periodic_table_data.py:2724
+msgid ""
+"Cadmium is a chemical element with symbol Cd and atomic number 48. This soft, bluish-white metal is chemically similar to the two other stable metals in group 12, zinc and mercury. Like zinc, "
+"it prefers oxidation state +2 in most of its compounds and like mercury it shows a low melting point compared to transition metals."
+msgstr ""
+"Kadmiyum, Cd kimyasal sembolüne ve 48 atom numarasına sahip bir kimyasal elementtir. Yumuşak, mavimsi beyaz renkte bir metaldir ve kimyasal olarak 12. gruptaki iki kararlı metal olan çinko ve "
+"cıvaya benzer. Çinko gibi, bileşiklerinin çoğunda +2 oksidasyon durumunu tercih eder ve cıva gibi, geçiş metallerine kıyasla düşük bir erime noktasına sahiptir."
+
+#: src/periodic_table_data.py:2755
+msgid "Indium"
+msgstr "İndiyum"
+
+#: src/periodic_table_data.py:2756 src/periodic_table_data.py:2857
+msgid "silvery lustrous gray"
+msgstr "parlak gümüşi gri"
+
+#: src/periodic_table_data.py:2769
+msgid "https://en.wikipedia.org/wiki/Indium"
+msgstr "https://tr.wikipedia.org/wiki/%C4%B0ndiyum"
+
+#: src/periodic_table_data.py:2773
+msgid ""
+"Indium is a chemical element with symbol In and atomic number 49. It is a post-transition metallic element that is rare in Earth's crust. The metal is very soft, malleable and easily fusible, "
+"with a melting point higher than sodium, but lower than lithium or tin."
+msgstr ""
+"İndiyum, In kimyasal sembolüne ve 49 atom numarasına sahip bir kimyasal elementtir. Yeryüzü kabuğunda nadir bulunan bir geçiş sonrası metal elementtir. Metal çok yumuşak, dövülebilir ve kolayca "
+"eriyebilen bir yapıya sahiptir; erime noktası sodyumdan yüksek, ancak lityum ve kalaydan düşüktür."
+
+#: src/periodic_table_data.py:2805
+msgid "Tin"
+msgstr "Kalay"
+
+#: src/periodic_table_data.py:2806
+msgid "silvery-white (beta, β) or gray (alpha, α)"
+msgstr "gümüşi beyaz (beta, β) veya gri (alfa, α)"
+
+#: src/periodic_table_data.py:2819
+msgid "https://en.wikipedia.org/wiki/Tin"
+msgstr "https://tr.wikipedia.org/wiki/Kalay"
+
+#: src/periodic_table_data.py:2823
+msgid ""
+"Tin is a chemical element with the symbol Sn (for Latin:stannum) and atomic number 50. It is a main group metal in group 14 of the periodic table. Tin shows a chemical similarity to both "
+"neighboring group-14 elements, germanium and lead, and has two possible oxidation states, +2 and the slightly more stable +4."
+msgstr ""
+"Kalay, Sn kimyasal sembolüne (Latince: stannum) ve 50 atom numarasına sahip bir kimyasal elementtir. Periyodik tabloda 14. grupta yer alan bir ana grup metalidir. Kalay, aynı gruptaki komşu "
+"elementler olan germanyum ve kurşun ile kimyasal benzerlik gösterir ve iki olası oksidasyon durumuna sahiptir: +2 ve daha kararlı olan +4."
+
+#: src/periodic_table_data.py:2856
+msgid "Antimony"
+msgstr "Antimon"
+
+#: src/periodic_table_data.py:2870
+msgid "https://en.wikipedia.org/wiki/Antimony"
+msgstr "https://tr.wikipedia.org/wiki/Antimon"
+
+#: src/periodic_table_data.py:2874
+msgid ""
+"Antimony is a chemical element with symbol Sb (from Latin:stibium) and atomic number 51. A lustrous gray metalloid, it is found in nature mainly as the sulfide mineral stibnite (Sb2S3). "
+"Antimony compounds have been known since ancient times and were used for cosmetics; metallic antimony was also known, but it was erroneously identified as lead upon its discovery."
+msgstr ""
+"Antimon, Sb kimyasal sembolüne (Latince: stibium) ve 51 atom numarasına sahip bir kimyasal elementtir. Parlak gri bir yarı metal olup doğada çoğunlukla sülfür minerali stibnit (Sb2S3) halinde "
+"bulunur. Antimon bileşikleri antik çağlardan beri bilinmektedir ve kozmetiklerde kullanılmıştır; metal antimon da biliniyordu ancak keşfi sırasında yanlışlıkla kurşun olarak tanımlanmıştır."
+
+#: src/periodic_table_data.py:2908
+msgid "Tellurium"
+msgstr "Tellür"
+
+#: src/periodic_table_data.py:2922
+msgid "https://en.wikipedia.org/wiki/Tellurium"
+msgstr "https://tr.wikipedia.org/wiki/Tell%C3%BCr"
+
+#: src/periodic_table_data.py:2926
+msgid "Tellurium is a chemical element with symbol Te and atomic number 52. It is a brittle, mildly toxic, rare, silver-white metalloid. Tellurium is chemically related to selenium and sulfur."
+msgstr ""
+"Tellür, Te kimyasal sembolüne ve 52 atom numarasına sahip bir kimyasal elementtir. Kırılgan, hafif zehirli, nadir bulunan, gümüşi beyaz bir yarı metaldir. Tellür, kimyasal olarak selenyum ve "
+"kükürt ile ilişkilidir."
+
+#: src/periodic_table_data.py:2961
+msgid "Iodine"
+msgstr "İyot"
+
+#: src/periodic_table_data.py:2962
+msgid "lustrous metallic gray, violet as a gas"
+msgstr "parlak metalik gri, gaz halinde mor"
+
+#: src/periodic_table_data.py:2975
+msgid "https://en.wikipedia.org/wiki/Iodine"
+msgstr "https://tr.wikipedia.org/wiki/%C4%B0yot"
+
+#: src/periodic_table_data.py:2979
+msgid ""
+"Iodine is a chemical element with symbol I and atomic number 53. The name is from Greek ἰοειδής ioeidēs, meaning violet or purple, due to the color of iodine vapor. Iodine and its compounds are "
+"primarily used in nutrition, and industrially in the production of acetic acid and certain polymers."
+msgstr ""
+"İyot, I kimyasal sembolüne ve 53 atom numarasına sahip bir kimyasal elementtir. Adı, iyot buharının renginden dolayı Yunanca ἰοειδής (ioeidēs) kelimesinden türemiştir ve mor/morumsu anlamına "
+"gelir. İyot ve bileşikleri öncelikle beslenmede, ayrıca endüstriyel olarak asetik asit ve bazı polimerlerin üretiminde kullanılır."
+
+#: src/periodic_table_data.py:3010
+msgid "Xenon"
+msgstr "Ksenon"
+
+#: src/periodic_table_data.py:3011
+msgid "colorless gas, exhibiting a blue glow when placed in a high voltage electric field"
+msgstr "renksiz gaz, yüksek voltajlı bir elektrik alanına yerleştirildiğinde mavi bir parıltı yayar"
+
+#: src/periodic_table_data.py:3024
+msgid "https://en.wikipedia.org/wiki/Xenon"
+msgstr "https://tr.wikipedia.org/wiki/Ksenon"
+
+#: src/periodic_table_data.py:3028
+msgid ""
+"Xenon is a chemical element with symbol Xe and atomic number 54. It is a colorless, dense, odorless noble gas, that occurs in the Earth's atmosphere in trace amounts. Although generally "
+"unreactive, xenon can undergo a few chemical reactions such as the formation of xenon hexafluoroplatinate, the first noble gas compound to be synthesized."
+msgstr ""
+"Ksenon, Xe kimyasal sembolüne ve 54 atom numarasına sahip bir kimyasal elementtir. Renksiz, yoğun, kokusuz bir soy gazdır ve Dünya atmosferinde eser miktarda bulunur. Genellikle tepkimeye "
+"girmese de, ksenon bazı kimyasal reaksiyonlara girebilir; örneğin, ilk sentezlenen soy gaz bileşiği olan ksenon hekzafloroplatinatın oluşumu."
+
+#: src/periodic_table_data.py:3059
+msgid "Cesium"
+msgstr "Sezyum"
+
+#: src/periodic_table_data.py:3060
+msgid "silvery gold"
+msgstr "gümüşi altın"
+
+#: src/periodic_table_data.py:3073
+msgid "https://en.wikipedia.org/wiki/Cesium"
+msgstr "https://tr.wikipedia.org/wiki/Sezyum"
+
+#: src/periodic_table_data.py:3077
+msgid ""
+"Caesium or cesium is a chemical element with symbol Cs and atomic number 55. It is a soft, silvery-gold alkali metal with a melting point of 28 °C (82 °F), which makes it one of only five "
+"elemental metals that are liquid at or near room temperature. Caesium is an alkali metal and has physical and chemical properties similar to those of rubidium and potassium."
+msgstr ""
+"Sezyum (Caesium), Cs kimyasal sembolüne ve 55 atom numarasına sahip bir kimyasal elementtir. Yumuşak, gümüşi-altın renkli bir alkali metaldir ve 28 °C (82 °F) erime noktasına sahiptir; bu da "
+"onu oda sıcaklığında sıvı halde bulunabilen beş element metalinden biri yapar. Sezyum, fiziksel ve kimyasal özellikleri bakımından rubidyum ve potasyuma benzer."
+
+#: src/periodic_table_data.py:3109
+msgid "Barium"
+msgstr "Baryum"
+
+#: src/periodic_table_data.py:3123
+msgid "https://en.wikipedia.org/wiki/Barium"
+msgstr "https://tr.wikipedia.org/wiki/Baryum"
+
+#: src/periodic_table_data.py:3127
+msgid ""
+"Barium is a chemical element with symbol Ba and atomic number 56. It is the fifth element in Group 2, a soft silvery metallic alkaline earth metal. Because of its high chemical reactivity "
+"barium is never found in nature as a free element."
+msgstr ""
+"Baryum, Ba kimyasal sembolüne ve 56 atom numarasına sahip bir kimyasal elementtir. 2. grupta yer alan beşinci elementtir ve yumuşak, gümüşi renkli bir toprak alkali metaldir. Yüksek kimyasal "
+"reaktivitesi nedeniyle doğada asla serbest halde bulunmaz."
+
+#: src/periodic_table_data.py:3159
+msgid "Lanthanum"
+msgstr "Lantan"
+
+#: src/periodic_table_data.py:3163 src/periodic_table_data.py:3215 src/periodic_table_data.py:3268 src/periodic_table_data.py:3320 src/periodic_table_data.py:3371 src/periodic_table_data.py:3422
+#: src/periodic_table_data.py:3473 src/periodic_table_data.py:3524 src/periodic_table_data.py:3575 src/periodic_table_data.py:3626 src/periodic_table_data.py:3677 src/periodic_table_data.py:3728
+#: src/periodic_table_data.py:3779 src/periodic_table_data.py:3830 src/periodic_table_data.py:3881
+msgid "lanthanide"
+msgstr "lantanit"
+
+#: src/periodic_table_data.py:3173
+msgid "https://en.wikipedia.org/wiki/Lanthanum"
+msgstr "https://tr.wikipedia.org/wiki/Lantan"
+
+#: src/periodic_table_data.py:3177
+msgid ""
+"Lanthanum is a soft, ductile, silvery-white metallic chemical element with symbol La and atomic number 57. It tarnishes rapidly when exposed to air and is soft enough to be cut with a knife. It "
+"gave its name to the lanthanide series, a group of 15 similar elements between lanthanum and lutetium in the periodic table:it is also sometimes considered the first element of the 6th-period "
+"transition metals."
+msgstr ""
+"Lantan, La kimyasal sembolüne ve 57 atom numarasına sahip yumuşak, dövülebilir, gümüşi beyaz bir kimyasal elementtir. Havaya maruz kaldığında hızla matlaşır ve bıçakla kesilebilecek kadar "
+"yumuşaktır. Periyodik tabloda lantan ile lutesyum arasında yer alan 15 benzer elementten oluşan lantan serisine adını vermiştir; bazen 6. periyot geçiş metallerinin ilk elementi olarak da kabul "
+"edilir."
+
+#: src/periodic_table_data.py:3211
+msgid "Cerium"
+msgstr "Seryum"
+
+#: src/periodic_table_data.py:3225
+msgid "https://en.wikipedia.org/wiki/Cerium"
+msgstr "https://tr.wikipedia.org/wiki/Seryum"
+
+#: src/periodic_table_data.py:3229
+msgid ""
+"Cerium is a chemical element with symbol Ce and atomic number 58. It is a soft, silvery, ductile metal which easily oxidizes in air. Cerium was named after the dwarf planet Ceres (itself named "
+"after the Roman goddess of agriculture)."
+msgstr ""
+"Seryum, Ce kimyasal sembolüne ve 58 atom numarasına sahip bir kimyasal elementtir. Yumuşak, gümüşi, dövülebilir bir metaldir ve havada kolayca oksitlenir. Seryum, adını cüce gezegen Ceres’ten "
+"almıştır (Ceres, Roma tarım tanrıçasının adıdır)."
+
+#: src/periodic_table_data.py:3264
+msgid "Praseodymium"
+msgstr "Praseodim"
+
+#: src/periodic_table_data.py:3265
+msgid "grayish white"
+msgstr "grimsi beyaz"
+
+#: src/periodic_table_data.py:3278
+msgid "https://en.wikipedia.org/wiki/Praseodymium"
+msgstr "https://tr.wikipedia.org/wiki/Praseodim"
+
+#: src/periodic_table_data.py:3282
+msgid ""
+"Praseodymium is a chemical element with symbol Pr and atomic number 59. Praseodymium is a soft, silvery, malleable and ductile metal in the lanthanide group. It is valued for its magnetic, "
+"electrical, chemical, and optical properties."
+msgstr ""
+"Praseodim, Pr kimyasal sembolüne ve 59 atom numarasına sahip bir kimyasal elementtir. Lantanit grubunda yer alan yumuşak, gümüşi, dövülebilir ve sünek bir metaldir. Manyetik, elektriksel, "
+"kimyasal ve optik özellikleri nedeniyle değerlidir."
+
+#: src/periodic_table_data.py:3316
+msgid "Neodymium"
+msgstr "Neodim"
+
+#: src/periodic_table_data.py:3330
+msgid "https://en.wikipedia.org/wiki/Neodymium"
+msgstr "https://tr.wikipedia.org/wiki/Neodim"
+
+#: src/periodic_table_data.py:3334
+msgid ""
+"Neodymium is a chemical element with symbol Nd and atomic number 60. It is a soft silvery metal that tarnishes in air. Neodymium was discovered in 1885 by the Austrian chemist Carl Auer von "
+"Welsbach."
+msgstr ""
+"Neodim, Nd kimyasal sembolüne ve 60 atom numarasına sahip bir kimyasal elementtir. Yumuşak, gümüşi bir metaldir ve havada kararır. Neodim, 1885 yılında Avusturyalı kimyager Carl Auer von "
+"Welsbach tarafından keşfedilmiştir."
+
+#: src/periodic_table_data.py:3367
+msgid "Promethium"
+msgstr "Prometyum"
+
+#: src/periodic_table_data.py:3368
+msgid "metallic"
+msgstr "metalik"
+
+#: src/periodic_table_data.py:3381
+msgid "https://en.wikipedia.org/wiki/Promethium"
+msgstr "https://tr.wikipedia.org/wiki/Prometyum"
+
+#: src/periodic_table_data.py:3385
+msgid ""
+"Promethium, originally prometheum, is a chemical element with the symbol Pm and atomic number 61. All of its isotopes are radioactive; it is one of only two such elements that are followed in "
+"the periodic table by elements with stable forms, a distinction shared with technetium. Chemically, promethium is a lanthanide, which forms salts when combined with other elements."
+msgstr ""
+"Prometyum (eski adıyla prometheum), Pm kimyasal sembolüne ve 61 atom numarasına sahip bir kimyasal elementtir. Tüm izotopları radyoaktiftir; bu özelliği, periyodik tabloda kendisinden sonra "
+"kararlı izotopları bulunan sadece iki elementten biri yapar (diğeri teknesyumdur). Kimyasal olarak prometyum, diğer elementlerle birleştiğinde tuzlar oluşturan bir lantanit elementidir."
+
+#: src/periodic_table_data.py:3418
+msgid "Samarium"
+msgstr "Samaryum"
+
+#: src/periodic_table_data.py:3432
+msgid "https://en.wikipedia.org/wiki/Samarium"
+msgstr "https://tr.wikipedia.org/wiki/Samaryum"
+
+#: src/periodic_table_data.py:3436
+msgid ""
+"Samarium is a chemical element with symbol Sm and atomic number 62. It is a moderately hard silvery metal that readily oxidizes in air. Being a typical member of the lanthanide series, samarium "
+"usually assumes the oxidation state +3."
+msgstr ""
+"Samaryum, Sm kimyasal sembolüne ve 62 atom numarasına sahip bir kimyasal elementtir. Orta sertlikte, gümüşi bir metaldir ve havada kolayca oksitlenir. Tipik bir lantanit serisi üyesi olarak, "
+"genellikle +3 oksidasyon durumunu alır."
+
+#: src/periodic_table_data.py:3469
+msgid "Europium"
+msgstr "Europyum"
+
+#: src/periodic_table_data.py:3483
+msgid "https://en.wikipedia.org/wiki/Europium"
+msgstr "https://tr.wikipedia.org/wiki/Europyum"
+
+#: src/periodic_table_data.py:3487
+msgid ""
+"Europium is a chemical element with symbol Eu and atomic number 63. It was isolated in 1901 and is named after the continent of Europe. It is a moderately hard, silvery metal which readily "
+"oxidizes in air and water."
+msgstr ""
+"Europyum, Eu sembolüne ve 63 atom numarasına sahip bir kimyasal elementtir. 1901 yılında izole edilmiştir ve Avrupa kıtasının adını taşır. Havadaki ve sudaki oksijenle kolayca tepkimeye giren, "
+"orta sertlikte, gümüşi bir metaldir."
+
+#: src/periodic_table_data.py:3520
+msgid "Gadolinium"
+msgstr "Gadolinyum"
+
+#: src/periodic_table_data.py:3534
+msgid "https://en.wikipedia.org/wiki/Gadolinium"
+msgstr "https://tr.wikipedia.org/wiki/Gadolinyum"
+
+#: src/periodic_table_data.py:3538
+msgid "Gadolinium is a chemical element with symbol Gd and atomic number 64. It is a silvery-white, malleable and ductile rare-earth metal. It is found in nature only in combined (salt) form."
+msgstr ""
+"Gadolinyum, Gd sembolüne ve 64 atom numarasına sahip bir kimyasal elementtir. Gümüşi beyaz renkte, dövülebilir ve sünek bir nadir toprak metalidir. Doğada yalnızca bileşik (tuz) halinde bulunur."
+
+#: src/periodic_table_data.py:3571
+msgid "Terbium"
+msgstr "Terbiyum"
+
+#: src/periodic_table_data.py:3585
+msgid "https://en.wikipedia.org/wiki/Terbium"
+msgstr "https://tr.wikipedia.org/wiki/Terbiyum"
+
+#: src/periodic_table_data.py:3589
+msgid ""
+"Terbium is a chemical element with symbol Tb and atomic number 65. It is a silvery-white rare earth metal that is malleable, ductile and soft enough to be cut with a knife. Terbium is never "
+"found in nature as a free element, but it is contained in many minerals, including cerite, gadolinite, monazite, xenotime and euxenite."
+msgstr ""
+"Terbiyum, Tb sembolüne ve 65 atom numarasına sahip bir kimyasal elementtir. Gümüşi beyaz renkte, dövülebilir, sünek ve bıçakla kesilebilecek kadar yumuşak bir nadir toprak metalidir. Doğada "
+"hiçbir zaman serbest halde bulunmaz; serit, gadolinit, monazit, ksenotim ve öksenit gibi birçok mineralde yer alır."
+
+#: src/periodic_table_data.py:3622
+msgid "Dysprosium"
+msgstr "Disprozyum"
+
+#: src/periodic_table_data.py:3636
+msgid "https://en.wikipedia.org/wiki/Dysprosium"
+msgstr "https://tr.wikipedia.org/wiki/Disprozyum"
+
+#: src/periodic_table_data.py:3640
+msgid ""
+"Dysprosium is a chemical element with the symbol Dy and atomic number 66. It is a rare earth element with a metallic silver luster. Dysprosium is never found in nature as a free element, though "
+"it is found in various minerals, such as xenotime."
+msgstr ""
+"Disprozyum, Dy sembolüne ve 66 atom numarasına sahip bir kimyasal elementtir. Gümüşi parlaklığa sahip bir nadir toprak elementidir. Doğada hiçbir zaman serbest halde bulunmaz, ancak ksenotim "
+"gibi çeşitli minerallerde bulunur."
+
+#: src/periodic_table_data.py:3673
+msgid "Holmium"
+msgstr "Holmiyum"
+
+#: src/periodic_table_data.py:3687
+msgid "https://en.wikipedia.org/wiki/Holmium"
+msgstr "https://tr.wikipedia.org/wiki/Holmiyum"
+
+#: src/periodic_table_data.py:3691
+msgid ""
+"Holmium is a chemical element with symbol Ho and atomic number 67. Part of the lanthanide series, holmium is a rare earth element. Holmium was discovered by Swedish chemist Per Theodor Cleve."
+msgstr ""
+"Holmiyum, Ho sembolüne ve 67 atom numarasına sahip bir kimyasal elementtir. Lantanit serisinin bir üyesi olan nadir toprak elementidir. İsveçli kimyager Per Theodor Cleve tarafından "
+"keşfedilmiştir."
+
+#: src/periodic_table_data.py:3724
+msgid "Erbium"
+msgstr "Erbiyum"
+
+#: src/periodic_table_data.py:3738
+msgid "https://en.wikipedia.org/wiki/Erbium"
+msgstr "https://tr.wikipedia.org/wiki/Erbiyum"
+
+#: src/periodic_table_data.py:3742
+msgid ""
+"Erbium is a chemical element in the lanthanide series, with symbol Er and atomic number 68. A silvery-white solid metal when artificially isolated, natural erbium is always found in chemical "
+"combination with other elements on Earth. As such, it is a rare earth element which is associated with several other rare elements in the mineral gadolinite from Ytterby in Sweden, where "
+"yttrium, ytterbium, and terbium were discovered."
+msgstr ""
+"Erbiyum, Er sembolüne ve 68 atom numarasına sahip, lantanit serisinde yer alan bir kimyasal elementtir. Yapay olarak izole edildiğinde gümüşi beyaz renkte katı bir metaldir. Doğada ise her "
+"zaman diğer elementlerle kimyasal bileşikler halinde bulunur. Nadir toprak elementlerinden biridir ve İsveç’in Ytterby bölgesinde keşfedilen gadolinit mineralinde, itriyum, iterbiyum ve "
+"terbiyum gibi diğer nadir elementlerle birlikte bulunur."
+
+#: src/periodic_table_data.py:3775
+msgid "Thulium"
+msgstr "Tulyum"
+
+#: src/periodic_table_data.py:3789
+msgid "https://en.wikipedia.org/wiki/Thulium"
+msgstr "https://tr.wikipedia.org/wiki/Tulyum"
+
+#: src/periodic_table_data.py:3793
+msgid ""
+"Thulium is a chemical element with symbol Tm and atomic number 69. It is the thirteenth and antepenultimate (third-last) element in the lanthanide series. Like the other lanthanides, the most "
+"common oxidation state is +3, seen in its oxide, halides and other compounds."
+msgstr ""
+"Tulyum, Tm sembolüne ve 69 atom numarasına sahip bir kimyasal elementtir. Lantanit serisinin on üçüncü ve sondan üçüncü elementidir. Diğer lantanitler gibi en yaygın oksidasyon durumu +3’tür ve "
+"bu durum oksitlerinde, halojenürlerinde ve diğer bileşiklerinde görülür."
+
+#: src/periodic_table_data.py:4425
+msgid "Lead"
+msgstr "Kurşun"
+
+#: src/periodic_table_data.py:4426
+msgid "metallic gray"
+msgstr "metalik gri"
+
+#: src/periodic_table_data.py:4439
+msgid "https://en.wikipedia.org/wiki/Lead_(element)"
+msgstr "https://tr.wikipedia.org/wiki/Kur%C5%9Fun"
+
+#: src/periodic_table_data.py:4443
+msgid ""
+"Lead (/lɛd/) is a chemical element in the carbon group with symbol Pb (from Latin:plumbum) and atomic number 82. Lead is a soft, malleable and heavy post-transition metal. Metallic lead has a "
+"bluish-white color after being freshly cut, but it soon tarnishes to a dull grayish color when exposed to air."
+msgstr ""
+"Kurşun, Pb sembolüne (Latince: plumbum) ve 82 atom numarasına sahip, karbon grubunda yer alan bir kimyasal elementtir. Yumuşak, dövülebilir ve ağır bir geçiş sonrası metaldir. Taze kesildiğinde "
+"mavimsi beyaz renktedir, ancak havayla temas ettiğinde hızla mat gri renge döner."
+
+#: src/periodic_table_data.py:4477
+msgid "Bismuth"
+msgstr "Bizmut"
+
+#: src/periodic_table_data.py:4478
+msgid "lustrous silver"
+msgstr "parlak gümüş"
+
+#: src/periodic_table_data.py:4491
+msgid "https://en.wikipedia.org/wiki/Bismuth"
+msgstr "https://tr.wikipedia.org/wiki/Bizmut"
+
+#: src/periodic_table_data.py:4495
+msgid ""
+"Bismuth is a chemical element with symbol Bi and atomic number 83. Bismuth, a pentavalent post-transition metal, chemically resembles arsenic and antimony. Elemental bismuth may occur "
+"naturally, although its sulfide and oxide form important commercial ores."
+msgstr ""
+"Bizmut, Bi sembolüne ve 83 atom numarasına sahip bir kimyasal elementtir. Beş değerlikli bir geçiş sonrası metal olup, kimyasal olarak arsenik ve antimon ile benzerlik gösterir. Elementel "
+"bizmut doğada bulunabilir, ancak daha çok sülfürlü ve oksitli bileşikleri ticari olarak önemlidir."
+
+#: src/periodic_table_data.py:4530
+msgid "Polonium"
+msgstr "Polonyum"
+
+#: src/periodic_table_data.py:4544
+msgid "https://en.wikipedia.org/wiki/Polonium"
+msgstr "https://tr.wikipedia.org/wiki/Polonyum"
+
+#: src/periodic_table_data.py:4548
+msgid ""
+"Polonium is a chemical element with symbol Po and atomic number 84, discovered in 1898 by Marie Curie and Pierre Curie. A rare and highly radioactive element with no stable isotopes, polonium "
+"is chemically similar to bismuth and tellurium, and it occurs in uranium ores. Applications of polonium are few."
+msgstr ""
+"Polonyum, Po sembolüne ve 84 atom numarasına sahip bir kimyasal elementtir. 1898’de Marie Curie ve Pierre Curie tarafından keşfedilmiştir. Kararlı izotopu bulunmayan, nadir ve son derece "
+"radyoaktif bir elementtir. Kimyasal olarak bizmut ve tellür ile benzerdir ve uranyum cevherlerinde bulunur. Polonyumun kullanım alanları çok sınırlıdır."
+
+#: src/periodic_table_data.py:4578
+msgid "Astatine"
+msgstr "Astatin"
+
+#: src/periodic_table_data.py:4579
+msgid "unknown, probably metallic"
+msgstr "bilinmiyor, muhtemelen metalik"
+
+#: src/periodic_table_data.py:4592
+msgid "https://en.wikipedia.org/wiki/Astatine"
+msgstr "https://tr.wikipedia.org/wiki/Astatin"
+
+#: src/periodic_table_data.py:4596
+msgid ""
+"Astatine is a very rare radioactive chemical element with the chemical symbol At and atomic number 85. It occurs on Earth as the decay product of various heavier elements. All its isotopes are "
+"short-lived; the most stable is astatine-210, with a half-life of 8.1 hours."
+msgstr ""
+"Astatin, At sembolüne ve 85 atom numarasına sahip, son derece nadir bir radyoaktif kimyasal elementtir. Dünyada daha ağır elementlerin bozunma ürünü olarak bulunur. Tüm izotopları kısa "
+"ömürlüdür; en kararlı izotopu astatin-210 olup, yarı ömrü 8,1 saattir."
+
+#: src/periodic_table_data.py:4626
+msgid "Radon"
+msgstr "Radyon"
+
+#: src/periodic_table_data.py:4627
+msgid "colorless gas, occasionally glows green or red in discharge tubes"
+msgstr "renksiz gaz, deşarj tüplerinde bazen yeşil veya kırmızı parıltı yayar"
+
+#: src/periodic_table_data.py:4640
+msgid "https://en.wikipedia.org/wiki/Radon"
+msgstr "https://tr.wikipedia.org/wiki/Radon"
+
+#: src/periodic_table_data.py:4644
+msgid ""
+"Radon is a chemical element with symbol Rn and atomic number 86. It is a radioactive, colorless, odorless, tasteless noble gas, occurring naturally as a decay product of radium. Its most stable "
+"isotope, 222Rn, has a half-life of 3.8 days."
+msgstr ""
+"Radon, Rn sembolüne ve 86 atom numarasına sahip bir kimyasal elementtir. Radyoaktif, renksiz, kokusuz ve tatsız bir soy gazdır. Doğada radyumun bozunma ürünü olarak oluşur. En kararlı izotopu "
+"222Rn olup yarı ömrü 3,8 gündür."
+
+#: src/periodic_table_data.py:4674
+msgid "Francium"
+msgstr "Fransiyum"
+
+#: src/periodic_table_data.py:4688
+msgid "https://en.wikipedia.org/wiki/Francium"
+msgstr "https://tr.wikipedia.org/wiki/Fransiyum"
+
+#: src/periodic_table_data.py:4692
+msgid ""
+"Francium is a chemical element with symbol Fr and atomic number 87. It used to be known as eka-caesium and actinium K. It is the second-least electronegative element, behind only caesium. "
+"Francium is a highly radioactive metal that decays into astatine, radium, and radon."
+msgstr ""
+"Fransiyum, Fr sembolüne ve 87 atom numarasına sahip bir kimyasal elementtir. Eskiden eka-sezyum ve aktinyum K olarak biliniyordu. Sezyumdan sonra en düşük elektronegatifliğe sahip ikinci "
+"elementtir. Son derece radyoaktif bir metaldir ve astatine, radyuma ve radona bozunur."
+
+#: src/periodic_table_data.py:4723
+msgid "Radium"
+msgstr "Radyum"
+
+#: src/periodic_table_data.py:4737
+msgid "https://en.wikipedia.org/wiki/Radium"
+msgstr "https://tr.wikipedia.org/wiki/Radyum"
+
+#: src/periodic_table_data.py:4741
+msgid ""
+"Radium is a chemical element with symbol Ra and atomic number 88. It is the sixth element in group 2 of the periodic table, also known as the alkaline earth metals. Pure radium is almost "
+"colorless, but it readily combines with nitrogen (rather than oxygen) on exposure to air, forming a black surface layer of radium nitride (Ra3N2)."
+msgstr ""
+"Radyum, Ra sembolüne ve 88 atom numarasına sahip bir kimyasal elementtir. Periyodik tablonun 2. grubunda yer alan altıncı elementtir ve toprak alkali metallerden biridir. Saf radyum neredeyse "
+"renksizdir, ancak havaya maruz kaldığında oksijen yerine azot ile kolayca birleşerek radonitrür (Ra₃N₂) adı verilen siyah bir yüzey tabakası oluşturur."
+
+#: src/periodic_table_data.py:5464
+msgid "Lawrencium"
+msgstr "Lawrensiyum"
+
+#: src/periodic_table_data.py:5478
+msgid "https://en.wikipedia.org/wiki/Lawrencium"
+msgstr "https://tr.wikipedia.org/wiki/Lawrensiyum"
+
+#: src/periodic_table_data.py:5482
+msgid ""
+"Lawrencium is a synthetic chemical element with chemical symbol Lr (formerly Lw) and atomic number 103. It is named in honor of Ernest Lawrence, inventor of the cyclotron, a device that was "
+"used to discover many artificial radioactive elements. A radioactive metal, lawrencium is the eleventh transuranic element and is also the final member of the actinide series."
+msgstr ""
+"Lawrensiyum, Lr (önceden Lw) sembolüne ve 103 atom numarasına sahip sentetik bir kimyasal elementtir. Siklotronun mucidi Ernest Lawrence’ın onuruna adlandırılmıştır; bu cihaz birçok yapay "
+"radyoaktif elementin keşfinde kullanılmıştır. Radyoaktif bir metal olan lawrensiyum, on birinci transuranyum elementtir ve aktinit serisinin son üyesidir."
+
+#: src/periodic_table_data.py:5513
+msgid "Rutherfordium"
+msgstr "Rutherfordiyum"
+
+#: src/periodic_table_data.py:5527
+msgid "https://en.wikipedia.org/wiki/Rutherfordium"
+msgstr "https://tr.wikipedia.org/wiki/Rutherfordiyum"
+
+#: src/periodic_table_data.py:5531
+msgid ""
+"Rutherfordium is a chemical element with symbol Rf and atomic number 104, named in honor of physicist Ernest Rutherford. It is a synthetic element (an element that can be created in a "
+"laboratory but is not found in nature) and radioactive; the most stable known isotope, 267Rf, has a half-life of approximately 1.3 hours. In the periodic table of the elements, it is a d - "
+"block element and the second of the fourth - row transition elements."
+msgstr ""
+"Rutherfordiyum, Rf sembolüne ve 104 atom numarasına sahip bir kimyasal elementtir. Fizikçi Ernest Rutherford’un onuruna adlandırılmıştır. Sentetik ve radyoaktif bir elementtir; en kararlı "
+"izotopu 267Rf’nin yarı ömrü yaklaşık 1,3 saattir. Periyodik tabloda d-blok elementlerinden olup, dördüncü periyodun ikinci geçiş metalidir."
+
+#: src/periodic_table_data.py:5562
+msgid "Dubnium"
+msgstr "Dubniyum"
+
+#: src/periodic_table_data.py:5576
+msgid "https://en.wikipedia.org/wiki/Dubnium"
+msgstr "https://tr.wikipedia.org/wiki/Dubniyum"
+
+#: src/periodic_table_data.py:5580
+msgid ""
+"Dubnium is a chemical element with symbol Db and atomic number 105. It is named after the town of Dubna in Russia (north of Moscow), where it was first produced. It is a synthetic element (an "
+"element that can be created in a laboratory but is not found in nature) and radioactive; the most stable known isotope, dubnium-268, has a half-life of approximately 28 hours."
+msgstr ""
+"Dubniyum, Db sembolüne ve 105 atom numarasına sahip bir kimyasal elementtir. Adını ilk kez üretildiği Rusya’nın, Moskova’nın kuzeyinde yer alan Dubna kentinden alır. Sentetik ve radyoaktif bir "
+"elementtir; en kararlı izotopu dubniyum-268 olup yarı ömrü yaklaşık 28 saattir."
+
+#: src/periodic_table_data.py:5609
+msgid "Seaborgium"
+msgstr "Seaborgiyum"
+
+#: src/periodic_table_data.py:5623
+msgid "https://en.wikipedia.org/wiki/Seaborgium"
+msgstr "https://tr.wikipedia.org/wiki/Seaborgiyum"
+
+#: src/periodic_table_data.py:5627
+msgid ""
+"Seaborgium is a synthetic element with symbol Sg and atomic number 106. Its most stable isotope 271Sg has a half-life of 1.9 minutes. A more recently discovered isotope 269Sg has a potentially "
+"slightly longer half-life (ca."
+msgstr ""
+"Seaborgiyum, Sg sembolüne ve 106 atom numarasına sahip sentetik bir elementtir. En kararlı izotopu 271Sg olup yarı ömrü 1,9 dakikadır. Daha yakın zamanda keşfedilen 269Sg izotopunun ise "
+"muhtemelen biraz daha uzun bir yarı ömrü vardır."
+
+#: src/periodic_table_data.py:5656
+msgid "Bohrium"
+msgstr "Bohriyum"
+
+#: src/periodic_table_data.py:5670
+msgid "https://en.wikipedia.org/wiki/Bohrium"
+msgstr "https://tr.wikipedia.org/wiki/Bohriyum"
+
+#: src/periodic_table_data.py:5674
+msgid ""
+"Bohrium is a chemical element with symbol Bh and atomic number 107. It is named after Danish physicist Niels Bohr. It is a synthetic element (an element that can be created in a laboratory but "
+"is not found in nature) and radioactive; the most stable known isotope, 270Bh, has a half-life of approximately 61 seconds."
+msgstr ""
+"Bohriyum, Bh sembolüne ve 107 atom numarasına sahip bir kimyasal elementtir. Danimarkalı fizikçi Niels Bohr’un onuruna adlandırılmıştır. Sentetik ve radyoaktif bir elementtir; en kararlı "
+"izotopu 270Bh olup yaklaşık 61 saniyelik yarı ömre sahiptir."
+
+#: src/periodic_table_data.py:5703
+msgid "Hassium"
+msgstr "Hassiyum"
+
+#: src/periodic_table_data.py:5717
+msgid "https://en.wikipedia.org/wiki/Hassium"
+msgstr "https://tr.wikipedia.org/wiki/Hassiyum"
+
+#: src/periodic_table_data.py:5721
+msgid ""
+"Hassium is a chemical element with symbol Hs and atomic number 108, named after the German state of Hesse. It is a synthetic element (an element that can be created in a laboratory but is not "
+"found in nature) and radioactive; the most stable known isotope, 269Hs, has a half-life of approximately 9.7 seconds, although an unconfirmed metastable state, 277mHs, may have a longer half-"
+"life of about 130 seconds. More than 100 atoms of hassium have been synthesized to date."
+msgstr ""
+"Hassiyum, Hs sembolüne ve 108 atom numarasına sahip bir kimyasal elementtir. Adını Almanya’nın Hessen eyaletinden alır. Sentetik ve radyoaktif bir elementtir; en kararlı izotopu 269Hs olup "
+"yaklaşık 9,7 saniyelik yarı ömre sahiptir. Kesinleşmemiş bir metastabil hali olan 277mHs izotopunun ise yaklaşık 130 saniyelik yarı ömre sahip olabileceği düşünülmektedir. Günümüze kadar "
+"100’den fazla hassiyum atomu sentezlenmiştir."
+
+#: src/periodic_table_data.py:5750
+msgid "Meitnerium"
+msgstr "Meitneryum"
+
+#: src/periodic_table_data.py:5754 src/periodic_table_data.py:5801 src/periodic_table_data.py:5848 src/periodic_table_data.py:5942
+msgid "unknown, probably transition metal"
+msgstr "bilinmiyor, muhtemelen geçiş metali"
+
+#: src/periodic_table_data.py:5764
+msgid "https://en.wikipedia.org/wiki/Meitnerium"
+msgstr "https://tr.wikipedia.org/wiki/Meitneryum"
+
+#: src/periodic_table_data.py:5768
+msgid ""
+"Meitnerium is a chemical element with symbol Mt and atomic number 109. It is an extremely radioactive synthetic element (an element not found in nature that can be created in a laboratory). The "
+"most stable known isotope, meitnerium-278, has a half-life of 7.6 seconds."
+msgstr ""
+"Meitneryum, Mt sembolüne ve 109 atom numarasına sahip bir kimyasal elementtir. Aşırı derecede radyoaktif ve sentetik bir elementtir (doğada bulunmaz, yalnızca laboratuvarda üretilebilir). En "
+"kararlı izotopu meitneryum-278 olup yarı ömrü 7,6 saniyedir."
+
+#: src/periodic_table_data.py:5797
+msgid "Darmstadtium"
+msgstr "Darmstadtiyum"
+
+#: src/periodic_table_data.py:5811
+msgid "https://en.wikipedia.org/wiki/Darmstadtium"
+msgstr "https://tr.wikipedia.org/wiki/Darmstadtiyum"
+
+#: src/periodic_table_data.py:5815
+msgid ""
+"Darmstadtium is a chemical element with symbol Ds and atomic number 110. It is an extremely radioactive synthetic element. The most stable known isotope, darmstadtium-281, has a half-life of "
+"approximately 10 seconds."
+msgstr ""
+"Darmstadtiyum, Ds sembolüne ve 110 atom numarasına sahip bir kimyasal elementtir. Aşırı radyoaktif ve sentetik bir elementtir. En kararlı izotopu darmstadtiyum-281 olup yarı ömrü yaklaşık 10 "
+"saniyedir."
+
+#: src/periodic_table_data.py:5844
+msgid "Roentgenium"
+msgstr "Röntgenyum"
+
+#: src/periodic_table_data.py:5858
+msgid "https://en.wikipedia.org/wiki/Roentgenium"
+msgstr "https://tr.wikipedia.org/wiki/R%C3%B6ntgenyum"
+
+#: src/periodic_table_data.py:5862
+msgid ""
+"Roentgenium is a chemical element with symbol Rg and atomic number 111. It is an extremely radioactive synthetic element (an element that can be created in a laboratory but is not found in "
+"nature); the most stable known isotope, roentgenium-282, has a half-life of 2.1 minutes. Roentgenium was first created in 1994 by the GSI Helmholtz Centre for Heavy Ion Research near Darmstadt, "
+"Germany."
+msgstr ""
+"Röntgenyum, Rg sembolüne ve 111 atom numarasına sahip bir kimyasal elementtir. Aşırı derecede radyoaktif ve sentetik bir elementtir (doğada bulunmaz, yalnızca laboratuvarda üretilebilir). En "
+"kararlı izotopu röntgenyum-282 olup yarı ömrü 2,1 dakikadır. Röntgenyum ilk kez 1994 yılında Almanya’nın Darmstadt kenti yakınlarındaki GSI Helmholtz Ağır İyon Araştırma Merkezi’nde "
+"üretilmiştir."
+
+#: src/periodic_table_data.py:5891
+msgid "Copernicium"
+msgstr "Kopernikyum"
+
+#: src/periodic_table_data.py:5905
+msgid "https://en.wikipedia.org/wiki/Copernicium"
+msgstr "https://tr.wikipedia.org/wiki/Kopernikyum"
+
+#: src/periodic_table_data.py:5909
+msgid ""
+"Copernicium is a chemical element with symbol Cn and atomic number 112. It is an extremely radioactive synthetic element that can only be created in a laboratory. The most stable known isotope, "
+"copernicium-285, has a half-life of approximately 29 seconds, but it is possible that this copernicium isotope may have a nuclear isomer with a longer half-life, 8.9 min."
+msgstr ""
+"Kopernikyum, Cn sembolüne ve 112 atom numarasına sahip bir kimyasal elementtir. Aşırı derecede radyoaktif olup yalnızca laboratuvarda üretilebilen sentetik bir elementtir. En kararlı izotopu "
+"kopernikyum-285 olup yarı ömrü yaklaşık 29 saniyedir. Ayrıca daha uzun ömre sahip (8,9 dakika) bir çekirdek izomerinin var olabileceği düşünülmektedir."
+
+#: src/periodic_table_data.py:5938
+msgid "Nihonium"
+msgstr "Nihonyum"
+
+#: src/periodic_table_data.py:5952
+msgid "https://en.wikipedia.org/wiki/Ununtrium"
+msgstr "https://tr.wikipedia.org/wiki/Nihonyum"
+
+#: src/periodic_table_data.py:5956
+msgid ""
+"Nihonium is a chemical element with atomic number 113. It has a symbol Nh. It is a synthetic element (an element that can be created in a laboratory but is not found in nature) and is extremely "
+"radioactive; its most stable known isotope, nihonium-286, has a half-life of 20 seconds."
+msgstr ""
+"Nihonyum, 113 atom numarasına sahip bir kimyasal elementtir ve sembolü Nh’dir. Sentetik bir elementtir (doğada bulunmaz, yalnızca laboratuvarda üretilebilir) ve aşırı radyoaktiftir. En kararlı "
+"izotopu nihonyum-286 olup yarı ömrü 20 saniyedir."
+
+#: src/periodic_table_data.py:5985
+msgid "Flerovium"
+msgstr "Flerovyum"
+
+#: src/periodic_table_data.py:5999
+msgid "https://en.wikipedia.org/wiki/Flerovium"
+msgstr "https://tr.wikipedia.org/wiki/Flerovyum"
+
+#: src/periodic_table_data.py:6003
+msgid ""
+"Flerovium is a superheavy artificial chemical element with symbol Fl and atomic number 114. It is an extremely radioactive synthetic element. The element is named after the Flerov Laboratory of "
+"Nuclear Reactions of the Joint Institute for Nuclear Research in Dubna, Russia, where the element was discovered in 1998."
+msgstr ""
+"Flerovyum, Fl sembolüne ve 114 atom numarasına sahip süper ağır yapay bir kimyasal elementtir. Aşırı derecede radyoaktif sentetik bir elementtir. Element, 1998 yılında keşfedildiği Rusya’nın "
+"Dubna kentindeki Birleşik Nükleer Araştırma Enstitüsü’ne bağlı Flerov Nükleer Reaksiyonlar Laboratuvarı’nın onuruna adlandırılmıştır."
+
+#: src/periodic_table_data.py:6032
+msgid "Moscovium"
+msgstr "Moskovyum"
+
+#: src/periodic_table_data.py:6036 src/periodic_table_data.py:6083
+msgid "unknown, probably post-transition metal"
+msgstr "bilinmiyor, muhtemelen geçiş sonrası metal"
+
+#: src/periodic_table_data.py:6046
+msgid "https://en.wikipedia.org/wiki/Ununpentium"
+msgstr "https://tr.wikipedia.org/wiki/Moskovyum"
+
+#: src/periodic_table_data.py:6050
+msgid ""
+"Moscovium is the name of a synthetic superheavy element in the periodic table that has the symbol Mc and has the atomic number 115. It is an extremely radioactive element; its most stable known "
+"isotope, moscovium-289, has a half-life of only 220 milliseconds. It is also known as eka-bismuth or simply element 115."
+msgstr ""
+"Moskovyum, periyodik tabloda Mc sembolüne ve 115 atom numarasına sahip sentetik süper ağır bir elementtir. Aşırı derecede radyoaktiftir; en kararlı bilinen izotopu moskovyum-289’un yarı ömrü "
+"yalnızca 220 milisaniyedir. Ayrıca eka-bizmut veya basitçe element 115 olarak da bilinir."
+
+#: src/periodic_table_data.py:6079
+msgid "Livermorium"
+msgstr "Livermoryum"
+
+#: src/periodic_table_data.py:6093
+msgid "https://en.wikipedia.org/wiki/Livermorium"
+msgstr "https://tr.wikipedia.org/wiki/Livermoryum"
+
+#: src/periodic_table_data.py:6097
+msgid ""
+"Livermorium is a synthetic superheavy element with symbol Lv and atomic number 116. It is an extremely radioactive element that has only been created in the laboratory and has not been observed "
+"in nature. The element is named after the Lawrence Livermore National Laboratory in the United States, which collaborated with the Joint Institute for Nuclear Research in Dubna, Russia to "
+"discover livermorium in 2000."
+msgstr ""
+"Livermoryum, Lv sembolüne ve 116 atom numarasına sahip sentetik süper ağır bir elementtir. Aşırı derecede radyoaktiftir ve yalnızca laboratuvarda üretilmiş, doğada gözlemlenmemiştir. Element, "
+"2000 yılında Rusya’nın Dubna kentindeki Birleşik Nükleer Araştırma Enstitüsü ile işbirliği yaparak keşfeden ABD’deki Lawrence Livermore Ulusal Laboratuvarı’nın onuruna adlandırılmıştır."
+
+#: src/periodic_table_data.py:6126
+msgid "Tennessine"
+msgstr "Tenesin"
+
+#: src/periodic_table_data.py:6130
+msgid "unknown, probably metalloid"
+msgstr "bilinmiyor, muhtemelen yarı metal"
+
+#: src/periodic_table_data.py:6140
+msgid "https://en.wikipedia.org/wiki/Tennessine"
+msgstr "https://tr.wikipedia.org/wiki/Tennesin"
+
+#: src/periodic_table_data.py:6144
+msgid ""
+"Tennessine is a superheavy artificial chemical element with an atomic number of 117 and a symbol of Ts. Also known as eka-astatine or element 117, it is the second-heaviest known element and "
+"penultimate element of the 7th period of the periodic table. As of 2016, fifteen tennessine atoms have been observed: six when it was first synthesized in 2010, seven in 2012, and two in 2014."
+msgstr ""
+"Tenesin, 117 atom numarasına ve Ts sembolüne sahip süper ağır yapay bir kimyasal elementtir. Ayrıca eka-astatin veya element 117 olarak da bilinir. Bilinen en ağır ikinci elementtir ve "
+"periyodik tablonun 7. periyodunun sondan bir önceki elementidir. 2016 yılı itibarıyla toplam on beş tenesin atomu gözlemlenmiştir: ilki 2010’da sentezlenen altı atom, 2012’de yedi atom ve "
+"2014’te iki atom."
+
+#: src/periodic_table_data.py:6173
+msgid "Oganesson"
+msgstr "Oganeson"
+
+#: src/periodic_table_data.py:6177
+msgid "unknown, predicted to be noble gas"
+msgstr "bilinmiyor, asal gaz olduğu tahmin ediliyor"
+
+#: src/periodic_table_data.py:6187
+msgid "https://en.wikipedia.org/wiki/Oganesson"
+msgstr "https://tr.wikipedia.org/wiki/Oganeson"
+
+#: src/periodic_table_data.py:6191
+msgid ""
+"Oganesson is IUPAC's name for the transactinide element with the atomic number 118 and element symbol Og. It is also known as eka-radon or element 118, and on the periodic table of the elements "
+"it is a p-block element and the last one of the 7th period. Oganesson is currently the only synthetic member of group 18."
+msgstr ""
+"Oganeson, 118 atom numarasına ve Og sembolüne sahip transaktinit elementin IUPAC tarafından verilen adıdır. Ayrıca eka-radon veya element 118 olarak da bilinir. Periyodik tabloda p-blok "
+"elementidir ve 7. periyodun son elementidir. Oganeson şu anda 18. grubun tek sentetik üyesidir."
+
+#: src/periodic_table_data.py:6220
+msgid "Ununennium"
+msgstr "Ununenniyum"
+
+#: src/periodic_table_data.py:6224
+msgid "unknown, but predicted to be an alkali metal"
+msgstr "bilinmiyor, ancak bir alkali metal olduğu tahmin ediliyor"
+
+#: src/periodic_table_data.py:6234
+msgid "https://en.wikipedia.org/wiki/Ununennium"
+msgstr "https://tr.wikipedia.org/wiki/Ununenniyum"
+
+#: src/periodic_table_data.py:6238
+msgid ""
+"Ununennium, also known as eka-francium or simply element 119, is the hypothetical chemical element with symbol Uue and atomic number 119. Ununennium and Uue are the temporary systematic IUPAC "
+"name and symbol respectively, until a permanent name is decided upon. In the periodic table of the elements, it is expected to be an s-block element, an alkali metal, and the first element in "
+"the eighth period."
+msgstr ""
+"Ununenniyum, eka-fransiyum veya basitçe element 119 olarak da bilinen varsayımsal bir kimyasal elementtir. Sembolü Uue, atom numarası ise 119’dur. Ununenniyum ve Uue, kalıcı bir ad belirlenene "
+"kadar IUPAC tarafından verilen geçici sistematik ad ve semboldür. Periyodik tabloda s-blokta yer alması, bir alkali metal ve sekizinci periyodun ilk elementi olması beklenmektedir."
