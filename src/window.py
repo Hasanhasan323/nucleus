@@ -203,6 +203,7 @@ class NucleusWindow(Adw.ApplicationWindow):
 
 
     def open_element_details(self, data):
+        '+++++++++++++++++++++++++++++'
         self.bottom_sheet.props.open = True
         self.split_view.props.show_sidebar = True
         self.load_chem_info(data)
