@@ -158,7 +158,7 @@ class NucleusWindow(Adw.ApplicationWindow):
     def search_filter(self, row):
         match = regex.search(
             self.search_entry.props.text,
-            row.props.title + row.props.subtitle + row.element["symbol",
+            row.props.title + row.props.subtitle + row.element["symbol"],
             regex.IGNORECASE
         )
         if match:
