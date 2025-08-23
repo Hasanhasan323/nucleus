@@ -79,6 +79,7 @@ class NucleusWindow(Adw.ApplicationWindow):
 
             row_symbol_center_box.set_center_widget(row_symbol)
             row.add_prefix(row_symbol_center_box)
+            row.element = element
 
             self.search_listbox.append(row)
 
@@ -157,7 +158,7 @@ class NucleusWindow(Adw.ApplicationWindow):
     def search_filter(self, row):
         match = regex.search(
             self.search_entry.props.text,
-            row.props.title +  row.props.subtitle,
+            row.props.title + row.props.subtitle + row.element["symbol"],
             regex.IGNORECASE
         )
         if match:
