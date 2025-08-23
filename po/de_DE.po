@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-20 19:57+0200\n"
-"PO-Revision-Date: 2025-08-14 20:55+0200\n"
+"PO-Revision-Date: 2025-08-23 10:19+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -71,7 +71,7 @@ msgstr "Über Nucleus"
 
 #: src/window.blp:93
 msgid "Search elements"
-msgstr ""
+msgstr "Elemete durchsuchen"
 
 #: src/window.blp:164
 msgid "Nothing found"
@@ -179,11 +179,11 @@ msgstr ""
 
 #: src/ui/element_info.py:124
 msgid "years"
-msgstr ""
+msgstr "Jahre"
 
 #: src/ui/element_info.py:127
 msgid "Half-life"
-msgstr ""
+msgstr "Halbwertszeit"
 
 #: src/ui/element_info.py:130
 msgid "Electron Configuration"
@@ -1272,7 +1272,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2807
 msgid "Tin"
-msgstr ""
+msgstr "Zinn"
 
 #: src/periodic_table_data.py:2808
 msgid "silvery-white (beta, β) or gray (alpha, α)"
@@ -1325,7 +1325,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2963
 msgid "Iodine"
-msgstr ""
+msgstr "Iod"
 
 #: src/periodic_table_data.py:2964
 msgid "lustrous metallic gray, violet as a gas"
@@ -1910,7 +1910,7 @@ msgstr ""
 #: src/periodic_table_data.py:5353 src/periodic_table_data.py:5405
 #: src/periodic_table_data.py:5457
 msgid "days"
-msgstr ""
+msgstr "Tage"
 
 #: src/periodic_table_data.py:4583
 msgid "Astatine"
@@ -1940,7 +1940,7 @@ msgstr ""
 #: src/periodic_table_data.py:6213 src/periodic_table_data.py:6263
 #: src/periodic_table_data.py:6313
 msgid "seconds"
-msgstr ""
+msgstr "Sekunden"
 
 #: src/periodic_table_data.py:4634
 msgid "Radon"
@@ -1981,7 +1981,7 @@ msgstr ""
 #: src/periodic_table_data.py:4733 src/periodic_table_data.py:5509
 #: src/periodic_table_data.py:5713 src/periodic_table_data.py:5763
 msgid "minutes"
-msgstr ""
+msgstr "Minuten"
 
 #: src/periodic_table_data.py:4737
 msgid "Radium"
@@ -2031,7 +2031,7 @@ msgstr ""
 #: src/periodic_table_data.py:4838 src/periodic_table_data.py:5561
 #: src/periodic_table_data.py:5663
 msgid "hours"
-msgstr ""
+msgstr "Sunden"
 
 #: src/periodic_table_data.py:4842
 msgid "Thorium"
