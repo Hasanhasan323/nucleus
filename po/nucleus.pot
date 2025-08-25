@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-15 13:20+0200\n"
+"POT-Creation-Date: 2025-08-20 19:57+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -174,23 +174,31 @@ msgstr ""
 msgid "Molar Heat Capacity"
 msgstr ""
 
-#: src/ui/element_info.py:125
-msgid "Electron Configuration"
-msgstr ""
-
-#: src/ui/element_info.py:126
-msgid "Electron Affinity"
+#: src/ui/element_info.py:124
+msgid "years"
 msgstr ""
 
 #: src/ui/element_info.py:127
-msgid "Pauling Electronegativity"
+msgid "Half-life"
+msgstr ""
+
+#: src/ui/element_info.py:130
+msgid "Electron Configuration"
 msgstr ""
 
 #: src/ui/element_info.py:131
-msgid "Discovered by"
+msgid "Electron Affinity"
 msgstr ""
 
 #: src/ui/element_info.py:132
+msgid "Pauling Electronegativity"
+msgstr ""
+
+#: src/ui/element_info.py:136
+msgid "Discovered by"
+msgstr ""
+
+#: src/ui/element_info.py:137
 msgid "Named by"
 msgstr ""
 
@@ -205,7 +213,7 @@ msgstr ""
 #: src/periodic_table_data.py:8 src/periodic_table_data.py:285
 #: src/periodic_table_data.py:335 src/periodic_table_data.py:386
 #: src/periodic_table_data.py:836 src/periodic_table_data.py:1986
-#: src/periodic_table_data.py:2965
+#: src/periodic_table_data.py:2967
 msgid "diatomic nonmetal"
 msgstr ""
 
@@ -213,8 +221,8 @@ msgstr ""
 #: src/periodic_table_data.py:294 src/periodic_table_data.py:344
 #: src/periodic_table_data.py:395 src/periodic_table_data.py:447
 #: src/periodic_table_data.py:845 src/periodic_table_data.py:906
-#: src/periodic_table_data.py:2048 src/periodic_table_data.py:3023
-#: src/periodic_table_data.py:4639
+#: src/periodic_table_data.py:2048 src/periodic_table_data.py:3025
+#: src/periodic_table_data.py:4647
 msgid "Gas"
 msgstr ""
 
@@ -243,7 +251,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:51 src/periodic_table_data.py:438
 #: src/periodic_table_data.py:897 src/periodic_table_data.py:2039
-#: src/periodic_table_data.py:3014 src/periodic_table_data.py:4630
+#: src/periodic_table_data.py:3016 src/periodic_table_data.py:4638
 msgid "noble gas"
 msgstr ""
 
@@ -269,7 +277,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:95 src/periodic_table_data.py:491
 #: src/periodic_table_data.py:959 src/periodic_table_data.py:2114
-#: src/periodic_table_data.py:3063 src/periodic_table_data.py:4678
+#: src/periodic_table_data.py:3065 src/periodic_table_data.py:4689
 msgid "alkali metal"
 msgstr ""
 
@@ -289,43 +297,43 @@ msgstr ""
 #: src/periodic_table_data.py:2123 src/periodic_table_data.py:2179
 #: src/periodic_table_data.py:2236 src/periodic_table_data.py:2294
 #: src/periodic_table_data.py:2346 src/periodic_table_data.py:2399
-#: src/periodic_table_data.py:2475 src/periodic_table_data.py:2524
-#: src/periodic_table_data.py:2573 src/periodic_table_data.py:2622
-#: src/periodic_table_data.py:2670 src/periodic_table_data.py:2719
-#: src/periodic_table_data.py:2768 src/periodic_table_data.py:2818
-#: src/periodic_table_data.py:2869 src/periodic_table_data.py:2921
-#: src/periodic_table_data.py:2974 src/periodic_table_data.py:3072
-#: src/periodic_table_data.py:3122 src/periodic_table_data.py:3172
-#: src/periodic_table_data.py:3224 src/periodic_table_data.py:3277
-#: src/periodic_table_data.py:3329 src/periodic_table_data.py:3380
-#: src/periodic_table_data.py:3431 src/periodic_table_data.py:3482
-#: src/periodic_table_data.py:3533 src/periodic_table_data.py:3584
-#: src/periodic_table_data.py:3635 src/periodic_table_data.py:3686
-#: src/periodic_table_data.py:3737 src/periodic_table_data.py:3788
-#: src/periodic_table_data.py:3839 src/periodic_table_data.py:3890
-#: src/periodic_table_data.py:3942 src/periodic_table_data.py:3993
-#: src/periodic_table_data.py:4042 src/periodic_table_data.py:4091
-#: src/periodic_table_data.py:4142 src/periodic_table_data.py:4191
-#: src/periodic_table_data.py:4240 src/periodic_table_data.py:4289
-#: src/periodic_table_data.py:4388 src/periodic_table_data.py:4438
-#: src/periodic_table_data.py:4490 src/periodic_table_data.py:4543
-#: src/periodic_table_data.py:4591 src/periodic_table_data.py:4687
-#: src/periodic_table_data.py:4736 src/periodic_table_data.py:4786
-#: src/periodic_table_data.py:4836 src/periodic_table_data.py:4888
-#: src/periodic_table_data.py:4937 src/periodic_table_data.py:4987
-#: src/periodic_table_data.py:5036 src/periodic_table_data.py:5085
-#: src/periodic_table_data.py:5134 src/periodic_table_data.py:5183
-#: src/periodic_table_data.py:5232 src/periodic_table_data.py:5281
-#: src/periodic_table_data.py:5330 src/periodic_table_data.py:5379
-#: src/periodic_table_data.py:5428 src/periodic_table_data.py:5477
-#: src/periodic_table_data.py:5526 src/periodic_table_data.py:5575
-#: src/periodic_table_data.py:5622 src/periodic_table_data.py:5669
-#: src/periodic_table_data.py:5716 src/periodic_table_data.py:5763
-#: src/periodic_table_data.py:5810 src/periodic_table_data.py:5857
-#: src/periodic_table_data.py:5951 src/periodic_table_data.py:5998
-#: src/periodic_table_data.py:6045 src/periodic_table_data.py:6092
-#: src/periodic_table_data.py:6139 src/periodic_table_data.py:6186
-#: src/periodic_table_data.py:6233
+#: src/periodic_table_data.py:2475 src/periodic_table_data.py:2526
+#: src/periodic_table_data.py:2575 src/periodic_table_data.py:2624
+#: src/periodic_table_data.py:2672 src/periodic_table_data.py:2721
+#: src/periodic_table_data.py:2770 src/periodic_table_data.py:2820
+#: src/periodic_table_data.py:2871 src/periodic_table_data.py:2923
+#: src/periodic_table_data.py:2976 src/periodic_table_data.py:3074
+#: src/periodic_table_data.py:3124 src/periodic_table_data.py:3174
+#: src/periodic_table_data.py:3226 src/periodic_table_data.py:3279
+#: src/periodic_table_data.py:3331 src/periodic_table_data.py:3382
+#: src/periodic_table_data.py:3433 src/periodic_table_data.py:3484
+#: src/periodic_table_data.py:3535 src/periodic_table_data.py:3586
+#: src/periodic_table_data.py:3637 src/periodic_table_data.py:3688
+#: src/periodic_table_data.py:3739 src/periodic_table_data.py:3790
+#: src/periodic_table_data.py:3841 src/periodic_table_data.py:3892
+#: src/periodic_table_data.py:3944 src/periodic_table_data.py:3995
+#: src/periodic_table_data.py:4044 src/periodic_table_data.py:4093
+#: src/periodic_table_data.py:4144 src/periodic_table_data.py:4193
+#: src/periodic_table_data.py:4242 src/periodic_table_data.py:4291
+#: src/periodic_table_data.py:4390 src/periodic_table_data.py:4440
+#: src/periodic_table_data.py:4492 src/periodic_table_data.py:4545
+#: src/periodic_table_data.py:4596 src/periodic_table_data.py:4698
+#: src/periodic_table_data.py:4750 src/periodic_table_data.py:4802
+#: src/periodic_table_data.py:4855 src/periodic_table_data.py:4909
+#: src/periodic_table_data.py:4960 src/periodic_table_data.py:5012
+#: src/periodic_table_data.py:5063 src/periodic_table_data.py:5114
+#: src/periodic_table_data.py:5165 src/periodic_table_data.py:5216
+#: src/periodic_table_data.py:5267 src/periodic_table_data.py:5318
+#: src/periodic_table_data.py:5370 src/periodic_table_data.py:5422
+#: src/periodic_table_data.py:5474 src/periodic_table_data.py:5526
+#: src/periodic_table_data.py:5578 src/periodic_table_data.py:5630
+#: src/periodic_table_data.py:5680 src/periodic_table_data.py:5730
+#: src/periodic_table_data.py:5780 src/periodic_table_data.py:5830
+#: src/periodic_table_data.py:5880 src/periodic_table_data.py:5930
+#: src/periodic_table_data.py:6030 src/periodic_table_data.py:6080
+#: src/periodic_table_data.py:6130 src/periodic_table_data.py:6180
+#: src/periodic_table_data.py:6230 src/periodic_table_data.py:6280
+#: src/periodic_table_data.py:6330
 msgid "Solid"
 msgstr ""
 
@@ -343,7 +351,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:141 src/periodic_table_data.py:546
 #: src/periodic_table_data.py:1023 src/periodic_table_data.py:2170
-#: src/periodic_table_data.py:3113 src/periodic_table_data.py:4727
+#: src/periodic_table_data.py:3115 src/periodic_table_data.py:4741
 msgid "alkaline earth metal"
 msgstr ""
 
@@ -369,8 +377,8 @@ msgstr ""
 
 #: src/periodic_table_data.py:188 src/periodic_table_data.py:659
 #: src/periodic_table_data.py:1833 src/periodic_table_data.py:1883
-#: src/periodic_table_data.py:2860 src/periodic_table_data.py:2912
-#: src/periodic_table_data.py:4582
+#: src/periodic_table_data.py:2862 src/periodic_table_data.py:2914
+#: src/periodic_table_data.py:4587
 msgid "metalloid"
 msgstr ""
 
@@ -480,8 +488,8 @@ msgstr ""
 msgid "Sodium"
 msgstr ""
 
-#: src/periodic_table_data.py:488 src/periodic_table_data.py:2512
-#: src/periodic_table_data.py:2561 src/periodic_table_data.py:4724
+#: src/periodic_table_data.py:488 src/periodic_table_data.py:2514
+#: src/periodic_table_data.py:2563 src/periodic_table_data.py:4738
 msgid "silvery white metallic"
 msgstr ""
 
@@ -530,10 +538,10 @@ msgid "silvery gray metallic"
 msgstr ""
 
 #: src/periodic_table_data.py:602 src/periodic_table_data.py:1784
-#: src/periodic_table_data.py:2759 src/periodic_table_data.py:2809
-#: src/periodic_table_data.py:4379 src/periodic_table_data.py:4429
-#: src/periodic_table_data.py:4481 src/periodic_table_data.py:4534
-#: src/periodic_table_data.py:5989
+#: src/periodic_table_data.py:2761 src/periodic_table_data.py:2811
+#: src/periodic_table_data.py:4381 src/periodic_table_data.py:4431
+#: src/periodic_table_data.py:4483 src/periodic_table_data.py:4536
+#: src/periodic_table_data.py:6071
 msgid "post-transition metal"
 msgstr ""
 
@@ -661,7 +669,7 @@ msgstr ""
 msgid "Potassium"
 msgstr ""
 
-#: src/periodic_table_data.py:956 src/periodic_table_data.py:3776
+#: src/periodic_table_data.py:956 src/periodic_table_data.py:3778
 msgid "silvery gray"
 msgstr ""
 
@@ -702,14 +710,14 @@ msgid "Scandium"
 msgstr ""
 
 #: src/periodic_table_data.py:1085 src/periodic_table_data.py:2224
-#: src/periodic_table_data.py:2282 src/periodic_table_data.py:2610
-#: src/periodic_table_data.py:3160 src/periodic_table_data.py:3212
-#: src/periodic_table_data.py:3317 src/periodic_table_data.py:3419
-#: src/periodic_table_data.py:3521 src/periodic_table_data.py:3572
-#: src/periodic_table_data.py:3623 src/periodic_table_data.py:3674
-#: src/periodic_table_data.py:3725 src/periodic_table_data.py:3878
-#: src/periodic_table_data.py:4179 src/periodic_table_data.py:4228
-#: src/periodic_table_data.py:4376 src/periodic_table_data.py:5073
+#: src/periodic_table_data.py:2282 src/periodic_table_data.py:2612
+#: src/periodic_table_data.py:3162 src/periodic_table_data.py:3214
+#: src/periodic_table_data.py:3319 src/periodic_table_data.py:3421
+#: src/periodic_table_data.py:3523 src/periodic_table_data.py:3574
+#: src/periodic_table_data.py:3625 src/periodic_table_data.py:3676
+#: src/periodic_table_data.py:3727 src/periodic_table_data.py:3880
+#: src/periodic_table_data.py:4181 src/periodic_table_data.py:4230
+#: src/periodic_table_data.py:4378 src/periodic_table_data.py:5102
 msgid "silvery white"
 msgstr ""
 
@@ -720,17 +728,17 @@ msgstr ""
 #: src/periodic_table_data.py:1644 src/periodic_table_data.py:1718
 #: src/periodic_table_data.py:2227 src/periodic_table_data.py:2285
 #: src/periodic_table_data.py:2337 src/periodic_table_data.py:2390
-#: src/periodic_table_data.py:2466 src/periodic_table_data.py:2515
-#: src/periodic_table_data.py:2564 src/periodic_table_data.py:2613
-#: src/periodic_table_data.py:2661 src/periodic_table_data.py:2710
-#: src/periodic_table_data.py:3933 src/periodic_table_data.py:3984
-#: src/periodic_table_data.py:4033 src/periodic_table_data.py:4082
-#: src/periodic_table_data.py:4133 src/periodic_table_data.py:4182
-#: src/periodic_table_data.py:4231 src/periodic_table_data.py:4280
-#: src/periodic_table_data.py:4329 src/periodic_table_data.py:5517
-#: src/periodic_table_data.py:5566 src/periodic_table_data.py:5613
-#: src/periodic_table_data.py:5660 src/periodic_table_data.py:5707
-#: src/periodic_table_data.py:5895
+#: src/periodic_table_data.py:2466 src/periodic_table_data.py:2517
+#: src/periodic_table_data.py:2566 src/periodic_table_data.py:2615
+#: src/periodic_table_data.py:2663 src/periodic_table_data.py:2712
+#: src/periodic_table_data.py:3935 src/periodic_table_data.py:3986
+#: src/periodic_table_data.py:4035 src/periodic_table_data.py:4084
+#: src/periodic_table_data.py:4135 src/periodic_table_data.py:4184
+#: src/periodic_table_data.py:4233 src/periodic_table_data.py:4282
+#: src/periodic_table_data.py:4331 src/periodic_table_data.py:5569
+#: src/periodic_table_data.py:5621 src/periodic_table_data.py:5671
+#: src/periodic_table_data.py:5721 src/periodic_table_data.py:5771
+#: src/periodic_table_data.py:5971
 msgid "transition metal"
 msgstr ""
 
@@ -793,7 +801,7 @@ msgid "Chromium"
 msgstr ""
 
 #: src/periodic_table_data.py:1286 src/periodic_table_data.py:1355
-#: src/periodic_table_data.py:4975
+#: src/periodic_table_data.py:5000
 msgid "silvery metallic"
 msgstr ""
 
@@ -1009,8 +1017,8 @@ msgstr ""
 msgid "Bromine"
 msgstr ""
 
-#: src/periodic_table_data.py:1995 src/periodic_table_data.py:4338
-#: src/periodic_table_data.py:5904
+#: src/periodic_table_data.py:1995 src/periodic_table_data.py:4340
+#: src/periodic_table_data.py:5980
 msgid "Liquid"
 msgstr ""
 
@@ -1147,15 +1155,15 @@ msgid ""
 "in nature."
 msgstr ""
 
-#: src/periodic_table_data.py:2511
+#: src/periodic_table_data.py:2513
 msgid "Ruthenium"
 msgstr ""
 
-#: src/periodic_table_data.py:2525
+#: src/periodic_table_data.py:2527
 msgid "https://en.wikipedia.org/wiki/Ruthenium"
 msgstr ""
 
-#: src/periodic_table_data.py:2529
+#: src/periodic_table_data.py:2531
 msgid ""
 "Ruthenium is a chemical element with symbol Ru and atomic number 44. It is a "
 "rare transition metal belonging to the platinum group of the periodic table. "
@@ -1163,30 +1171,30 @@ msgid ""
 "other chemicals."
 msgstr ""
 
-#: src/periodic_table_data.py:2560
+#: src/periodic_table_data.py:2562
 msgid "Rhodium"
 msgstr ""
 
-#: src/periodic_table_data.py:2574
+#: src/periodic_table_data.py:2576
 msgid "https://en.wikipedia.org/wiki/Rhodium"
 msgstr ""
 
-#: src/periodic_table_data.py:2578
+#: src/periodic_table_data.py:2580
 msgid ""
 "Rhodium is a chemical element with symbol Rh and atomic number 45. It is a "
 "rare, silvery-white, hard, and chemically inert transition metal. It is a "
 "member of the platinum group."
 msgstr ""
 
-#: src/periodic_table_data.py:2609
+#: src/periodic_table_data.py:2611
 msgid "Palladium"
 msgstr ""
 
-#: src/periodic_table_data.py:2623
+#: src/periodic_table_data.py:2625
 msgid "https://en.wikipedia.org/wiki/Palladium"
 msgstr ""
 
-#: src/periodic_table_data.py:2627
+#: src/periodic_table_data.py:2629
 msgid ""
 "Palladium is a chemical element with symbol Pd and atomic number 46. It is a "
 "rare and lustrous silvery-white metal discovered in 1803 by William Hyde "
@@ -1195,31 +1203,31 @@ msgid ""
 "Pallas."
 msgstr ""
 
-#: src/periodic_table_data.py:2657
+#: src/periodic_table_data.py:2659
 msgid "Silver"
 msgstr ""
 
-#: src/periodic_table_data.py:2658
+#: src/periodic_table_data.py:2660
 msgid "lustrous white metal"
 msgstr ""
 
-#: src/periodic_table_data.py:2671
+#: src/periodic_table_data.py:2673
 msgid "https://en.wikipedia.org/wiki/Silver"
 msgstr ""
 
-#: src/periodic_table_data.py:2706
+#: src/periodic_table_data.py:2708
 msgid "Cadmium"
 msgstr ""
 
-#: src/periodic_table_data.py:2707
+#: src/periodic_table_data.py:2709
 msgid "silvery bluish-gray metallic"
 msgstr ""
 
-#: src/periodic_table_data.py:2720
+#: src/periodic_table_data.py:2722
 msgid "https://en.wikipedia.org/wiki/Cadmium"
 msgstr ""
 
-#: src/periodic_table_data.py:2724
+#: src/periodic_table_data.py:2726
 msgid ""
 "Cadmium is a chemical element with symbol Cd and atomic number 48. This "
 "soft, bluish-white metal is chemically similar to the two other stable "
@@ -1228,19 +1236,19 @@ msgid ""
 "compared to transition metals."
 msgstr ""
 
-#: src/periodic_table_data.py:2755
+#: src/periodic_table_data.py:2757
 msgid "Indium"
 msgstr ""
 
-#: src/periodic_table_data.py:2756 src/periodic_table_data.py:2857
+#: src/periodic_table_data.py:2758 src/periodic_table_data.py:2859
 msgid "silvery lustrous gray"
 msgstr ""
 
-#: src/periodic_table_data.py:2769
+#: src/periodic_table_data.py:2771
 msgid "https://en.wikipedia.org/wiki/Indium"
 msgstr ""
 
-#: src/periodic_table_data.py:2773
+#: src/periodic_table_data.py:2775
 msgid ""
 "Indium is a chemical element with symbol In and atomic number 49. It is a "
 "post-transition metallic element that is rare in Earth's crust. The metal is "
@@ -1248,19 +1256,19 @@ msgid ""
 "sodium, but lower than lithium or tin."
 msgstr ""
 
-#: src/periodic_table_data.py:2805
+#: src/periodic_table_data.py:2807
 msgid "Tin"
 msgstr ""
 
-#: src/periodic_table_data.py:2806
+#: src/periodic_table_data.py:2808
 msgid "silvery-white (beta, β) or gray (alpha, α)"
 msgstr ""
 
-#: src/periodic_table_data.py:2819
+#: src/periodic_table_data.py:2821
 msgid "https://en.wikipedia.org/wiki/Tin"
 msgstr ""
 
-#: src/periodic_table_data.py:2823
+#: src/periodic_table_data.py:2825
 msgid ""
 "Tin is a chemical element with the symbol Sn (for Latin:stannum) and atomic "
 "number 50. It is a main group metal in group 14 of the periodic table. Tin "
@@ -1269,15 +1277,15 @@ msgid ""
 "stable +4."
 msgstr ""
 
-#: src/periodic_table_data.py:2856
+#: src/periodic_table_data.py:2858
 msgid "Antimony"
 msgstr ""
 
-#: src/periodic_table_data.py:2870
+#: src/periodic_table_data.py:2872
 msgid "https://en.wikipedia.org/wiki/Antimony"
 msgstr ""
 
-#: src/periodic_table_data.py:2874
+#: src/periodic_table_data.py:2876
 msgid ""
 "Antimony is a chemical element with symbol Sb (from Latin:stibium) and "
 "atomic number 51. A lustrous gray metalloid, it is found in nature mainly as "
@@ -1286,34 +1294,34 @@ msgid ""
 "known, but it was erroneously identified as lead upon its discovery."
 msgstr ""
 
-#: src/periodic_table_data.py:2908
+#: src/periodic_table_data.py:2910
 msgid "Tellurium"
 msgstr ""
 
-#: src/periodic_table_data.py:2922
+#: src/periodic_table_data.py:2924
 msgid "https://en.wikipedia.org/wiki/Tellurium"
 msgstr ""
 
-#: src/periodic_table_data.py:2926
+#: src/periodic_table_data.py:2928
 msgid ""
 "Tellurium is a chemical element with symbol Te and atomic number 52. It is a "
 "brittle, mildly toxic, rare, silver-white metalloid. Tellurium is chemically "
 "related to selenium and sulfur."
 msgstr ""
 
-#: src/periodic_table_data.py:2961
+#: src/periodic_table_data.py:2963
 msgid "Iodine"
 msgstr ""
 
-#: src/periodic_table_data.py:2962
+#: src/periodic_table_data.py:2964
 msgid "lustrous metallic gray, violet as a gas"
 msgstr ""
 
-#: src/periodic_table_data.py:2975
+#: src/periodic_table_data.py:2977
 msgid "https://en.wikipedia.org/wiki/Iodine"
 msgstr ""
 
-#: src/periodic_table_data.py:2979
+#: src/periodic_table_data.py:2981
 msgid ""
 "Iodine is a chemical element with symbol I and atomic number 53. The name is "
 "from Greek ἰοειδής ioeidēs, meaning violet or purple, due to the color of "
@@ -1321,21 +1329,21 @@ msgid ""
 "industrially in the production of acetic acid and certain polymers."
 msgstr ""
 
-#: src/periodic_table_data.py:3010
+#: src/periodic_table_data.py:3012
 msgid "Xenon"
 msgstr ""
 
-#: src/periodic_table_data.py:3011
+#: src/periodic_table_data.py:3013
 msgid ""
 "colorless gas, exhibiting a blue glow when placed in a high voltage electric "
 "field"
 msgstr ""
 
-#: src/periodic_table_data.py:3024
+#: src/periodic_table_data.py:3026
 msgid "https://en.wikipedia.org/wiki/Xenon"
 msgstr ""
 
-#: src/periodic_table_data.py:3028
+#: src/periodic_table_data.py:3030
 msgid ""
 "Xenon is a chemical element with symbol Xe and atomic number 54. It is a "
 "colorless, dense, odorless noble gas, that occurs in the Earth's atmosphere "
@@ -1344,19 +1352,19 @@ msgid ""
 "first noble gas compound to be synthesized."
 msgstr ""
 
-#: src/periodic_table_data.py:3059
+#: src/periodic_table_data.py:3061
 msgid "Cesium"
 msgstr ""
 
-#: src/periodic_table_data.py:3060
+#: src/periodic_table_data.py:3062
 msgid "silvery gold"
 msgstr ""
 
-#: src/periodic_table_data.py:3073
+#: src/periodic_table_data.py:3075
 msgid "https://en.wikipedia.org/wiki/Cesium"
 msgstr ""
 
-#: src/periodic_table_data.py:3077
+#: src/periodic_table_data.py:3079
 msgid ""
 "Caesium or cesium is a chemical element with symbol Cs and atomic number 55. "
 "It is a soft, silvery-gold alkali metal with a melting point of 28 °C (82 "
@@ -1365,15 +1373,15 @@ msgid ""
 "chemical properties similar to those of rubidium and potassium."
 msgstr ""
 
-#: src/periodic_table_data.py:3109
+#: src/periodic_table_data.py:3111
 msgid "Barium"
 msgstr ""
 
-#: src/periodic_table_data.py:3123
+#: src/periodic_table_data.py:3125
 msgid "https://en.wikipedia.org/wiki/Barium"
 msgstr ""
 
-#: src/periodic_table_data.py:3127
+#: src/periodic_table_data.py:3129
 msgid ""
 "Barium is a chemical element with symbol Ba and atomic number 56. It is the "
 "fifth element in Group 2, a soft silvery metallic alkaline earth metal. "
@@ -1381,26 +1389,26 @@ msgid ""
 "free element."
 msgstr ""
 
-#: src/periodic_table_data.py:3159
+#: src/periodic_table_data.py:3161
 msgid "Lanthanum"
 msgstr ""
 
-#: src/periodic_table_data.py:3163 src/periodic_table_data.py:3215
-#: src/periodic_table_data.py:3268 src/periodic_table_data.py:3320
-#: src/periodic_table_data.py:3371 src/periodic_table_data.py:3422
-#: src/periodic_table_data.py:3473 src/periodic_table_data.py:3524
-#: src/periodic_table_data.py:3575 src/periodic_table_data.py:3626
-#: src/periodic_table_data.py:3677 src/periodic_table_data.py:3728
-#: src/periodic_table_data.py:3779 src/periodic_table_data.py:3830
-#: src/periodic_table_data.py:3881
+#: src/periodic_table_data.py:3165 src/periodic_table_data.py:3217
+#: src/periodic_table_data.py:3270 src/periodic_table_data.py:3322
+#: src/periodic_table_data.py:3373 src/periodic_table_data.py:3424
+#: src/periodic_table_data.py:3475 src/periodic_table_data.py:3526
+#: src/periodic_table_data.py:3577 src/periodic_table_data.py:3628
+#: src/periodic_table_data.py:3679 src/periodic_table_data.py:3730
+#: src/periodic_table_data.py:3781 src/periodic_table_data.py:3832
+#: src/periodic_table_data.py:3883
 msgid "lanthanide"
 msgstr ""
 
-#: src/periodic_table_data.py:3173
+#: src/periodic_table_data.py:3175
 msgid "https://en.wikipedia.org/wiki/Lanthanum"
 msgstr ""
 
-#: src/periodic_table_data.py:3177
+#: src/periodic_table_data.py:3179
 msgid ""
 "Lanthanum is a soft, ductile, silvery-white metallic chemical element with "
 "symbol La and atomic number 57. It tarnishes rapidly when exposed to air and "
@@ -1410,15 +1418,15 @@ msgid ""
 "period transition metals."
 msgstr ""
 
-#: src/periodic_table_data.py:3211
+#: src/periodic_table_data.py:3213
 msgid "Cerium"
 msgstr ""
 
-#: src/periodic_table_data.py:3225
+#: src/periodic_table_data.py:3227
 msgid "https://en.wikipedia.org/wiki/Cerium"
 msgstr ""
 
-#: src/periodic_table_data.py:3229
+#: src/periodic_table_data.py:3231
 msgid ""
 "Cerium is a chemical element with symbol Ce and atomic number 58. It is a "
 "soft, silvery, ductile metal which easily oxidizes in air. Cerium was named "
@@ -1426,19 +1434,19 @@ msgid ""
 "agriculture)."
 msgstr ""
 
-#: src/periodic_table_data.py:3264
+#: src/periodic_table_data.py:3266
 msgid "Praseodymium"
 msgstr ""
 
-#: src/periodic_table_data.py:3265
+#: src/periodic_table_data.py:3267
 msgid "grayish white"
 msgstr ""
 
-#: src/periodic_table_data.py:3278
+#: src/periodic_table_data.py:3280
 msgid "https://en.wikipedia.org/wiki/Praseodymium"
 msgstr ""
 
-#: src/periodic_table_data.py:3282
+#: src/periodic_table_data.py:3284
 msgid ""
 "Praseodymium is a chemical element with symbol Pr and atomic number 59. "
 "Praseodymium is a soft, silvery, malleable and ductile metal in the "
@@ -1446,34 +1454,34 @@ msgid ""
 "optical properties."
 msgstr ""
 
-#: src/periodic_table_data.py:3316
+#: src/periodic_table_data.py:3318
 msgid "Neodymium"
 msgstr ""
 
-#: src/periodic_table_data.py:3330
+#: src/periodic_table_data.py:3332
 msgid "https://en.wikipedia.org/wiki/Neodymium"
 msgstr ""
 
-#: src/periodic_table_data.py:3334
+#: src/periodic_table_data.py:3336
 msgid ""
 "Neodymium is a chemical element with symbol Nd and atomic number 60. It is a "
 "soft silvery metal that tarnishes in air. Neodymium was discovered in 1885 "
 "by the Austrian chemist Carl Auer von Welsbach."
 msgstr ""
 
-#: src/periodic_table_data.py:3367
+#: src/periodic_table_data.py:3369
 msgid "Promethium"
 msgstr ""
 
-#: src/periodic_table_data.py:3368
+#: src/periodic_table_data.py:3370
 msgid "metallic"
 msgstr ""
 
-#: src/periodic_table_data.py:3381
+#: src/periodic_table_data.py:3383
 msgid "https://en.wikipedia.org/wiki/Promethium"
 msgstr ""
 
-#: src/periodic_table_data.py:3385
+#: src/periodic_table_data.py:3387
 msgid ""
 "Promethium, originally prometheum, is a chemical element with the symbol Pm "
 "and atomic number 61. All of its isotopes are radioactive; it is one of only "
@@ -1482,15 +1490,15 @@ msgid ""
 "is a lanthanide, which forms salts when combined with other elements."
 msgstr ""
 
-#: src/periodic_table_data.py:3418
+#: src/periodic_table_data.py:3420
 msgid "Samarium"
 msgstr ""
 
-#: src/periodic_table_data.py:3432
+#: src/periodic_table_data.py:3434
 msgid "https://en.wikipedia.org/wiki/Samarium"
 msgstr ""
 
-#: src/periodic_table_data.py:3436
+#: src/periodic_table_data.py:3438
 msgid ""
 "Samarium is a chemical element with symbol Sm and atomic number 62. It is a "
 "moderately hard silvery metal that readily oxidizes in air. Being a typical "
@@ -1498,45 +1506,45 @@ msgid ""
 "state +3."
 msgstr ""
 
-#: src/periodic_table_data.py:3469
+#: src/periodic_table_data.py:3471
 msgid "Europium"
 msgstr ""
 
-#: src/periodic_table_data.py:3483
+#: src/periodic_table_data.py:3485
 msgid "https://en.wikipedia.org/wiki/Europium"
 msgstr ""
 
-#: src/periodic_table_data.py:3487
+#: src/periodic_table_data.py:3489
 msgid ""
 "Europium is a chemical element with symbol Eu and atomic number 63. It was "
 "isolated in 1901 and is named after the continent of Europe. It is a "
 "moderately hard, silvery metal which readily oxidizes in air and water."
 msgstr ""
 
-#: src/periodic_table_data.py:3520
+#: src/periodic_table_data.py:3522
 msgid "Gadolinium"
 msgstr ""
 
-#: src/periodic_table_data.py:3534
+#: src/periodic_table_data.py:3536
 msgid "https://en.wikipedia.org/wiki/Gadolinium"
 msgstr ""
 
-#: src/periodic_table_data.py:3538
+#: src/periodic_table_data.py:3540
 msgid ""
 "Gadolinium is a chemical element with symbol Gd and atomic number 64. It is "
 "a silvery-white, malleable and ductile rare-earth metal. It is found in "
 "nature only in combined (salt) form."
 msgstr ""
 
-#: src/periodic_table_data.py:3571
+#: src/periodic_table_data.py:3573
 msgid "Terbium"
 msgstr ""
 
-#: src/periodic_table_data.py:3585
+#: src/periodic_table_data.py:3587
 msgid "https://en.wikipedia.org/wiki/Terbium"
 msgstr ""
 
-#: src/periodic_table_data.py:3589
+#: src/periodic_table_data.py:3591
 msgid ""
 "Terbium is a chemical element with symbol Tb and atomic number 65. It is a "
 "silvery-white rare earth metal that is malleable, ductile and soft enough to "
@@ -1545,15 +1553,15 @@ msgid ""
 "xenotime and euxenite."
 msgstr ""
 
-#: src/periodic_table_data.py:3622
+#: src/periodic_table_data.py:3624
 msgid "Dysprosium"
 msgstr ""
 
-#: src/periodic_table_data.py:3636
+#: src/periodic_table_data.py:3638
 msgid "https://en.wikipedia.org/wiki/Dysprosium"
 msgstr ""
 
-#: src/periodic_table_data.py:3640
+#: src/periodic_table_data.py:3642
 msgid ""
 "Dysprosium is a chemical element with the symbol Dy and atomic number 66. It "
 "is a rare earth element with a metallic silver luster. Dysprosium is never "
@@ -1561,30 +1569,30 @@ msgid ""
 "such as xenotime."
 msgstr ""
 
-#: src/periodic_table_data.py:3673
+#: src/periodic_table_data.py:3675
 msgid "Holmium"
 msgstr ""
 
-#: src/periodic_table_data.py:3687
+#: src/periodic_table_data.py:3689
 msgid "https://en.wikipedia.org/wiki/Holmium"
 msgstr ""
 
-#: src/periodic_table_data.py:3691
+#: src/periodic_table_data.py:3693
 msgid ""
 "Holmium is a chemical element with symbol Ho and atomic number 67. Part of "
 "the lanthanide series, holmium is a rare earth element. Holmium was "
 "discovered by Swedish chemist Per Theodor Cleve."
 msgstr ""
 
-#: src/periodic_table_data.py:3724
+#: src/periodic_table_data.py:3726
 msgid "Erbium"
 msgstr ""
 
-#: src/periodic_table_data.py:3738
+#: src/periodic_table_data.py:3740
 msgid "https://en.wikipedia.org/wiki/Erbium"
 msgstr ""
 
-#: src/periodic_table_data.py:3742
+#: src/periodic_table_data.py:3744
 msgid ""
 "Erbium is a chemical element in the lanthanide series, with symbol Er and "
 "atomic number 68. A silvery-white solid metal when artificially isolated, "
@@ -1594,15 +1602,15 @@ msgid ""
 "Sweden, where yttrium, ytterbium, and terbium were discovered."
 msgstr ""
 
-#: src/periodic_table_data.py:3775
+#: src/periodic_table_data.py:3777
 msgid "Thulium"
 msgstr ""
 
-#: src/periodic_table_data.py:3789
+#: src/periodic_table_data.py:3791
 msgid "https://en.wikipedia.org/wiki/Thulium"
 msgstr ""
 
-#: src/periodic_table_data.py:3793
+#: src/periodic_table_data.py:3795
 msgid ""
 "Thulium is a chemical element with symbol Tm and atomic number 69. It is the "
 "thirteenth and antepenultimate (third-last) element in the lanthanide "
@@ -1610,15 +1618,15 @@ msgid ""
 "seen in its oxide, halides and other compounds."
 msgstr ""
 
-#: src/periodic_table_data.py:3826
+#: src/periodic_table_data.py:3828
 msgid "Ytterbium"
 msgstr ""
 
-#: src/periodic_table_data.py:3840
+#: src/periodic_table_data.py:3842
 msgid "https://en.wikipedia.org/wiki/Ytterbium"
 msgstr ""
 
-#: src/periodic_table_data.py:3844
+#: src/periodic_table_data.py:3846
 msgid ""
 "Ytterbium is a chemical element with symbol Yb and atomic number 70. It is "
 "the fourteenth and penultimate element in the lanthanide series, which is "
@@ -1627,15 +1635,15 @@ msgid ""
 "oxide, halides and other compounds."
 msgstr ""
 
-#: src/periodic_table_data.py:3877
+#: src/periodic_table_data.py:3879
 msgid "Lutetium"
 msgstr ""
 
-#: src/periodic_table_data.py:3891
+#: src/periodic_table_data.py:3893
 msgid "https://en.wikipedia.org/wiki/Lutetium"
 msgstr ""
 
-#: src/periodic_table_data.py:3895
+#: src/periodic_table_data.py:3897
 msgid ""
 "Lutetium is a chemical element with symbol Lu and atomic number 71. It is a "
 "silvery white metal, which resists corrosion in dry, but not in moist air. "
@@ -1644,19 +1652,19 @@ msgid ""
 "among the rare earths."
 msgstr ""
 
-#: src/periodic_table_data.py:3929
+#: src/periodic_table_data.py:3931
 msgid "Hafnium"
 msgstr ""
 
-#: src/periodic_table_data.py:3930
+#: src/periodic_table_data.py:3932
 msgid "steel gray"
 msgstr ""
 
-#: src/periodic_table_data.py:3943
+#: src/periodic_table_data.py:3945
 msgid "https://en.wikipedia.org/wiki/Hafnium"
 msgstr ""
 
-#: src/periodic_table_data.py:3947
+#: src/periodic_table_data.py:3949
 msgid ""
 "Hafnium is a chemical element with symbol Hf and atomic number 72. A "
 "lustrous, silvery gray, tetravalent transition metal, hafnium chemically "
@@ -1666,19 +1674,19 @@ msgid ""
 "identified two years later)."
 msgstr ""
 
-#: src/periodic_table_data.py:3980
+#: src/periodic_table_data.py:3982
 msgid "Tantalum"
 msgstr ""
 
-#: src/periodic_table_data.py:3981
+#: src/periodic_table_data.py:3983
 msgid "gray blue"
 msgstr ""
 
-#: src/periodic_table_data.py:3994
+#: src/periodic_table_data.py:3996
 msgid "https://en.wikipedia.org/wiki/Tantalum"
 msgstr ""
 
-#: src/periodic_table_data.py:3998
+#: src/periodic_table_data.py:4000
 msgid ""
 "Tantalum is a chemical element with symbol Ta and atomic number 73. "
 "Previously known as tantalium, its name comes from Tantalus, an antihero "
@@ -1686,19 +1694,19 @@ msgid ""
 "transition metal that is highly corrosion-resistant."
 msgstr ""
 
-#: src/periodic_table_data.py:4029
+#: src/periodic_table_data.py:4031
 msgid "Tungsten"
 msgstr ""
 
-#: src/periodic_table_data.py:4030
+#: src/periodic_table_data.py:4032
 msgid "grayish white, lustrous"
 msgstr ""
 
-#: src/periodic_table_data.py:4043
+#: src/periodic_table_data.py:4045
 msgid "https://en.wikipedia.org/wiki/Tungsten"
 msgstr ""
 
-#: src/periodic_table_data.py:4047
+#: src/periodic_table_data.py:4049
 msgid ""
 "Tungsten, also known as wolfram, is a chemical element with symbol W and "
 "atomic number 74. The word tungsten comes from the Swedish language tung "
@@ -1707,19 +1715,19 @@ msgid ""
 "Swedish is alternatively named tungsten."
 msgstr ""
 
-#: src/periodic_table_data.py:4078
+#: src/periodic_table_data.py:4080
 msgid "Rhenium"
 msgstr ""
 
-#: src/periodic_table_data.py:4079
+#: src/periodic_table_data.py:4081
 msgid "silvery-grayish"
 msgstr ""
 
-#: src/periodic_table_data.py:4092
+#: src/periodic_table_data.py:4094
 msgid "https://en.wikipedia.org/wiki/Rhenium"
 msgstr ""
 
-#: src/periodic_table_data.py:4096
+#: src/periodic_table_data.py:4098
 msgid ""
 "Rhenium is a chemical element with symbol Re and atomic number 75. It is a "
 "silvery-white, heavy, third-row transition metal in group 7 of the periodic "
@@ -1727,27 +1735,27 @@ msgid ""
 "rhenium is one of the rarest elements in the Earth's crust."
 msgstr ""
 
-#: src/periodic_table_data.py:4129
+#: src/periodic_table_data.py:4131
 msgid "Osmium"
 msgstr ""
 
-#: src/periodic_table_data.py:4130
+#: src/periodic_table_data.py:4132
 msgid "silvery, blue cast"
 msgstr ""
 
-#: src/periodic_table_data.py:4143
+#: src/periodic_table_data.py:4145
 msgid "https://en.wikipedia.org/wiki/Osmium"
 msgstr ""
 
-#: src/periodic_table_data.py:4178
+#: src/periodic_table_data.py:4180
 msgid "Iridium"
 msgstr ""
 
-#: src/periodic_table_data.py:4192
+#: src/periodic_table_data.py:4194
 msgid "https://en.wikipedia.org/wiki/Iridium"
 msgstr ""
 
-#: src/periodic_table_data.py:4196
+#: src/periodic_table_data.py:4198
 msgid ""
 "Iridium is a chemical element with symbol Ir and atomic number 77. A very "
 "hard, brittle, silvery-white transition metal of the platinum group, iridium "
@@ -1759,27 +1767,27 @@ msgid ""
 "finely divided iridium dust is much more reactive and can be flammable."
 msgstr ""
 
-#: src/periodic_table_data.py:4227
+#: src/periodic_table_data.py:4229
 msgid "Platinum"
 msgstr ""
 
-#: src/periodic_table_data.py:4241
+#: src/periodic_table_data.py:4243
 msgid "https://en.wikipedia.org/wiki/Platinum"
 msgstr ""
 
-#: src/periodic_table_data.py:4276
+#: src/periodic_table_data.py:4278
 msgid "Gold"
 msgstr ""
 
-#: src/periodic_table_data.py:4277
+#: src/periodic_table_data.py:4279
 msgid "metallic yellow"
 msgstr ""
 
-#: src/periodic_table_data.py:4290
+#: src/periodic_table_data.py:4292
 msgid "https://en.wikipedia.org/wiki/Gold"
 msgstr ""
 
-#: src/periodic_table_data.py:4294
+#: src/periodic_table_data.py:4296
 msgid ""
 "Gold is a chemical element with symbol Au (from Latin:aurum) and atomic "
 "number 79. In its purest form, it is a bright, slightly reddish yellow, "
@@ -1787,20 +1795,20 @@ msgid ""
 "metal and a group 11 element."
 msgstr ""
 
-#: src/periodic_table_data.py:4325
+#: src/periodic_table_data.py:4327
 msgid "Mercury"
 msgstr ""
 
-#: src/periodic_table_data.py:4326 src/periodic_table_data.py:4531
-#: src/periodic_table_data.py:5171 src/periodic_table_data.py:5220
+#: src/periodic_table_data.py:4328 src/periodic_table_data.py:4533
+#: src/periodic_table_data.py:5204 src/periodic_table_data.py:5255
 msgid "silvery"
 msgstr ""
 
-#: src/periodic_table_data.py:4339
+#: src/periodic_table_data.py:4341
 msgid "https://en.wikipedia.org/wiki/Mercury (Element)"
 msgstr ""
 
-#: src/periodic_table_data.py:4343
+#: src/periodic_table_data.py:4345
 msgid ""
 "Mercury is a chemical element with symbol Hg and atomic number 80. It is "
 "commonly known as quicksilver and was formerly named hydrargyrum (/haɪ"
@@ -1811,34 +1819,34 @@ msgid ""
 "above room temperature."
 msgstr ""
 
-#: src/periodic_table_data.py:4375
+#: src/periodic_table_data.py:4377
 msgid "Thallium"
 msgstr ""
 
-#: src/periodic_table_data.py:4389
+#: src/periodic_table_data.py:4391
 msgid "https://en.wikipedia.org/wiki/Thallium"
 msgstr ""
 
-#: src/periodic_table_data.py:4393
+#: src/periodic_table_data.py:4395
 msgid ""
 "Thallium is a chemical element with symbol Tl and atomic number 81. This "
 "soft gray post-transition metal is not found free in nature. When isolated, "
 "it resembles tin, but discolors when exposed to air."
 msgstr ""
 
-#: src/periodic_table_data.py:4425
+#: src/periodic_table_data.py:4427
 msgid "Lead"
 msgstr ""
 
-#: src/periodic_table_data.py:4426
+#: src/periodic_table_data.py:4428
 msgid "metallic gray"
 msgstr ""
 
-#: src/periodic_table_data.py:4439
+#: src/periodic_table_data.py:4441
 msgid "https://en.wikipedia.org/wiki/Lead_(element)"
 msgstr ""
 
-#: src/periodic_table_data.py:4443
+#: src/periodic_table_data.py:4445
 msgid ""
 "Lead (/lɛd/) is a chemical element in the carbon group with symbol Pb (from "
 "Latin:plumbum) and atomic number 82. Lead is a soft, malleable and heavy "
@@ -1847,19 +1855,19 @@ msgid ""
 "air."
 msgstr ""
 
-#: src/periodic_table_data.py:4477
+#: src/periodic_table_data.py:4479
 msgid "Bismuth"
 msgstr ""
 
-#: src/periodic_table_data.py:4478
+#: src/periodic_table_data.py:4480
 msgid "lustrous silver"
 msgstr ""
 
-#: src/periodic_table_data.py:4491
+#: src/periodic_table_data.py:4493
 msgid "https://en.wikipedia.org/wiki/Bismuth"
 msgstr ""
 
-#: src/periodic_table_data.py:4495
+#: src/periodic_table_data.py:4497
 msgid ""
 "Bismuth is a chemical element with symbol Bi and atomic number 83. Bismuth, "
 "a pentavalent post-transition metal, chemically resembles arsenic and "
@@ -1867,15 +1875,15 @@ msgid ""
 "oxide form important commercial ores."
 msgstr ""
 
-#: src/periodic_table_data.py:4530
+#: src/periodic_table_data.py:4532
 msgid "Polonium"
 msgstr ""
 
-#: src/periodic_table_data.py:4544
+#: src/periodic_table_data.py:4546
 msgid "https://en.wikipedia.org/wiki/Polonium"
 msgstr ""
 
-#: src/periodic_table_data.py:4548
+#: src/periodic_table_data.py:4550
 msgid ""
 "Polonium is a chemical element with symbol Po and atomic number 84, "
 "discovered in 1898 by Marie Curie and Pierre Curie. A rare and highly "
@@ -1884,19 +1892,25 @@ msgid ""
 "polonium are few."
 msgstr ""
 
-#: src/periodic_table_data.py:4578
+#: src/periodic_table_data.py:4579 src/periodic_table_data.py:4681
+#: src/periodic_table_data.py:5353 src/periodic_table_data.py:5405
+#: src/periodic_table_data.py:5457
+msgid "days"
+msgstr ""
+
+#: src/periodic_table_data.py:4583
 msgid "Astatine"
 msgstr ""
 
-#: src/periodic_table_data.py:4579
+#: src/periodic_table_data.py:4584
 msgid "unknown, probably metallic"
 msgstr ""
 
-#: src/periodic_table_data.py:4592
+#: src/periodic_table_data.py:4597
 msgid "https://en.wikipedia.org/wiki/Astatine"
 msgstr ""
 
-#: src/periodic_table_data.py:4596
+#: src/periodic_table_data.py:4601
 msgid ""
 "Astatine is a very rare radioactive chemical element with the chemical "
 "symbol At and atomic number 85. It occurs on Earth as the decay product of "
@@ -1904,19 +1918,29 @@ msgid ""
 "is astatine-210, with a half-life of 8.1 hours."
 msgstr ""
 
-#: src/periodic_table_data.py:4626
+#: src/periodic_table_data.py:4630 src/periodic_table_data.py:5613
+#: src/periodic_table_data.py:5813 src/periodic_table_data.py:5863
+#: src/periodic_table_data.py:5913 src/periodic_table_data.py:5963
+#: src/periodic_table_data.py:6013 src/periodic_table_data.py:6063
+#: src/periodic_table_data.py:6113 src/periodic_table_data.py:6163
+#: src/periodic_table_data.py:6213 src/periodic_table_data.py:6263
+#: src/periodic_table_data.py:6313
+msgid "seconds"
+msgstr ""
+
+#: src/periodic_table_data.py:4634
 msgid "Radon"
 msgstr ""
 
-#: src/periodic_table_data.py:4627
+#: src/periodic_table_data.py:4635
 msgid "colorless gas, occasionally glows green or red in discharge tubes"
 msgstr ""
 
-#: src/periodic_table_data.py:4640
+#: src/periodic_table_data.py:4648
 msgid "https://en.wikipedia.org/wiki/Radon"
 msgstr ""
 
-#: src/periodic_table_data.py:4644
+#: src/periodic_table_data.py:4652
 msgid ""
 "Radon is a chemical element with symbol Rn and atomic number 86. It is a "
 "radioactive, colorless, odorless, tasteless noble gas, occurring naturally "
@@ -1924,15 +1948,15 @@ msgid ""
 "life of 3.8 days."
 msgstr ""
 
-#: src/periodic_table_data.py:4674
+#: src/periodic_table_data.py:4685
 msgid "Francium"
 msgstr ""
 
-#: src/periodic_table_data.py:4688
+#: src/periodic_table_data.py:4699
 msgid "https://en.wikipedia.org/wiki/Francium"
 msgstr ""
 
-#: src/periodic_table_data.py:4692
+#: src/periodic_table_data.py:4703
 msgid ""
 "Francium is a chemical element with symbol Fr and atomic number 87. It used "
 "to be known as eka-caesium and actinium K. It is the second-least "
@@ -1940,15 +1964,20 @@ msgid ""
 "radioactive metal that decays into astatine, radium, and radon."
 msgstr ""
 
-#: src/periodic_table_data.py:4723
-msgid "Radium"
+#: src/periodic_table_data.py:4733 src/periodic_table_data.py:5509
+#: src/periodic_table_data.py:5713 src/periodic_table_data.py:5763
+msgid "minutes"
 msgstr ""
 
 #: src/periodic_table_data.py:4737
+msgid "Radium"
+msgstr ""
+
+#: src/periodic_table_data.py:4751
 msgid "https://en.wikipedia.org/wiki/Radium"
 msgstr ""
 
-#: src/periodic_table_data.py:4741
+#: src/periodic_table_data.py:4755
 msgid ""
 "Radium is a chemical element with symbol Ra and atomic number 88. It is the "
 "sixth element in group 2 of the periodic table, also known as the alkaline "
@@ -1957,26 +1986,26 @@ msgid ""
 "layer of radium nitride (Ra3N2)."
 msgstr ""
 
-#: src/periodic_table_data.py:4773
+#: src/periodic_table_data.py:4789
 msgid "Actinium"
 msgstr ""
 
-#: src/periodic_table_data.py:4777 src/periodic_table_data.py:4827
-#: src/periodic_table_data.py:4879 src/periodic_table_data.py:4928
-#: src/periodic_table_data.py:4978 src/periodic_table_data.py:5027
-#: src/periodic_table_data.py:5076 src/periodic_table_data.py:5125
-#: src/periodic_table_data.py:5174 src/periodic_table_data.py:5223
-#: src/periodic_table_data.py:5272 src/periodic_table_data.py:5321
-#: src/periodic_table_data.py:5370 src/periodic_table_data.py:5419
-#: src/periodic_table_data.py:5468
+#: src/periodic_table_data.py:4793 src/periodic_table_data.py:4846
+#: src/periodic_table_data.py:4900 src/periodic_table_data.py:4951
+#: src/periodic_table_data.py:5003 src/periodic_table_data.py:5054
+#: src/periodic_table_data.py:5105 src/periodic_table_data.py:5156
+#: src/periodic_table_data.py:5207 src/periodic_table_data.py:5258
+#: src/periodic_table_data.py:5309 src/periodic_table_data.py:5361
+#: src/periodic_table_data.py:5413 src/periodic_table_data.py:5465
+#: src/periodic_table_data.py:5517
 msgid "actinide"
 msgstr ""
 
-#: src/periodic_table_data.py:4787
+#: src/periodic_table_data.py:4803
 msgid "https://en.wikipedia.org/wiki/Actinium"
 msgstr ""
 
-#: src/periodic_table_data.py:4791
+#: src/periodic_table_data.py:4807
 msgid ""
 "Actinium is a radioactive chemical element with symbol Ac (not to be "
 "confused with the abbreviation for an acetyl group) and atomic number 89, "
@@ -1985,19 +2014,24 @@ msgid ""
 "actinium, but they were not isolated until 1902."
 msgstr ""
 
-#: src/periodic_table_data.py:4823
+#: src/periodic_table_data.py:4838 src/periodic_table_data.py:5561
+#: src/periodic_table_data.py:5663
+msgid "hours"
+msgstr ""
+
+#: src/periodic_table_data.py:4842
 msgid "Thorium"
 msgstr ""
 
-#: src/periodic_table_data.py:4824
+#: src/periodic_table_data.py:4843
 msgid "silvery, often with black tarnish"
 msgstr ""
 
-#: src/periodic_table_data.py:4837
+#: src/periodic_table_data.py:4856
 msgid "https://en.wikipedia.org/wiki/Thorium"
 msgstr ""
 
-#: src/periodic_table_data.py:4841
+#: src/periodic_table_data.py:4860
 msgid ""
 "Thorium is a chemical element with symbol Th and atomic number 90. A "
 "radioactive actinide metal, thorium is one of only two significantly "
@@ -2008,19 +2042,19 @@ msgid ""
 "Thor, the Norse god of thunder."
 msgstr ""
 
-#: src/periodic_table_data.py:4875
+#: src/periodic_table_data.py:4896
 msgid "Protactinium"
 msgstr ""
 
-#: src/periodic_table_data.py:4876
+#: src/periodic_table_data.py:4897
 msgid "bright, silvery metallic luster"
 msgstr ""
 
-#: src/periodic_table_data.py:4889
+#: src/periodic_table_data.py:4910
 msgid "https://en.wikipedia.org/wiki/Protactinium"
 msgstr ""
 
-#: src/periodic_table_data.py:4893
+#: src/periodic_table_data.py:4914
 msgid ""
 "Protactinium is a chemical element with symbol Pa and atomic number 91. It "
 "is a dense, silvery-gray metal which readily reacts with oxygen, water vapor "
@@ -2029,30 +2063,30 @@ msgid ""
 "even +2 or +3 states."
 msgstr ""
 
-#: src/periodic_table_data.py:4924
+#: src/periodic_table_data.py:4947
 msgid "Uranium"
 msgstr ""
 
-#: src/periodic_table_data.py:4938
+#: src/periodic_table_data.py:4961
 msgid "https://en.wikipedia.org/wiki/Uranium"
 msgstr ""
 
-#: src/periodic_table_data.py:4942
+#: src/periodic_table_data.py:4965
 msgid ""
 "Uranium is a chemical element with symbol U and atomic number 92. It is a "
 "silvery-white metal in the actinide series of the periodic table. A uranium "
 "atom has 92 protons and 92 electrons, of which 6 are valence electrons."
 msgstr ""
 
-#: src/periodic_table_data.py:4974
+#: src/periodic_table_data.py:4999
 msgid "Neptunium"
 msgstr ""
 
-#: src/periodic_table_data.py:4988
+#: src/periodic_table_data.py:5013
 msgid "https://en.wikipedia.org/wiki/Neptunium"
 msgstr ""
 
-#: src/periodic_table_data.py:4992
+#: src/periodic_table_data.py:5017
 msgid ""
 "Neptunium is a chemical element with symbol Np and atomic number 93. A "
 "radioactive actinide metal, neptunium is the first transuranic element. Its "
@@ -2060,19 +2094,19 @@ msgid ""
 "Uranus, led to it being named after Neptune, the next planet beyond Uranus."
 msgstr ""
 
-#: src/periodic_table_data.py:5023
+#: src/periodic_table_data.py:5050
 msgid "Plutonium"
 msgstr ""
 
-#: src/periodic_table_data.py:5024
+#: src/periodic_table_data.py:5051
 msgid "silvery white, tarnishing to dark gray in air"
 msgstr ""
 
-#: src/periodic_table_data.py:5037
+#: src/periodic_table_data.py:5064
 msgid "https://en.wikipedia.org/wiki/Plutonium"
 msgstr ""
 
-#: src/periodic_table_data.py:5041
+#: src/periodic_table_data.py:5068
 msgid ""
 "Plutonium is a transuranic radioactive chemical element with symbol Pu and "
 "atomic number 94. It is an actinide metal of silvery-gray appearance that "
@@ -2080,15 +2114,15 @@ msgid ""
 "element normally exhibits six allotropes and four oxidation states."
 msgstr ""
 
-#: src/periodic_table_data.py:5072
+#: src/periodic_table_data.py:5101
 msgid "Americium"
 msgstr ""
 
-#: src/periodic_table_data.py:5086
+#: src/periodic_table_data.py:5115
 msgid "https://en.wikipedia.org/wiki/Americium"
 msgstr ""
 
-#: src/periodic_table_data.py:5090
+#: src/periodic_table_data.py:5119
 msgid ""
 "Americium is a radioactive transuranic chemical element with symbol Am and "
 "atomic number 95. This member of the actinide series is located in the "
@@ -2098,19 +2132,19 @@ msgid ""
 "laboratory of University of Chicago."
 msgstr ""
 
-#: src/periodic_table_data.py:5121
+#: src/periodic_table_data.py:5152
 msgid "Curium"
 msgstr ""
 
-#: src/periodic_table_data.py:5122
+#: src/periodic_table_data.py:5153
 msgid "silvery metallic, glows purple in the dark"
 msgstr ""
 
-#: src/periodic_table_data.py:5135
+#: src/periodic_table_data.py:5166
 msgid "https://en.wikipedia.org/wiki/Curium"
 msgstr ""
 
-#: src/periodic_table_data.py:5139
+#: src/periodic_table_data.py:5170
 msgid ""
 "Curium is a transuranic radioactive chemical element with symbol Cm and "
 "atomic number 96. This element of the actinide series was named after Marie "
@@ -2119,15 +2153,15 @@ msgid ""
 "group of Glenn T. Seaborg at the University of California, Berkeley."
 msgstr ""
 
-#: src/periodic_table_data.py:5170
+#: src/periodic_table_data.py:5203
 msgid "Berkelium"
 msgstr ""
 
-#: src/periodic_table_data.py:5184
+#: src/periodic_table_data.py:5217
 msgid "https://en.wikipedia.org/wiki/Berkelium"
 msgstr ""
 
-#: src/periodic_table_data.py:5188
+#: src/periodic_table_data.py:5221
 msgid ""
 "Berkelium is a transuranic radioactive chemical element with symbol Bk and "
 "atomic number 97. It is a member of the actinide and transuranium element "
@@ -2136,15 +2170,15 @@ msgid ""
 "December 1949."
 msgstr ""
 
-#: src/periodic_table_data.py:5219
+#: src/periodic_table_data.py:5254
 msgid "Californium"
 msgstr ""
 
-#: src/periodic_table_data.py:5233
+#: src/periodic_table_data.py:5268
 msgid "https://en.wikipedia.org/wiki/Californium"
 msgstr ""
 
-#: src/periodic_table_data.py:5237
+#: src/periodic_table_data.py:5272
 msgid ""
 "Californium is a radioactive metallic chemical element with symbol Cf and "
 "atomic number 98. The element was first made in 1950 at the University of "
@@ -2155,19 +2189,19 @@ msgid ""
 "unaided eye (after einsteinium)."
 msgstr ""
 
-#: src/periodic_table_data.py:5268
+#: src/periodic_table_data.py:5305
 msgid "Einsteinium"
 msgstr ""
 
-#: src/periodic_table_data.py:5269
+#: src/periodic_table_data.py:5306
 msgid "silver-colored"
 msgstr ""
 
-#: src/periodic_table_data.py:5282
+#: src/periodic_table_data.py:5319
 msgid "https://en.wikipedia.org/wiki/Einsteinium"
 msgstr ""
 
-#: src/periodic_table_data.py:5286
+#: src/periodic_table_data.py:5323
 msgid ""
 "Einsteinium is a synthetic element with symbol Es and atomic number 99. It "
 "is the seventh transuranic element, and an actinide. Einsteinium was "
@@ -2175,15 +2209,15 @@ msgid ""
 "in 1952, and named after Albert Einstein."
 msgstr ""
 
-#: src/periodic_table_data.py:5317
+#: src/periodic_table_data.py:5357
 msgid "Fermium"
 msgstr ""
 
-#: src/periodic_table_data.py:5331
+#: src/periodic_table_data.py:5371
 msgid "https://en.wikipedia.org/wiki/Fermium"
 msgstr ""
 
-#: src/periodic_table_data.py:5335
+#: src/periodic_table_data.py:5375
 msgid ""
 "Fermium is a synthetic element with symbol Fm and atomic number 100. It is a "
 "member of the actinide series. It is the heaviest element that can be formed "
@@ -2192,15 +2226,15 @@ msgid ""
 "not yet been prepared."
 msgstr ""
 
-#: src/periodic_table_data.py:5366
+#: src/periodic_table_data.py:5409
 msgid "Mendelevium"
 msgstr ""
 
-#: src/periodic_table_data.py:5380
+#: src/periodic_table_data.py:5423
 msgid "https://en.wikipedia.org/wiki/Mendelevium"
 msgstr ""
 
-#: src/periodic_table_data.py:5384
+#: src/periodic_table_data.py:5427
 msgid ""
 "Mendelevium is a synthetic element with chemical symbol Md (formerly Mv) and "
 "atomic number 101. A metallic radioactive transuranic element in the "
@@ -2209,15 +2243,15 @@ msgid ""
 "It is the antepenultimate actinide and the ninth transuranic element."
 msgstr ""
 
-#: src/periodic_table_data.py:5415
+#: src/periodic_table_data.py:5461
 msgid "Nobelium"
 msgstr ""
 
-#: src/periodic_table_data.py:5429
+#: src/periodic_table_data.py:5475
 msgid "https://en.wikipedia.org/wiki/Nobelium"
 msgstr ""
 
-#: src/periodic_table_data.py:5433
+#: src/periodic_table_data.py:5479
 msgid ""
 "Nobelium is a synthetic chemical element with symbol No and atomic number "
 "102. It is named in honor of Alfred Nobel, the inventor of dynamite and "
@@ -2225,15 +2259,15 @@ msgid ""
 "element and is the penultimate member of the actinide series."
 msgstr ""
 
-#: src/periodic_table_data.py:5464
+#: src/periodic_table_data.py:5513
 msgid "Lawrencium"
 msgstr ""
 
-#: src/periodic_table_data.py:5478
+#: src/periodic_table_data.py:5527
 msgid "https://en.wikipedia.org/wiki/Lawrencium"
 msgstr ""
 
-#: src/periodic_table_data.py:5482
+#: src/periodic_table_data.py:5531
 msgid ""
 "Lawrencium is a synthetic chemical element with chemical symbol Lr (formerly "
 "Lw) and atomic number 103. It is named in honor of Ernest Lawrence, inventor "
@@ -2242,15 +2276,15 @@ msgid ""
 "transuranic element and is also the final member of the actinide series."
 msgstr ""
 
-#: src/periodic_table_data.py:5513
+#: src/periodic_table_data.py:5565
 msgid "Rutherfordium"
 msgstr ""
 
-#: src/periodic_table_data.py:5527
+#: src/periodic_table_data.py:5579
 msgid "https://en.wikipedia.org/wiki/Rutherfordium"
 msgstr ""
 
-#: src/periodic_table_data.py:5531
+#: src/periodic_table_data.py:5583
 msgid ""
 "Rutherfordium is a chemical element with symbol Rf and atomic number 104, "
 "named in honor of physicist Ernest Rutherford. It is a synthetic element (an "
@@ -2260,15 +2294,15 @@ msgid ""
 "block element and the second of the fourth - row transition elements."
 msgstr ""
 
-#: src/periodic_table_data.py:5562
+#: src/periodic_table_data.py:5617
 msgid "Dubnium"
 msgstr ""
 
-#: src/periodic_table_data.py:5576
+#: src/periodic_table_data.py:5631
 msgid "https://en.wikipedia.org/wiki/Dubnium"
 msgstr ""
 
-#: src/periodic_table_data.py:5580
+#: src/periodic_table_data.py:5635
 msgid ""
 "Dubnium is a chemical element with symbol Db and atomic number 105. It is "
 "named after the town of Dubna in Russia (north of Moscow), where it was "
@@ -2277,30 +2311,30 @@ msgid ""
 "known isotope, dubnium-268, has a half-life of approximately 28 hours."
 msgstr ""
 
-#: src/periodic_table_data.py:5609
+#: src/periodic_table_data.py:5667
 msgid "Seaborgium"
 msgstr ""
 
-#: src/periodic_table_data.py:5623
+#: src/periodic_table_data.py:5681
 msgid "https://en.wikipedia.org/wiki/Seaborgium"
 msgstr ""
 
-#: src/periodic_table_data.py:5627
+#: src/periodic_table_data.py:5685
 msgid ""
 "Seaborgium is a synthetic element with symbol Sg and atomic number 106. Its "
 "most stable isotope 271Sg has a half-life of 1.9 minutes. A more recently "
 "discovered isotope 269Sg has a potentially slightly longer half-life (ca."
 msgstr ""
 
-#: src/periodic_table_data.py:5656
+#: src/periodic_table_data.py:5717
 msgid "Bohrium"
 msgstr ""
 
-#: src/periodic_table_data.py:5670
+#: src/periodic_table_data.py:5731
 msgid "https://en.wikipedia.org/wiki/Bohrium"
 msgstr ""
 
-#: src/periodic_table_data.py:5674
+#: src/periodic_table_data.py:5735
 msgid ""
 "Bohrium is a chemical element with symbol Bh and atomic number 107. It is "
 "named after Danish physicist Niels Bohr. It is a synthetic element (an "
@@ -2309,15 +2343,15 @@ msgid ""
 "approximately 61 seconds."
 msgstr ""
 
-#: src/periodic_table_data.py:5703
+#: src/periodic_table_data.py:5767
 msgid "Hassium"
 msgstr ""
 
-#: src/periodic_table_data.py:5717
+#: src/periodic_table_data.py:5781
 msgid "https://en.wikipedia.org/wiki/Hassium"
 msgstr ""
 
-#: src/periodic_table_data.py:5721
+#: src/periodic_table_data.py:5785
 msgid ""
 "Hassium is a chemical element with symbol Hs and atomic number 108, named "
 "after the German state of Hesse. It is a synthetic element (an element that "
@@ -2328,20 +2362,20 @@ msgid ""
 "synthesized to date."
 msgstr ""
 
-#: src/periodic_table_data.py:5750
+#: src/periodic_table_data.py:5817
 msgid "Meitnerium"
 msgstr ""
 
-#: src/periodic_table_data.py:5754 src/periodic_table_data.py:5801
-#: src/periodic_table_data.py:5848 src/periodic_table_data.py:5942
+#: src/periodic_table_data.py:5821 src/periodic_table_data.py:5871
+#: src/periodic_table_data.py:5921 src/periodic_table_data.py:6021
 msgid "unknown, probably transition metal"
 msgstr ""
 
-#: src/periodic_table_data.py:5764
+#: src/periodic_table_data.py:5831
 msgid "https://en.wikipedia.org/wiki/Meitnerium"
 msgstr ""
 
-#: src/periodic_table_data.py:5768
+#: src/periodic_table_data.py:5835
 msgid ""
 "Meitnerium is a chemical element with symbol Mt and atomic number 109. It is "
 "an extremely radioactive synthetic element (an element not found in nature "
@@ -2349,30 +2383,30 @@ msgid ""
 "meitnerium-278, has a half-life of 7.6 seconds."
 msgstr ""
 
-#: src/periodic_table_data.py:5797
+#: src/periodic_table_data.py:5867
 msgid "Darmstadtium"
 msgstr ""
 
-#: src/periodic_table_data.py:5811
+#: src/periodic_table_data.py:5881
 msgid "https://en.wikipedia.org/wiki/Darmstadtium"
 msgstr ""
 
-#: src/periodic_table_data.py:5815
+#: src/periodic_table_data.py:5885
 msgid ""
 "Darmstadtium is a chemical element with symbol Ds and atomic number 110. It "
 "is an extremely radioactive synthetic element. The most stable known "
 "isotope, darmstadtium-281, has a half-life of approximately 10 seconds."
 msgstr ""
 
-#: src/periodic_table_data.py:5844
+#: src/periodic_table_data.py:5917
 msgid "Roentgenium"
 msgstr ""
 
-#: src/periodic_table_data.py:5858
+#: src/periodic_table_data.py:5931
 msgid "https://en.wikipedia.org/wiki/Roentgenium"
 msgstr ""
 
-#: src/periodic_table_data.py:5862
+#: src/periodic_table_data.py:5935
 msgid ""
 "Roentgenium is a chemical element with symbol Rg and atomic number 111. It "
 "is an extremely radioactive synthetic element (an element that can be "
@@ -2382,15 +2416,15 @@ msgid ""
 "near Darmstadt, Germany."
 msgstr ""
 
-#: src/periodic_table_data.py:5891
+#: src/periodic_table_data.py:5967
 msgid "Copernicium"
 msgstr ""
 
-#: src/periodic_table_data.py:5905
+#: src/periodic_table_data.py:5981
 msgid "https://en.wikipedia.org/wiki/Copernicium"
 msgstr ""
 
-#: src/periodic_table_data.py:5909
+#: src/periodic_table_data.py:5985
 msgid ""
 "Copernicium is a chemical element with symbol Cn and atomic number 112. It "
 "is an extremely radioactive synthetic element that can only be created in a "
@@ -2399,15 +2433,15 @@ msgid ""
 "isotope may have a nuclear isomer with a longer half-life, 8.9 min."
 msgstr ""
 
-#: src/periodic_table_data.py:5938
+#: src/periodic_table_data.py:6017
 msgid "Nihonium"
 msgstr ""
 
-#: src/periodic_table_data.py:5952
+#: src/periodic_table_data.py:6031
 msgid "https://en.wikipedia.org/wiki/Ununtrium"
 msgstr ""
 
-#: src/periodic_table_data.py:5956
+#: src/periodic_table_data.py:6035
 msgid ""
 "Nihonium is a chemical element with atomic number 113. It has a symbol Nh. "
 "It is a synthetic element (an element that can be created in a laboratory "
@@ -2415,15 +2449,15 @@ msgid ""
 "known isotope, nihonium-286, has a half-life of 20 seconds."
 msgstr ""
 
-#: src/periodic_table_data.py:5985
+#: src/periodic_table_data.py:6067
 msgid "Flerovium"
 msgstr ""
 
-#: src/periodic_table_data.py:5999
+#: src/periodic_table_data.py:6081
 msgid "https://en.wikipedia.org/wiki/Flerovium"
 msgstr ""
 
-#: src/periodic_table_data.py:6003
+#: src/periodic_table_data.py:6085
 msgid ""
 "Flerovium is a superheavy artificial chemical element with symbol Fl and "
 "atomic number 114. It is an extremely radioactive synthetic element. The "
@@ -2432,19 +2466,19 @@ msgid ""
 "discovered in 1998."
 msgstr ""
 
-#: src/periodic_table_data.py:6032
+#: src/periodic_table_data.py:6117
 msgid "Moscovium"
 msgstr ""
 
-#: src/periodic_table_data.py:6036 src/periodic_table_data.py:6083
+#: src/periodic_table_data.py:6121 src/periodic_table_data.py:6171
 msgid "unknown, probably post-transition metal"
 msgstr ""
 
-#: src/periodic_table_data.py:6046
+#: src/periodic_table_data.py:6131
 msgid "https://en.wikipedia.org/wiki/Ununpentium"
 msgstr ""
 
-#: src/periodic_table_data.py:6050
+#: src/periodic_table_data.py:6135
 msgid ""
 "Moscovium is the name of a synthetic superheavy element in the periodic "
 "table that has the symbol Mc and has the atomic number 115. It is an "
@@ -2453,15 +2487,15 @@ msgid ""
 "simply element 115."
 msgstr ""
 
-#: src/periodic_table_data.py:6079
+#: src/periodic_table_data.py:6167
 msgid "Livermorium"
 msgstr ""
 
-#: src/periodic_table_data.py:6093
+#: src/periodic_table_data.py:6181
 msgid "https://en.wikipedia.org/wiki/Livermorium"
 msgstr ""
 
-#: src/periodic_table_data.py:6097
+#: src/periodic_table_data.py:6185
 msgid ""
 "Livermorium is a synthetic superheavy element with symbol Lv and atomic "
 "number 116. It is an extremely radioactive element that has only been "
@@ -2471,19 +2505,19 @@ msgid ""
 "Dubna, Russia to discover livermorium in 2000."
 msgstr ""
 
-#: src/periodic_table_data.py:6126
+#: src/periodic_table_data.py:6217
 msgid "Tennessine"
 msgstr ""
 
-#: src/periodic_table_data.py:6130
+#: src/periodic_table_data.py:6221
 msgid "unknown, probably metalloid"
 msgstr ""
 
-#: src/periodic_table_data.py:6140
+#: src/periodic_table_data.py:6231
 msgid "https://en.wikipedia.org/wiki/Tennessine"
 msgstr ""
 
-#: src/periodic_table_data.py:6144
+#: src/periodic_table_data.py:6235
 msgid ""
 "Tennessine is a superheavy artificial chemical element with an atomic number "
 "of 117 and a symbol of Ts. Also known as eka-astatine or element 117, it is "
@@ -2493,19 +2527,19 @@ msgid ""
 "in 2014."
 msgstr ""
 
-#: src/periodic_table_data.py:6173
+#: src/periodic_table_data.py:6267
 msgid "Oganesson"
 msgstr ""
 
-#: src/periodic_table_data.py:6177
+#: src/periodic_table_data.py:6271
 msgid "unknown, predicted to be noble gas"
 msgstr ""
 
-#: src/periodic_table_data.py:6187
+#: src/periodic_table_data.py:6281
 msgid "https://en.wikipedia.org/wiki/Oganesson"
 msgstr ""
 
-#: src/periodic_table_data.py:6191
+#: src/periodic_table_data.py:6285
 msgid ""
 "Oganesson is IUPAC's name for the transactinide element with the atomic "
 "number 118 and element symbol Og. It is also known as eka-radon or element "
@@ -2514,19 +2548,19 @@ msgid ""
 "member of group 18."
 msgstr ""
 
-#: src/periodic_table_data.py:6220
+#: src/periodic_table_data.py:6317
 msgid "Ununennium"
 msgstr ""
 
-#: src/periodic_table_data.py:6224
+#: src/periodic_table_data.py:6321
 msgid "unknown, but predicted to be an alkali metal"
 msgstr ""
 
-#: src/periodic_table_data.py:6234
+#: src/periodic_table_data.py:6331
 msgid "https://en.wikipedia.org/wiki/Ununennium"
 msgstr ""
 
-#: src/periodic_table_data.py:6238
+#: src/periodic_table_data.py:6335
 msgid ""
 "Ununennium, also known as eka-francium or simply element 119, is the "
 "hypothetical chemical element with symbol Uue and atomic number 119. "
