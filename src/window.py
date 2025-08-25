@@ -45,6 +45,7 @@ class NucleusWindow(Adw.ApplicationWindow):
     sidebar_scrolled_window = Gtk.Template.Child()
     close_sidebar_button = Gtk.Template.Child()
     legend = Gtk.Template.Child()
+    isotope_chooser = Gtk.Template.Child()
 
     last_selected_element: Gtk.ToggleButton = GObject.Property(type=Gtk.ToggleButton, default=None)
     current_element_name: str = GObject.Property(type=str, default=" ")
@@ -203,7 +204,10 @@ class NucleusWindow(Adw.ApplicationWindow):
 
 
     def open_element_details(self, data):
-        '+++++++++++++++++++++++++++++'
+        isotopes = Gtk.StringList()
+        for isotope in data["isotopes"]:
+            isotopes.append(isotope["nucleon number"])
+        self.isotope_chooser.set_model(isotopes)
         self.bottom_sheet.props.open = True
         self.split_view.props.show_sidebar = True
         self.load_chem_info(data)
