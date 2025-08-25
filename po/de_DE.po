@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-08-20 19:57+0200\n"
-"PO-Revision-Date: 2025-08-14 20:55+0200\n"
+"PO-Revision-Date: 2025-08-23 12:25+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -71,7 +71,7 @@ msgstr "Über Nucleus"
 
 #: src/window.blp:93
 msgid "Search elements"
-msgstr ""
+msgstr "Elemete durchsuchen"
 
 #: src/window.blp:164
 msgid "Nothing found"
@@ -175,15 +175,15 @@ msgstr "Siedepunkt"
 
 #: src/ui/element_info.py:121
 msgid "Molar Heat Capacity"
-msgstr ""
+msgstr "Molare Wärmekapazität"
 
 #: src/ui/element_info.py:124
 msgid "years"
-msgstr ""
+msgstr "Jahre"
 
 #: src/ui/element_info.py:127
 msgid "Half-life"
-msgstr ""
+msgstr "Halbwertszeit"
 
 #: src/ui/element_info.py:130
 msgid "Electron Configuration"
@@ -254,7 +254,7 @@ msgstr "Helium"
 msgid ""
 "colorless gas, exhibiting a red-orange glow when placed in a high-voltage "
 "electric field"
-msgstr ""
+msgstr "Farbloses gas, leuchtet in einem Hochspannungsfeld rot-orange"
 
 #: src/periodic_table_data.py:51 src/periodic_table_data.py:438
 #: src/periodic_table_data.py:897 src/periodic_table_data.py:2039
@@ -413,7 +413,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:246
 msgid "https://en.wikipedia.org/wiki/Carbon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Kohlenstoff"
 
 #: src/periodic_table_data.py:281
 msgid "Nitrogen"
@@ -425,7 +425,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:295
 msgid "https://en.wikipedia.org/wiki/Nitrogen"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Stickstoff"
 
 #: src/periodic_table_data.py:299
 msgid ""
@@ -434,6 +434,16 @@ msgid ""
 "diatomic gas. Nitrogen is a common element in the universe, estimated at "
 "about seventh in total abundance in the Milky Way and the Solar System."
 msgstr ""
+"Stickstoff (lateinisch Nitrogenium) ist ein chemisches Element mit der "
+"Ordnungszahl 7 und dem Symbol N. Im Periodensystem steht es in der fünften "
+"Hauptgruppe bzw. der 15. IUPAC-Gruppe oder Stickstoffgruppe sowie der "
+"zweiten Periode. Das Symbol N leitet sich von der lateinischen Bezeichnung "
+"nitrogenium ab.\n"
+"Elementar tritt Stickstoff in der Regel nur in Form zweiatomiger Moleküle "
+"auf (molekularer Stickstoff, auch Distickstoff, Summenformel N2) und ist mit "
+"78 % der Hauptbestandteil der Luft. In der Erdkruste kommt anorganisch "
+"gebundener Stickstoff selten vor; von Bedeutung ist er nur in "
+"Salpetervorkommen. "
 
 #: src/periodic_table_data.py:331
 msgid "Oxygen"
@@ -475,6 +485,15 @@ msgid ""
 "reactive:almost all other elements, including some noble gases, form "
 "compounds with fluorine."
 msgstr ""
+"Fluor [ˈfluːoːɐ̯] ist ein chemisches Element mit dem Elementsymbol F und der "
+"Ordnungszahl 9. Im Periodensystem steht es in der 7. Hauptgruppe und gehört "
+"damit zur 17. IUPAC-Gruppe, den Halogenen, von denen es das leichteste ist. "
+"Es liegt unter Normalbedingungen in Form des zweiatomigen Moleküls F2 "
+"gasförmig vor und ist das reaktivste aller Elemente.[13] Es reagiert mit "
+"allen Elementen mit Ausnahme der Edelgase Helium und Neon. Fluor ist farblos "
+"und erscheint stark verdichtet blassgelb. Es ist das elektronegativste aller "
+"Elemente und hat in Verbindungen mit anderen Elementen stets die "
+"Oxidationsstufe −1."
 
 #: src/periodic_table_data.py:434
 msgid "Neon"
@@ -509,7 +528,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:501
 msgid "https://en.wikipedia.org/wiki/Sodium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Natrium"
 
 #: src/periodic_table_data.py:505
 msgid ""
@@ -520,6 +539,10 @@ msgid ""
 "its outer shell, which it readily donates, creating a positively charged "
 "atom - a cation."
 msgstr ""
+"Natrium ist ein chemisches Element mit dem Symbol Na und der Ordnungszahl "
+"11. Im Periodensystem der Elemente steht es in der 3. Periode und als "
+"Alkalimetall in der 1. Hauptgruppe. Natrium ist ein Reinelement, dessen "
+"einziges stabiles Isotop <sup>23</sup>Na ist. "
 
 #: src/periodic_table_data.py:542
 msgid "Magnesium"
@@ -655,7 +678,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:893
 msgid "Argon"
-msgstr ""
+msgstr "Argon"
 
 #: src/periodic_table_data.py:894
 msgid ""
@@ -795,7 +818,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1218
 msgid "blue-silver-grey metal"
-msgstr ""
+msgstr "blau-silber-graues Metall"
 
 #: src/periodic_table_data.py:1231
 msgid "https://en.wikipedia.org/wiki/Vanadium"
@@ -817,7 +840,7 @@ msgstr "Chrom"
 #: src/periodic_table_data.py:1286 src/periodic_table_data.py:1355
 #: src/periodic_table_data.py:5000
 msgid "silvery metallic"
-msgstr ""
+msgstr "silber metallisch"
 
 #: src/periodic_table_data.py:1299
 msgid "https://en.wikipedia.org/wiki/Chromium"
@@ -868,7 +891,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1495
 msgid "Cobalt"
-msgstr ""
+msgstr "Kobalt"
 
 #: src/periodic_table_data.py:1496
 msgid "hard lustrous gray metal"
@@ -932,7 +955,7 @@ msgstr "Zink"
 
 #: src/periodic_table_data.py:1715
 msgid "silver-gray"
-msgstr ""
+msgstr "silber-grau"
 
 #: src/periodic_table_data.py:1728
 msgid "https://en.wikipedia.org/wiki/Zinc"
@@ -948,7 +971,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1780
 msgid "Gallium"
-msgstr ""
+msgstr "Gallium"
 
 #: src/periodic_table_data.py:1781
 msgid "silver-white"
@@ -994,7 +1017,7 @@ msgstr "Arsen"
 
 #: src/periodic_table_data.py:1880
 msgid "metallic grey"
-msgstr ""
+msgstr "metallisch grau"
 
 #: src/periodic_table_data.py:1893
 msgid "https://en.wikipedia.org/wiki/Arsenic"
@@ -1042,7 +1065,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2035
 msgid "Krypton"
-msgstr ""
+msgstr "Krypton"
 
 #: src/periodic_table_data.py:2036
 msgid "colorless gas, exhibiting a whitish glow in a high electric field"
@@ -1272,7 +1295,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2807
 msgid "Tin"
-msgstr ""
+msgstr "Zinn"
 
 #: src/periodic_table_data.py:2808
 msgid "silvery-white (beta, β) or gray (alpha, α)"
@@ -1293,7 +1316,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2858
 msgid "Antimony"
-msgstr ""
+msgstr "Antimon"
 
 #: src/periodic_table_data.py:2872
 msgid "https://en.wikipedia.org/wiki/Antimony"
@@ -1310,7 +1333,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2910
 msgid "Tellurium"
-msgstr ""
+msgstr "Tellur"
 
 #: src/periodic_table_data.py:2924
 msgid "https://en.wikipedia.org/wiki/Tellurium"
@@ -1325,7 +1348,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2963
 msgid "Iodine"
-msgstr ""
+msgstr "Iod"
 
 #: src/periodic_table_data.py:2964
 msgid "lustrous metallic gray, violet as a gas"
@@ -1910,7 +1933,7 @@ msgstr ""
 #: src/periodic_table_data.py:5353 src/periodic_table_data.py:5405
 #: src/periodic_table_data.py:5457
 msgid "days"
-msgstr ""
+msgstr "Tage"
 
 #: src/periodic_table_data.py:4583
 msgid "Astatine"
@@ -1940,7 +1963,7 @@ msgstr ""
 #: src/periodic_table_data.py:6213 src/periodic_table_data.py:6263
 #: src/periodic_table_data.py:6313
 msgid "seconds"
-msgstr ""
+msgstr "Sekunden"
 
 #: src/periodic_table_data.py:4634
 msgid "Radon"
@@ -1981,7 +2004,7 @@ msgstr ""
 #: src/periodic_table_data.py:4733 src/periodic_table_data.py:5509
 #: src/periodic_table_data.py:5713 src/periodic_table_data.py:5763
 msgid "minutes"
-msgstr ""
+msgstr "Minuten"
 
 #: src/periodic_table_data.py:4737
 msgid "Radium"
@@ -2031,7 +2054,7 @@ msgstr ""
 #: src/periodic_table_data.py:4838 src/periodic_table_data.py:5561
 #: src/periodic_table_data.py:5663
 msgid "hours"
-msgstr ""
+msgstr "Sunden"
 
 #: src/periodic_table_data.py:4842
 msgid "Thorium"
