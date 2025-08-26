@@ -41,7 +41,13 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Hydrogenglow.jpg",
                 "attribution": "User:Jurii, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0>, via Wikimedia Commons, source: https://images-of-elements.com/hydrogen.php"
             },
-            "block": "s"
+            "block": "s",
+            "isotopes": [
+                {
+                    "nucleon_count": 2,
+                    "name": _("Deuterium")
+                }
+            ]
         },
         {
             "name": _("Helium"),

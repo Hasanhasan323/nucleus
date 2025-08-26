@@ -137,6 +137,7 @@ class NucleusWindow(Adw.ApplicationWindow):
             ),
         )
 
+        self.isotope_chooser.connect("notify::selected-item", self.on_isotope_chosen)
         self.search_entry.connect("search-changed", self.on_search_changed)
         self.sidebar_scrolled_window.props.vadjustment.connect("value-changed", self._on_vadjustment_value_changed)
 
@@ -202,11 +203,30 @@ class NucleusWindow(Adw.ApplicationWindow):
         self.split_view.props.show_sidebar = False
         self.bottom_sheet.props.open = False
 
+    def on_isotope_chosen(self, dropdown, _pspec):
+        name = self.isotope_chooser.props.selected_item.props.string
+        nucleon_count = regex.findall("(\d+)", name)[0]
+        print(nucleon_count)
+        data = self.isotope_chooser.element.copy()
+        for isotope in data["isotopes"]:
+            if isotope["nucleon_count"] == nucleon_count:
+                break
+        for key in isotope:
+            data[key] = isotope[key]
+        data["half-life:isotope"] = isotope["nucleon_count"]
+        self.load_chem_info(data)
 
     def open_element_details(self, data):
         isotopes = Gtk.StringList()
-        for isotope in data["isotopes"]:
-            isotopes.append(isotope["nucleon number"])
+        isotopes.append(f"{data["name"]} ({round(data["atomic_mass"])})")
+        if "isotopes" in data:
+            for isotope in data["isotopes"]:
+                if "name" in isotope:
+                    name = f"{isotope["name"]} ({isotope["nucleon_count"]})"
+                else:
+                    name = str(isotope["nucleon_count"])
+                isotopes.append(name)
+        self.isotope_chooser.element = data
         self.isotope_chooser.set_model(isotopes)
         self.bottom_sheet.props.open = True
         self.split_view.props.show_sidebar = True
