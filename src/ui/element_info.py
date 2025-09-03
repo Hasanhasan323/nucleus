@@ -180,7 +180,16 @@ class NucleusElementInfo(Gtk.Box):
                 row.props.subtitle = self.convert_temp(self.data[property['property_name']])
 
         if 'icon' in property:
-            row.add_suffix(Gtk.Image(icon_name=f"{self.data['phase'].lower()}-symbolic"))
+            icon = Gtk.Image()
+
+            if self.data['phase'] == _("Gas"):
+                icon.props.icon_name = "gas-symbolic"
+            elif self.data['phase'] == _("Solid"):
+                icon.props.icon_name = "solid-symbolic"
+            elif self.data['phase'] == _("Liquid"):
+                icon.props.icon_name = "liquid-symbolic"
+
+            row.add_suffix(icon)
 
         group.add(row)
 
