@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-16 16:25+0200\n"
-"PO-Revision-Date: 2025-09-16 19:29+0200\n"
+"PO-Revision-Date: 2025-09-16 21:57+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -695,7 +695,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:727
 msgid "https://en.wikipedia.org/wiki/Phosphorus"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Phosphor"
 
 #: src/periodic_table_data.py:731
 msgid ""
@@ -706,6 +706,11 @@ msgid ""
 "always present in their maximally oxidised state, as inorganic phosphate "
 "rocks."
 msgstr ""
+"Phosphor (von altgriechisch φωσφόρος phōsphóros, deutsch ‚lichttragend; "
+"Lichtträger, auch Lichtbringer‘; vom Leuchten des weißen Phosphors bei der "
+"Reaktion mit Sauerstoff) ist ein chemisches Element mit dem Symbol P und der "
+"Ordnungszahl 15. Im Periodensystem steht es in der fünften Hauptgruppe, bzw. "
+"15. IUPAC-Gruppe oder Stickstoffgruppe. "
 
 #: src/periodic_table_data.py:772
 msgid "Sulfur"
@@ -717,7 +722,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:786
 msgid "https://en.wikipedia.org/wiki/Sulfur"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Schwefel"
 
 #: src/periodic_table_data.py:790
 msgid ""
@@ -726,6 +731,12 @@ msgid ""
 "Under normal conditions, sulfur atoms form cyclic octatomic molecules with "
 "chemical formula S8."
 msgstr ""
+"Schwefel (lateinisch sulpur und gräzisiert Sulphur bzw. Sulfur) ist ein "
+"chemisches Element mit dem Elementsymbol S und der Ordnungszahl 16. Er zählt "
+"zu den Chalkogenen in der sechzehnten Gruppe des Periodensystems. In der "
+"Häufigkeit der in der Lithosphäre vorkommenden Elemente steht er an 16. "
+"Stelle. Elementarer Schwefel ist ein bei 25 °C gelber, nichtmetallischer "
+"Feststoff, der eine Vielzahl allotroper Modifikationen bildet."
 
 #: src/periodic_table_data.py:832
 msgid "Chlorine"
@@ -737,7 +748,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:846
 msgid "https://en.wikipedia.org/wiki/Chlorine"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Chlor"
 
 #: src/periodic_table_data.py:850
 msgid ""
@@ -745,6 +756,20 @@ msgid ""
 "has a relative atomic mass of 35.5. Chlorine is in the halogen group (17) "
 "and is the second lightest halogen following fluorine."
 msgstr ""
+"Chlor [kloːɐ̯] ist ein chemisches Element mit dem Symbol Cl und der "
+"Ordnungszahl 17. Im Periodensystem der Elemente steht es in der 7. "
+"Hauptgruppe und gehört damit zusammen mit Fluor, Brom, Iod, Astat und "
+"Tenness zur 17. IUPAC-Gruppe, den Halogenen. Elementares Chlor liegt unter "
+"Normalbedingungen in Form des zweiatomigen Moleküls Cl2 gasförmig vor. Es "
+"ist eines der reaktivsten Elemente und reagiert mit fast allen anderen "
+"Elementen und vielen Verbindungen. Die hohe Reaktivität bedingt auch die "
+"Giftigkeit des elementaren Chlors. Der Name des Elementes leitet sich vom "
+"altgriechischen χλωρός chlōrós („hellgrün“) ab. Dieser Name wurde nach der "
+"typischen gelbgrünen Farbe des Chlorgases gewählt.\n"
+"\n"
+"In der Natur kommt Chlor nicht elementar, sondern nur gebunden in "
+"verschiedenen Verbindungen vor. Die wichtigsten Verbindungen sind die "
+"Chloride, in denen Chlor in Form des Anions Cl− auftritt."
 
 #: src/periodic_table_data.py:893
 msgid "Argon"
@@ -758,7 +783,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:907
 msgid "https://en.wikipedia.org/wiki/Argon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Argon"
 
 #: src/periodic_table_data.py:911
 msgid ""
@@ -771,6 +796,17 @@ msgid ""
 "dioxide (400 ppmv), and more than 500 times as abundant as the next most "
 "common noble gas, neon (18 ppmv)."
 msgstr ""
+"Argon (altgriechisch ἀργός argós „untätig, träge“) ist ein chemisches "
+"Element mit dem Symbol Ar (bis 1957 nur A) und der Ordnungszahl 18. Im "
+"Periodensystem steht es in der 8. Hauptgruppe bzw. der 18. IUPAC-Gruppe und "
+"zählt daher zu den Edelgasen. Wie die anderen Edelgase ist es ein farbloses, "
+"äußerst reaktionsträges, einatomiges Gas. In vielen Eigenschaften wie "
+"Schmelz- und Siedepunkt oder Dichte steht es zwischen dem leichteren Neon "
+"und dem schwereren Krypton.\n"
+"\n"
+"Argon ist das häufigste auf der Erde vorkommende Edelgas, der Anteil an der "
+"Atmosphäre beträgt etwa 0,934 %. Damit ist Argon der dritthäufigste "
+"Bestandteil der Erdatmosphäre."
 
 #: src/periodic_table_data.py:955
 msgid "Potassium"
@@ -778,7 +814,7 @@ msgstr "Kalium"
 
 #: src/periodic_table_data.py:956 src/periodic_table_data.py:3778
 msgid "silvery gray"
-msgstr ""
+msgstr "silbrich grau"
 
 #: src/periodic_table_data.py:969
 msgid "https://en.wikipedia.org/wiki/Potassium"
