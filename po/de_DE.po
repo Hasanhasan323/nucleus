@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-16 16:25+0200\n"
-"PO-Revision-Date: 2025-09-16 21:57+0200\n"
+"PO-Revision-Date: 2025-09-16 22:03+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -818,7 +818,7 @@ msgstr "silbrich grau"
 
 #: src/periodic_table_data.py:969
 msgid "https://en.wikipedia.org/wiki/Potassium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Kalium"
 
 #: src/periodic_table_data.py:973
 msgid ""
@@ -830,6 +830,17 @@ msgid ""
 "give up to create an atom with a positive charge - a cation, and combine "
 "with anions to form salts."
 msgstr ""
+"Kalium (lateinisch, von arabisch القلية, DMG al-qalya ‚Pflanzenasche‘) ist "
+"ein chemisches Element mit dem Elementsymbol K (früher vereinzelt auch Ka) "
+"und der Ordnungszahl 19. Im Periodensystem steht es in der ersten "
+"Hauptgruppe bzw. der 1. IUPAC-Gruppe und zählt zu den Alkalimetallen.\n"
+"\n"
+"In reiner Form ist Kalium ein silbergraues, sehr reaktives, sehr weiches, "
+"duktiles und ätzendes Metall. Durch Oxidation kann es bläulich oder gelblich "
+"aussehen. Kalium ist das siebthäufigste Element in der Erdhülle und kommt in "
+"zahlreichen Mineralen vor. Aufgrund seiner enormen Reaktionsfreudigkeit ist "
+"es in reiner Form in der Natur überhaupt nicht anzutreffen, auch wird es "
+"deshalb meistens in Mineralöl aufbewahrt. "
 
 #: src/periodic_table_data.py:1019
 msgid "Calcium"
@@ -837,7 +848,7 @@ msgstr "Kalzium"
 
 #: src/periodic_table_data.py:1033
 msgid "https://en.wikipedia.org/wiki/Calcium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Calcium"
 
 #: src/periodic_table_data.py:1037
 msgid ""
@@ -847,6 +858,17 @@ msgid ""
 "ion in seawater by both molarity and mass, after sodium, chloride, "
 "magnesium, and sulfate."
 msgstr ""
+"Calcium (eingedeutscht Kalzium geschrieben) ist ein chemisches Element mit "
+"dem Elementsymbol Ca und der Ordnungszahl 20. Im Periodensystem steht es in "
+"der zweiten Hauptgruppe bzw. der 2. IUPAC-Gruppe und zählt daher zu den "
+"Erdalkalimetallen. Die Schreibweise Calcium entspricht der IUPAC-Norm und "
+"gilt als fachsprachlich.\n"
+"\n"
+"Elementares Calcium ist ein glänzend silberweißes, weiches und duktiles "
+"Metall. In der Erdhülle kommt Calcium nur in gebundener Form vor und ist, "
+"auf den Massenanteil (ppmw) bezogen, nach Sauerstoff, Silicium, Aluminium "
+"und Eisen das fünfthäufigste Element. Auch ist es das häufigste Metall im "
+"menschlichen Körper. "
 
 #: src/periodic_table_data.py:1084
 msgid "Scandium"
@@ -862,7 +884,7 @@ msgstr "Scandium"
 #: src/periodic_table_data.py:4181 src/periodic_table_data.py:4230
 #: src/periodic_table_data.py:4378 src/periodic_table_data.py:5102
 msgid "silvery white"
-msgstr ""
+msgstr "silbrich weiß"
 
 #: src/periodic_table_data.py:1088 src/periodic_table_data.py:1154
 #: src/periodic_table_data.py:1221 src/periodic_table_data.py:1289
