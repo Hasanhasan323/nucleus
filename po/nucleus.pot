@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-20 19:57+0200\n"
+"POT-Creation-Date: 2025-09-16 16:25+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,12 +17,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
 msgid "Nucleus"
 msgstr ""
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
 msgid "periodic;table;elements;chemistry;"
 msgstr ""
 
@@ -202,6 +202,76 @@ msgstr ""
 msgid "Named by"
 msgstr ""
 
+#: src/ui/element_info.py:177 src/periodic_table_data.py:17
+#: src/periodic_table_data.py:60 src/periodic_table_data.py:294
+#: src/periodic_table_data.py:344 src/periodic_table_data.py:395
+#: src/periodic_table_data.py:447 src/periodic_table_data.py:845
+#: src/periodic_table_data.py:906 src/periodic_table_data.py:2048
+#: src/periodic_table_data.py:3025 src/periodic_table_data.py:4647
+msgid "Gas"
+msgstr ""
+
+#: src/ui/element_info.py:179 src/periodic_table_data.py:104
+#: src/periodic_table_data.py:150 src/periodic_table_data.py:197
+#: src/periodic_table_data.py:245 src/periodic_table_data.py:500
+#: src/periodic_table_data.py:555 src/periodic_table_data.py:611
+#: src/periodic_table_data.py:668 src/periodic_table_data.py:726
+#: src/periodic_table_data.py:785 src/periodic_table_data.py:968
+#: src/periodic_table_data.py:1032 src/periodic_table_data.py:1097
+#: src/periodic_table_data.py:1163 src/periodic_table_data.py:1230
+#: src/periodic_table_data.py:1298 src/periodic_table_data.py:1367
+#: src/periodic_table_data.py:1437 src/periodic_table_data.py:1508
+#: src/periodic_table_data.py:1580 src/periodic_table_data.py:1653
+#: src/periodic_table_data.py:1727 src/periodic_table_data.py:1793
+#: src/periodic_table_data.py:1842 src/periodic_table_data.py:1892
+#: src/periodic_table_data.py:1943 src/periodic_table_data.py:2123
+#: src/periodic_table_data.py:2179 src/periodic_table_data.py:2236
+#: src/periodic_table_data.py:2294 src/periodic_table_data.py:2346
+#: src/periodic_table_data.py:2399 src/periodic_table_data.py:2475
+#: src/periodic_table_data.py:2526 src/periodic_table_data.py:2575
+#: src/periodic_table_data.py:2624 src/periodic_table_data.py:2672
+#: src/periodic_table_data.py:2721 src/periodic_table_data.py:2770
+#: src/periodic_table_data.py:2820 src/periodic_table_data.py:2871
+#: src/periodic_table_data.py:2923 src/periodic_table_data.py:2976
+#: src/periodic_table_data.py:3074 src/periodic_table_data.py:3124
+#: src/periodic_table_data.py:3174 src/periodic_table_data.py:3226
+#: src/periodic_table_data.py:3279 src/periodic_table_data.py:3331
+#: src/periodic_table_data.py:3382 src/periodic_table_data.py:3433
+#: src/periodic_table_data.py:3484 src/periodic_table_data.py:3535
+#: src/periodic_table_data.py:3586 src/periodic_table_data.py:3637
+#: src/periodic_table_data.py:3688 src/periodic_table_data.py:3739
+#: src/periodic_table_data.py:3790 src/periodic_table_data.py:3841
+#: src/periodic_table_data.py:3892 src/periodic_table_data.py:3944
+#: src/periodic_table_data.py:3995 src/periodic_table_data.py:4044
+#: src/periodic_table_data.py:4093 src/periodic_table_data.py:4144
+#: src/periodic_table_data.py:4193 src/periodic_table_data.py:4242
+#: src/periodic_table_data.py:4291 src/periodic_table_data.py:4390
+#: src/periodic_table_data.py:4440 src/periodic_table_data.py:4492
+#: src/periodic_table_data.py:4545 src/periodic_table_data.py:4596
+#: src/periodic_table_data.py:4698 src/periodic_table_data.py:4750
+#: src/periodic_table_data.py:4802 src/periodic_table_data.py:4855
+#: src/periodic_table_data.py:4909 src/periodic_table_data.py:4960
+#: src/periodic_table_data.py:5012 src/periodic_table_data.py:5063
+#: src/periodic_table_data.py:5114 src/periodic_table_data.py:5165
+#: src/periodic_table_data.py:5216 src/periodic_table_data.py:5267
+#: src/periodic_table_data.py:5318 src/periodic_table_data.py:5370
+#: src/periodic_table_data.py:5422 src/periodic_table_data.py:5474
+#: src/periodic_table_data.py:5526 src/periodic_table_data.py:5578
+#: src/periodic_table_data.py:5630 src/periodic_table_data.py:5680
+#: src/periodic_table_data.py:5730 src/periodic_table_data.py:5780
+#: src/periodic_table_data.py:5830 src/periodic_table_data.py:5880
+#: src/periodic_table_data.py:5930 src/periodic_table_data.py:6030
+#: src/periodic_table_data.py:6080 src/periodic_table_data.py:6130
+#: src/periodic_table_data.py:6180 src/periodic_table_data.py:6230
+#: src/periodic_table_data.py:6280 src/periodic_table_data.py:6330
+msgid "Solid"
+msgstr ""
+
+#: src/ui/element_info.py:181 src/periodic_table_data.py:1995
+#: src/periodic_table_data.py:4340 src/periodic_table_data.py:5980
+msgid "Liquid"
+msgstr ""
+
 #: src/periodic_table_data.py:4
 msgid "Hydrogen"
 msgstr ""
@@ -217,21 +287,11 @@ msgstr ""
 msgid "diatomic nonmetal"
 msgstr ""
 
-#: src/periodic_table_data.py:17 src/periodic_table_data.py:60
-#: src/periodic_table_data.py:294 src/periodic_table_data.py:344
-#: src/periodic_table_data.py:395 src/periodic_table_data.py:447
-#: src/periodic_table_data.py:845 src/periodic_table_data.py:906
-#: src/periodic_table_data.py:2048 src/periodic_table_data.py:3025
-#: src/periodic_table_data.py:4647
-msgid "Gas"
-msgstr ""
-
 #: src/periodic_table_data.py:18
 msgid "https://en.wikipedia.org/wiki/Hydrogen"
 msgstr ""
 
 #: src/periodic_table_data.py:22
-#, python-format
 msgid ""
 "Hydrogen is a chemical element with chemical symbol H and atomic number 1. "
 "With an atomic weight of 1.00794 u, hydrogen is the lightest element on the "
@@ -279,62 +339,6 @@ msgstr ""
 #: src/periodic_table_data.py:959 src/periodic_table_data.py:2114
 #: src/periodic_table_data.py:3065 src/periodic_table_data.py:4689
 msgid "alkali metal"
-msgstr ""
-
-#: src/periodic_table_data.py:104 src/periodic_table_data.py:150
-#: src/periodic_table_data.py:197 src/periodic_table_data.py:245
-#: src/periodic_table_data.py:500 src/periodic_table_data.py:555
-#: src/periodic_table_data.py:611 src/periodic_table_data.py:668
-#: src/periodic_table_data.py:726 src/periodic_table_data.py:785
-#: src/periodic_table_data.py:968 src/periodic_table_data.py:1032
-#: src/periodic_table_data.py:1097 src/periodic_table_data.py:1163
-#: src/periodic_table_data.py:1230 src/periodic_table_data.py:1298
-#: src/periodic_table_data.py:1367 src/periodic_table_data.py:1437
-#: src/periodic_table_data.py:1508 src/periodic_table_data.py:1580
-#: src/periodic_table_data.py:1653 src/periodic_table_data.py:1727
-#: src/periodic_table_data.py:1793 src/periodic_table_data.py:1842
-#: src/periodic_table_data.py:1892 src/periodic_table_data.py:1943
-#: src/periodic_table_data.py:2123 src/periodic_table_data.py:2179
-#: src/periodic_table_data.py:2236 src/periodic_table_data.py:2294
-#: src/periodic_table_data.py:2346 src/periodic_table_data.py:2399
-#: src/periodic_table_data.py:2475 src/periodic_table_data.py:2526
-#: src/periodic_table_data.py:2575 src/periodic_table_data.py:2624
-#: src/periodic_table_data.py:2672 src/periodic_table_data.py:2721
-#: src/periodic_table_data.py:2770 src/periodic_table_data.py:2820
-#: src/periodic_table_data.py:2871 src/periodic_table_data.py:2923
-#: src/periodic_table_data.py:2976 src/periodic_table_data.py:3074
-#: src/periodic_table_data.py:3124 src/periodic_table_data.py:3174
-#: src/periodic_table_data.py:3226 src/periodic_table_data.py:3279
-#: src/periodic_table_data.py:3331 src/periodic_table_data.py:3382
-#: src/periodic_table_data.py:3433 src/periodic_table_data.py:3484
-#: src/periodic_table_data.py:3535 src/periodic_table_data.py:3586
-#: src/periodic_table_data.py:3637 src/periodic_table_data.py:3688
-#: src/periodic_table_data.py:3739 src/periodic_table_data.py:3790
-#: src/periodic_table_data.py:3841 src/periodic_table_data.py:3892
-#: src/periodic_table_data.py:3944 src/periodic_table_data.py:3995
-#: src/periodic_table_data.py:4044 src/periodic_table_data.py:4093
-#: src/periodic_table_data.py:4144 src/periodic_table_data.py:4193
-#: src/periodic_table_data.py:4242 src/periodic_table_data.py:4291
-#: src/periodic_table_data.py:4390 src/periodic_table_data.py:4440
-#: src/periodic_table_data.py:4492 src/periodic_table_data.py:4545
-#: src/periodic_table_data.py:4596 src/periodic_table_data.py:4698
-#: src/periodic_table_data.py:4750 src/periodic_table_data.py:4802
-#: src/periodic_table_data.py:4855 src/periodic_table_data.py:4909
-#: src/periodic_table_data.py:4960 src/periodic_table_data.py:5012
-#: src/periodic_table_data.py:5063 src/periodic_table_data.py:5114
-#: src/periodic_table_data.py:5165 src/periodic_table_data.py:5216
-#: src/periodic_table_data.py:5267 src/periodic_table_data.py:5318
-#: src/periodic_table_data.py:5370 src/periodic_table_data.py:5422
-#: src/periodic_table_data.py:5474 src/periodic_table_data.py:5526
-#: src/periodic_table_data.py:5578 src/periodic_table_data.py:5630
-#: src/periodic_table_data.py:5680 src/periodic_table_data.py:5730
-#: src/periodic_table_data.py:5780 src/periodic_table_data.py:5830
-#: src/periodic_table_data.py:5880 src/periodic_table_data.py:5930
-#: src/periodic_table_data.py:6030 src/periodic_table_data.py:6080
-#: src/periodic_table_data.py:6130 src/periodic_table_data.py:6180
-#: src/periodic_table_data.py:6230 src/periodic_table_data.py:6280
-#: src/periodic_table_data.py:6330
-msgid "Solid"
 msgstr ""
 
 #: src/periodic_table_data.py:105
@@ -1015,11 +1019,6 @@ msgstr ""
 
 #: src/periodic_table_data.py:1982
 msgid "Bromine"
-msgstr ""
-
-#: src/periodic_table_data.py:1995 src/periodic_table_data.py:4340
-#: src/periodic_table_data.py:5980
-msgid "Liquid"
 msgstr ""
 
 #: src/periodic_table_data.py:1996

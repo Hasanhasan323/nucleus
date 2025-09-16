@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-08-20 19:57+0200\n"
-"PO-Revision-Date: 2025-08-23 12:25+0200\n"
+"POT-Creation-Date: 2025-09-16 16:25+0200\n"
+"PO-Revision-Date: 2025-09-16 18:38+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -20,18 +20,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Gtranslator 48.0\n"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
 msgid "Nucleus"
 msgstr "Nucleus"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
 msgid "periodic;table;elements;chemistry;"
 msgstr "Periodensystem;Elemente;Chemie;Atom"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
 msgid "Browse the chemical elements"
-msgstr ""
+msgstr "Durchsuche die chemischen Elemente"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
 msgid ""
@@ -40,6 +40,10 @@ msgid ""
 "representation. There is also search functionality which gives you the "
 "elements in a list for efficient viewing"
 msgstr ""
+"Nucleus zeigt das Periodensystem der Elemente und verschiedene Eigenschaften "
+"der Elemente, teils auch visuell, an. Weiterhin gibt es eine Suche, die es "
+"ermöglicht Elemente zu finden, oder auf kleinen Bildschirmen als Ersatz für "
+"das Periodensystem dienen kann."
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
 msgid "Lo"
@@ -127,7 +131,7 @@ msgstr "Physikalische Eigenschaften"
 
 #: src/ui/element-info.blp:99
 msgid "Atomic Properties"
-msgstr ""
+msgstr "Atomare Eigenschaften"
 
 #: src/ui/element-info.blp:110
 msgid "Protons"
@@ -205,6 +209,76 @@ msgstr "Entdeckt von"
 msgid "Named by"
 msgstr "Benannt von"
 
+#: src/ui/element_info.py:177 src/periodic_table_data.py:17
+#: src/periodic_table_data.py:60 src/periodic_table_data.py:294
+#: src/periodic_table_data.py:344 src/periodic_table_data.py:395
+#: src/periodic_table_data.py:447 src/periodic_table_data.py:845
+#: src/periodic_table_data.py:906 src/periodic_table_data.py:2048
+#: src/periodic_table_data.py:3025 src/periodic_table_data.py:4647
+msgid "Gas"
+msgstr "Gasförmig"
+
+#: src/ui/element_info.py:179 src/periodic_table_data.py:104
+#: src/periodic_table_data.py:150 src/periodic_table_data.py:197
+#: src/periodic_table_data.py:245 src/periodic_table_data.py:500
+#: src/periodic_table_data.py:555 src/periodic_table_data.py:611
+#: src/periodic_table_data.py:668 src/periodic_table_data.py:726
+#: src/periodic_table_data.py:785 src/periodic_table_data.py:968
+#: src/periodic_table_data.py:1032 src/periodic_table_data.py:1097
+#: src/periodic_table_data.py:1163 src/periodic_table_data.py:1230
+#: src/periodic_table_data.py:1298 src/periodic_table_data.py:1367
+#: src/periodic_table_data.py:1437 src/periodic_table_data.py:1508
+#: src/periodic_table_data.py:1580 src/periodic_table_data.py:1653
+#: src/periodic_table_data.py:1727 src/periodic_table_data.py:1793
+#: src/periodic_table_data.py:1842 src/periodic_table_data.py:1892
+#: src/periodic_table_data.py:1943 src/periodic_table_data.py:2123
+#: src/periodic_table_data.py:2179 src/periodic_table_data.py:2236
+#: src/periodic_table_data.py:2294 src/periodic_table_data.py:2346
+#: src/periodic_table_data.py:2399 src/periodic_table_data.py:2475
+#: src/periodic_table_data.py:2526 src/periodic_table_data.py:2575
+#: src/periodic_table_data.py:2624 src/periodic_table_data.py:2672
+#: src/periodic_table_data.py:2721 src/periodic_table_data.py:2770
+#: src/periodic_table_data.py:2820 src/periodic_table_data.py:2871
+#: src/periodic_table_data.py:2923 src/periodic_table_data.py:2976
+#: src/periodic_table_data.py:3074 src/periodic_table_data.py:3124
+#: src/periodic_table_data.py:3174 src/periodic_table_data.py:3226
+#: src/periodic_table_data.py:3279 src/periodic_table_data.py:3331
+#: src/periodic_table_data.py:3382 src/periodic_table_data.py:3433
+#: src/periodic_table_data.py:3484 src/periodic_table_data.py:3535
+#: src/periodic_table_data.py:3586 src/periodic_table_data.py:3637
+#: src/periodic_table_data.py:3688 src/periodic_table_data.py:3739
+#: src/periodic_table_data.py:3790 src/periodic_table_data.py:3841
+#: src/periodic_table_data.py:3892 src/periodic_table_data.py:3944
+#: src/periodic_table_data.py:3995 src/periodic_table_data.py:4044
+#: src/periodic_table_data.py:4093 src/periodic_table_data.py:4144
+#: src/periodic_table_data.py:4193 src/periodic_table_data.py:4242
+#: src/periodic_table_data.py:4291 src/periodic_table_data.py:4390
+#: src/periodic_table_data.py:4440 src/periodic_table_data.py:4492
+#: src/periodic_table_data.py:4545 src/periodic_table_data.py:4596
+#: src/periodic_table_data.py:4698 src/periodic_table_data.py:4750
+#: src/periodic_table_data.py:4802 src/periodic_table_data.py:4855
+#: src/periodic_table_data.py:4909 src/periodic_table_data.py:4960
+#: src/periodic_table_data.py:5012 src/periodic_table_data.py:5063
+#: src/periodic_table_data.py:5114 src/periodic_table_data.py:5165
+#: src/periodic_table_data.py:5216 src/periodic_table_data.py:5267
+#: src/periodic_table_data.py:5318 src/periodic_table_data.py:5370
+#: src/periodic_table_data.py:5422 src/periodic_table_data.py:5474
+#: src/periodic_table_data.py:5526 src/periodic_table_data.py:5578
+#: src/periodic_table_data.py:5630 src/periodic_table_data.py:5680
+#: src/periodic_table_data.py:5730 src/periodic_table_data.py:5780
+#: src/periodic_table_data.py:5830 src/periodic_table_data.py:5880
+#: src/periodic_table_data.py:5930 src/periodic_table_data.py:6030
+#: src/periodic_table_data.py:6080 src/periodic_table_data.py:6130
+#: src/periodic_table_data.py:6180 src/periodic_table_data.py:6230
+#: src/periodic_table_data.py:6280 src/periodic_table_data.py:6330
+msgid "Solid"
+msgstr "Fest"
+
+#: src/ui/element_info.py:181 src/periodic_table_data.py:1995
+#: src/periodic_table_data.py:4340 src/periodic_table_data.py:5980
+msgid "Liquid"
+msgstr "Flüssig"
+
 #: src/periodic_table_data.py:4
 msgid "Hydrogen"
 msgstr "Wasserstoff"
@@ -220,21 +294,11 @@ msgstr "Farbloses Gas"
 msgid "diatomic nonmetal"
 msgstr ""
 
-#: src/periodic_table_data.py:17 src/periodic_table_data.py:60
-#: src/periodic_table_data.py:294 src/periodic_table_data.py:344
-#: src/periodic_table_data.py:395 src/periodic_table_data.py:447
-#: src/periodic_table_data.py:845 src/periodic_table_data.py:906
-#: src/periodic_table_data.py:2048 src/periodic_table_data.py:3025
-#: src/periodic_table_data.py:4647
-msgid "Gas"
-msgstr "Gasförmig"
-
 #: src/periodic_table_data.py:18
 msgid "https://en.wikipedia.org/wiki/Hydrogen"
 msgstr "https://de.wikipedia.org/wiki/Wasserstoff"
 
 #: src/periodic_table_data.py:22
-#, python-format
 msgid ""
 "Hydrogen is a chemical element with chemical symbol H and atomic number 1. "
 "With an atomic weight of 1.00794 u, hydrogen is the lightest element on the "
@@ -273,6 +337,18 @@ msgid ""
 "the noble gas group in the periodic table. Its boiling and melting points "
 "are the lowest among all the elements."
 msgstr ""
+"Helium (von altgriechisch ἥλιος hélios, deutsch ‚Sonne‘) ist ein chemisches "
+"Element und hat die Ordnungszahl 2. Sein Elementsymbol ist He. Im "
+"Periodensystem steht es in der 18. IUPAC-Gruppe, der früheren VIII. "
+"Hauptgruppe und zählt damit zu den Edelgasen. Es ist ein farbloses, "
+"geruchloses, geschmacksneutrales und ungiftiges Gas.\n"
+"Helium bleibt bis zu sehr tiefen Temperaturen gasförmig, erst nahe dem "
+"absoluten Nullpunkt wird es flüssig. Es ist die einzige Substanz, die selbst "
+"am absoluten Nullpunkt (0 K bzw. −273,15 °C) unter Normaldruck nicht fest "
+"wird. Neben Neon ist Helium das einzige Element, für welches selbst unter "
+"Extrembedingungen bis jetzt keine Verbindungen nachgewiesen werden konnten, "
+"die nicht sofort nach der Bildung zerfallen sind. Helium kommt nur atomar "
+"vor. "
 
 #: src/periodic_table_data.py:91
 msgid "Lithium"
@@ -280,69 +356,13 @@ msgstr "Lithium"
 
 #: src/periodic_table_data.py:92
 msgid "silvery-white"
-msgstr ""
+msgstr "silbrich-weiß"
 
 #: src/periodic_table_data.py:95 src/periodic_table_data.py:491
 #: src/periodic_table_data.py:959 src/periodic_table_data.py:2114
 #: src/periodic_table_data.py:3065 src/periodic_table_data.py:4689
 msgid "alkali metal"
 msgstr "Alkalimetall"
-
-#: src/periodic_table_data.py:104 src/periodic_table_data.py:150
-#: src/periodic_table_data.py:197 src/periodic_table_data.py:245
-#: src/periodic_table_data.py:500 src/periodic_table_data.py:555
-#: src/periodic_table_data.py:611 src/periodic_table_data.py:668
-#: src/periodic_table_data.py:726 src/periodic_table_data.py:785
-#: src/periodic_table_data.py:968 src/periodic_table_data.py:1032
-#: src/periodic_table_data.py:1097 src/periodic_table_data.py:1163
-#: src/periodic_table_data.py:1230 src/periodic_table_data.py:1298
-#: src/periodic_table_data.py:1367 src/periodic_table_data.py:1437
-#: src/periodic_table_data.py:1508 src/periodic_table_data.py:1580
-#: src/periodic_table_data.py:1653 src/periodic_table_data.py:1727
-#: src/periodic_table_data.py:1793 src/periodic_table_data.py:1842
-#: src/periodic_table_data.py:1892 src/periodic_table_data.py:1943
-#: src/periodic_table_data.py:2123 src/periodic_table_data.py:2179
-#: src/periodic_table_data.py:2236 src/periodic_table_data.py:2294
-#: src/periodic_table_data.py:2346 src/periodic_table_data.py:2399
-#: src/periodic_table_data.py:2475 src/periodic_table_data.py:2526
-#: src/periodic_table_data.py:2575 src/periodic_table_data.py:2624
-#: src/periodic_table_data.py:2672 src/periodic_table_data.py:2721
-#: src/periodic_table_data.py:2770 src/periodic_table_data.py:2820
-#: src/periodic_table_data.py:2871 src/periodic_table_data.py:2923
-#: src/periodic_table_data.py:2976 src/periodic_table_data.py:3074
-#: src/periodic_table_data.py:3124 src/periodic_table_data.py:3174
-#: src/periodic_table_data.py:3226 src/periodic_table_data.py:3279
-#: src/periodic_table_data.py:3331 src/periodic_table_data.py:3382
-#: src/periodic_table_data.py:3433 src/periodic_table_data.py:3484
-#: src/periodic_table_data.py:3535 src/periodic_table_data.py:3586
-#: src/periodic_table_data.py:3637 src/periodic_table_data.py:3688
-#: src/periodic_table_data.py:3739 src/periodic_table_data.py:3790
-#: src/periodic_table_data.py:3841 src/periodic_table_data.py:3892
-#: src/periodic_table_data.py:3944 src/periodic_table_data.py:3995
-#: src/periodic_table_data.py:4044 src/periodic_table_data.py:4093
-#: src/periodic_table_data.py:4144 src/periodic_table_data.py:4193
-#: src/periodic_table_data.py:4242 src/periodic_table_data.py:4291
-#: src/periodic_table_data.py:4390 src/periodic_table_data.py:4440
-#: src/periodic_table_data.py:4492 src/periodic_table_data.py:4545
-#: src/periodic_table_data.py:4596 src/periodic_table_data.py:4698
-#: src/periodic_table_data.py:4750 src/periodic_table_data.py:4802
-#: src/periodic_table_data.py:4855 src/periodic_table_data.py:4909
-#: src/periodic_table_data.py:4960 src/periodic_table_data.py:5012
-#: src/periodic_table_data.py:5063 src/periodic_table_data.py:5114
-#: src/periodic_table_data.py:5165 src/periodic_table_data.py:5216
-#: src/periodic_table_data.py:5267 src/periodic_table_data.py:5318
-#: src/periodic_table_data.py:5370 src/periodic_table_data.py:5422
-#: src/periodic_table_data.py:5474 src/periodic_table_data.py:5526
-#: src/periodic_table_data.py:5578 src/periodic_table_data.py:5630
-#: src/periodic_table_data.py:5680 src/periodic_table_data.py:5730
-#: src/periodic_table_data.py:5780 src/periodic_table_data.py:5830
-#: src/periodic_table_data.py:5880 src/periodic_table_data.py:5930
-#: src/periodic_table_data.py:6030 src/periodic_table_data.py:6080
-#: src/periodic_table_data.py:6130 src/periodic_table_data.py:6180
-#: src/periodic_table_data.py:6230 src/periodic_table_data.py:6280
-#: src/periodic_table_data.py:6330
-msgid "Solid"
-msgstr "Fest"
 
 #: src/periodic_table_data.py:105
 msgid "https://en.wikipedia.org/wiki/Lithium"
@@ -354,7 +374,7 @@ msgstr "Beryllium"
 
 #: src/periodic_table_data.py:138
 msgid "white-gray metallic"
-msgstr ""
+msgstr "weiß-grau metallisch"
 
 #: src/periodic_table_data.py:141 src/periodic_table_data.py:546
 #: src/periodic_table_data.py:1023 src/periodic_table_data.py:2170
@@ -364,7 +384,7 @@ msgstr "Erdalkalimetall"
 
 #: src/periodic_table_data.py:151
 msgid "https://en.wikipedia.org/wiki/Beryllium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Beryllium"
 
 #: src/periodic_table_data.py:155
 msgid ""
@@ -373,6 +393,11 @@ msgid ""
 "the universe. It is a divalent element which occurs naturally only in "
 "combination with other elements in minerals."
 msgstr ""
+"Beryllium ist ein chemisches Element mit dem Symbol Be und der Ordnungszahl "
+"4. Sein Name leitet sich ab vom Mineral Beryll, einem berylliumhaltigen "
+"Edelstein. Beryllium gehört zu den seltener vorkommenden Metallen.\n"
+"Im Periodensystem steht Beryllium in der zweiten Hauptgruppe (2. IUPAC-"
+"Gruppe) und zählt daher zu den Erdalkalimetallen."
 
 #: src/periodic_table_data.py:184
 msgid "Boron"
@@ -391,7 +416,7 @@ msgstr "Halbmetall"
 
 #: src/periodic_table_data.py:198
 msgid "https://en.wikipedia.org/wiki/Boron"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Bor"
 
 #: src/periodic_table_data.py:202
 msgid ""
@@ -401,6 +426,13 @@ msgid ""
 "the Earth's crust. Boron is concentrated on Earth by the water-solubility of "
 "its more common naturally occurring compounds, the borate minerals."
 msgstr ""
+"Bor ist ein chemisches Element mit dem Symbol B und der Ordnungszahl 5. Im "
+"Periodensystem steht es in der 3. Hauptgruppe, bzw. der 13. IUPAC-Gruppe, "
+"der Borgruppe, sowie der zweiten Periode. Das dreiwertige, seltene "
+"Halbmetall kommt in Form seiner Sauerstoffverbindungen als Borax und Kernit "
+"in einigen abbauwürdigen Lagerstätten vor. Bor existiert in mehreren "
+"Modifikationen: Amorphes Bor ist ein braunes Pulver, von kristallinem Bor "
+"sind mehrere allotrope Modifikationen bekannt."
 
 #: src/periodic_table_data.py:232
 msgid "Carbon"
@@ -503,11 +535,11 @@ msgstr "Neon"
 msgid ""
 "colorless gas exhibiting an orange-red glow when placed in a high voltage "
 "electric field"
-msgstr ""
+msgstr "farbloses gas; leuchtet in einem Hochspannungsfeld orange-rot"
 
 #: src/periodic_table_data.py:448
 msgid "https://en.wikipedia.org/wiki/Neon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Bor"
 
 #: src/periodic_table_data.py:452
 msgid ""
@@ -516,6 +548,19 @@ msgid ""
 "inert monatomic gas under standard conditions, with about two-thirds the "
 "density of air."
 msgstr ""
+"Neon (griechisch νέος néos, deutsch ‚neu‘) ist ein chemisches Element mit "
+"dem Elementsymbol Ne und der Ordnungszahl 10.\n"
+"\n"
+"Im Periodensystem steht es in der 8. Hauptgruppe, bzw. der 18. IUPAC-Gruppe "
+"und zählt daher zu den Edelgasen. Wie die anderen Edelgase ist es ein "
+"farbloses, äußerst reaktionsträges, einatomiges Gas. In vielen Eigenschaften "
+"wie Schmelz- und Siedepunkt oder Dichte steht es zwischen dem leichteren "
+"Helium und dem schwereren Argon.\n"
+"\n"
+"Im Universum gehört Neon zu den häufigsten Elementen, auf der Erde ist es "
+"dagegen relativ selten, da wie bei Helium ein großer Teil des Gases in das "
+"Weltall entwichen ist. Vorwiegend ist es in der Erdatmosphäre zu finden, nur "
+"geringe Mengen sind in Gesteinen eingeschlossen. "
 
 #: src/periodic_table_data.py:487
 msgid "Sodium"
@@ -524,7 +569,7 @@ msgstr "Natrium"
 #: src/periodic_table_data.py:488 src/periodic_table_data.py:2514
 #: src/periodic_table_data.py:2563 src/periodic_table_data.py:4738
 msgid "silvery white metallic"
-msgstr ""
+msgstr "silbrich weiß metallisch"
 
 #: src/periodic_table_data.py:501
 msgid "https://en.wikipedia.org/wiki/Sodium"
@@ -554,7 +599,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:556
 msgid "https://en.wikipedia.org/wiki/Magnesium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Magnesium"
 
 #: src/periodic_table_data.py:560
 msgid ""
@@ -565,6 +610,13 @@ msgid ""
 "electron shell producing a similar crystal structure. Magnesium is the ninth "
 "most abundant element in the universe."
 msgstr ""
+"Magnesium ist ein chemisches Element mit dem Elementsymbol Mg (Alchemie: ⚩) "
+"und der Ordnungszahl 12. Im Periodensystem der Elemente steht es in der "
+"zweiten Hauptgruppe bzw. der 2. IUPAC-Gruppe und gehört damit zu den "
+"Erdalkalimetallen.\n"
+"\n"
+"Magnesium ist eines der zehn häufigsten Elemente der Erdkruste. Es kommt in "
+"zahlreichen Mineralen, im Meerwasser, sowie im Blattgrün der Pflanzen vor. "
 
 #: src/periodic_table_data.py:598
 msgid "Aluminium"
@@ -584,7 +636,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:612
 msgid "https://en.wikipedia.org/wiki/Aluminium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Aluminium"
 
 #: src/periodic_table_data.py:616
 msgid ""
@@ -594,6 +646,14 @@ msgid ""
 "element (after oxygen and silicon), and the most abundant metal, in the "
 "Earth's crust."
 msgstr ""
+"Aluminium ist ein chemisches Element mit dem Elementsymbol Al und der "
+"Ordnungszahl 13.\n"
+"\n"
+"Im Periodensystem gehört Aluminium zur dritten Hauptgruppe und zur 13. IUPAC-"
+"Gruppe, der Borgruppe, die früher als Gruppe der Erdmetalle bezeichnet "
+"wurde. Es gibt zahlreiche Aluminiumverbindungen. Aluminium ist ein silbrig-"
+"weißes Leichtmetall. In der Erdhülle ist es, nach Sauerstoff und Silicium, "
+"das dritthäufigste Element und in der Erdkruste das häufigste Metall."
 
 #: src/periodic_table_data.py:655
 msgid "Silicon"
@@ -605,7 +665,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:669
 msgid "https://en.wikipedia.org/wiki/Silicon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Silicium"
 
 #: src/periodic_table_data.py:673
 msgid ""
@@ -614,6 +674,16 @@ msgid ""
 "below it in the table. Controversy about silicon's character dates to its "
 "discovery."
 msgstr ""
+"Silicium, oder auch Silizium, ist ein chemisches Element mit dem Symbol Si "
+"und der Ordnungszahl 14. Es steht in der 4. Hauptgruppe (Kohlenstoffgruppe), "
+"bzw. der 14. IUPAC-Gruppe, und der 3. Periode des Periodensystems der "
+"Elemente. In der Erdhülle ist es, auf den Massenanteil bezogen, nach "
+"Sauerstoff das zweithäufigste Element.\n"
+"\n"
+"Silicium ist ein klassisches Halbmetall, weist daher sowohl Eigenschaften "
+"von Metallen als auch von Nichtmetallen auf und ist ein Elementhalbleiter. "
+"Reines, elementares Silicium besitzt eine grau-schwarze Farbe und weist "
+"einen typisch metallischen, oftmals bronzenen bis bläulichen Glanz auf. "
 
 #: src/periodic_table_data.py:713
 msgid "Phosphorus"
@@ -704,7 +774,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:955
 msgid "Potassium"
-msgstr ""
+msgstr "Kalium"
 
 #: src/periodic_table_data.py:956 src/periodic_table_data.py:3778
 msgid "silvery gray"
@@ -744,7 +814,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1084
 msgid "Scandium"
-msgstr ""
+msgstr "Scandium"
 
 #: src/periodic_table_data.py:1085 src/periodic_table_data.py:2224
 #: src/periodic_table_data.py:2282 src/periodic_table_data.py:2612
@@ -814,7 +884,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1217
 msgid "Vanadium"
-msgstr ""
+msgstr "Vanadium"
 
 #: src/periodic_table_data.py:1218
 msgid "blue-silver-grey metal"
@@ -1054,11 +1124,6 @@ msgstr ""
 msgid "Bromine"
 msgstr "Brom"
 
-#: src/periodic_table_data.py:1995 src/periodic_table_data.py:4340
-#: src/periodic_table_data.py:5980
-msgid "Liquid"
-msgstr "Flüssig"
-
 #: src/periodic_table_data.py:1996
 msgid "https://en.wikipedia.org/wiki/Bromine"
 msgstr ""
@@ -1077,7 +1142,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2110
 msgid "Rubidium"
-msgstr ""
+msgstr "Rubidium"
 
 #: src/periodic_table_data.py:2111
 msgid "grey white"
@@ -1098,7 +1163,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2166
 msgid "Strontium"
-msgstr ""
+msgstr "Strontium"
 
 #: src/periodic_table_data.py:2180
 msgid "https://en.wikipedia.org/wiki/Strontium"
@@ -1114,7 +1179,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2223
 msgid "Yttrium"
-msgstr ""
+msgstr "Yttrium"
 
 #: src/periodic_table_data.py:2237
 msgid "https://en.wikipedia.org/wiki/Yttrium"
@@ -1122,7 +1187,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2281
 msgid "Zirconium"
-msgstr ""
+msgstr "Zirkonium"
 
 #: src/periodic_table_data.py:2295
 msgid "https://en.wikipedia.org/wiki/Zirconium"
@@ -1130,7 +1195,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2333
 msgid "Niobium"
-msgstr ""
+msgstr "Niob"
 
 #: src/periodic_table_data.py:2334
 msgid "gray metallic, bluish when oxidized"
@@ -1151,7 +1216,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2386
 msgid "Molybdenum"
-msgstr ""
+msgstr "Molybdän"
 
 #: src/periodic_table_data.py:2387
 msgid "gray metallic"
@@ -1173,7 +1238,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2462
 msgid "Technetium"
-msgstr ""
+msgstr "Technetium"
 
 #: src/periodic_table_data.py:2463
 msgid "shiny gray metal"
@@ -1194,7 +1259,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2513
 msgid "Ruthenium"
-msgstr ""
+msgstr "Ruthenium"
 
 #: src/periodic_table_data.py:2527
 msgid "https://en.wikipedia.org/wiki/Ruthenium"
@@ -1210,7 +1275,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2562
 msgid "Rhodium"
-msgstr ""
+msgstr "Rhodium"
 
 #: src/periodic_table_data.py:2576
 msgid "https://en.wikipedia.org/wiki/Rhodium"
@@ -1225,7 +1290,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2611
 msgid "Palladium"
-msgstr ""
+msgstr "Palladium"
 
 #: src/periodic_table_data.py:2625
 msgid "https://en.wikipedia.org/wiki/Palladium"
@@ -1242,7 +1307,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2659
 msgid "Silver"
-msgstr ""
+msgstr "Silber"
 
 #: src/periodic_table_data.py:2660
 msgid "lustrous white metal"
@@ -1254,7 +1319,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2708
 msgid "Cadmium"
-msgstr ""
+msgstr "Cadmium"
 
 #: src/periodic_table_data.py:2709
 msgid "silvery bluish-gray metallic"
@@ -1275,7 +1340,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2757
 msgid "Indium"
-msgstr ""
+msgstr "Indium"
 
 #: src/periodic_table_data.py:2758 src/periodic_table_data.py:2859
 msgid "silvery lustrous gray"
@@ -2232,7 +2297,7 @@ msgstr "Einsteinium"
 
 #: src/periodic_table_data.py:5306
 msgid "silver-colored"
-msgstr ""
+msgstr "silberfarben"
 
 #: src/periodic_table_data.py:5319
 msgid "https://en.wikipedia.org/wiki/Einsteinium"
@@ -2315,7 +2380,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5565
 msgid "Rutherfordium"
-msgstr ""
+msgstr "Rutherfordium"
 
 #: src/periodic_table_data.py:5579
 msgid "https://en.wikipedia.org/wiki/Rutherfordium"
@@ -2333,7 +2398,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5617
 msgid "Dubnium"
-msgstr ""
+msgstr "Dubnium"
 
 #: src/periodic_table_data.py:5631
 msgid "https://en.wikipedia.org/wiki/Dubnium"
@@ -2365,7 +2430,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5717
 msgid "Bohrium"
-msgstr ""
+msgstr "Bohrium"
 
 #: src/periodic_table_data.py:5731
 msgid "https://en.wikipedia.org/wiki/Bohrium"
@@ -2382,7 +2447,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5767
 msgid "Hassium"
-msgstr ""
+msgstr "Hassium"
 
 #: src/periodic_table_data.py:5781
 msgid "https://en.wikipedia.org/wiki/Hassium"
@@ -2401,7 +2466,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5817
 msgid "Meitnerium"
-msgstr ""
+msgstr "Meitnerium"
 
 #: src/periodic_table_data.py:5821 src/periodic_table_data.py:5871
 #: src/periodic_table_data.py:5921 src/periodic_table_data.py:6021
@@ -2422,7 +2487,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5867
 msgid "Darmstadtium"
-msgstr ""
+msgstr "Darmstadtium"
 
 #: src/periodic_table_data.py:5881
 msgid "https://en.wikipedia.org/wiki/Darmstadtium"
@@ -2437,7 +2502,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5917
 msgid "Roentgenium"
-msgstr ""
+msgstr "Roentgenium"
 
 #: src/periodic_table_data.py:5931
 msgid "https://en.wikipedia.org/wiki/Roentgenium"
@@ -2455,7 +2520,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5967
 msgid "Copernicium"
-msgstr ""
+msgstr "Copernicium"
 
 #: src/periodic_table_data.py:5981
 msgid "https://en.wikipedia.org/wiki/Copernicium"
@@ -2472,7 +2537,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6017
 msgid "Nihonium"
-msgstr ""
+msgstr "Nihonium"
 
 #: src/periodic_table_data.py:6031
 msgid "https://en.wikipedia.org/wiki/Ununtrium"
@@ -2488,7 +2553,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6067
 msgid "Flerovium"
-msgstr ""
+msgstr "Flerovium"
 
 #: src/periodic_table_data.py:6081
 msgid "https://en.wikipedia.org/wiki/Flerovium"
@@ -2505,7 +2570,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6117
 msgid "Moscovium"
-msgstr ""
+msgstr "Moscovium"
 
 #: src/periodic_table_data.py:6121 src/periodic_table_data.py:6171
 msgid "unknown, probably post-transition metal"
@@ -2526,7 +2591,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6167
 msgid "Livermorium"
-msgstr ""
+msgstr "Livermorium"
 
 #: src/periodic_table_data.py:6181
 msgid "https://en.wikipedia.org/wiki/Livermorium"
@@ -2566,11 +2631,11 @@ msgstr ""
 
 #: src/periodic_table_data.py:6267
 msgid "Oganesson"
-msgstr ""
+msgstr "Oganesson"
 
 #: src/periodic_table_data.py:6271
 msgid "unknown, predicted to be noble gas"
-msgstr ""
+msgstr "Unbekannt; Laut Vorhersage Edelgas"
 
 #: src/periodic_table_data.py:6281
 msgid "https://en.wikipedia.org/wiki/Oganesson"
