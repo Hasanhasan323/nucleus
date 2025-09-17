@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-16 16:25+0200\n"
+"POT-Creation-Date: 2025-09-17 10:29+0200\n"
 "PO-Revision-Date: 2025-08-25 10:56+0300\n"
 "Last-Translator: Erdem Uygun <uygun.erdem@proton.me>\n"
 "Language-Team: Turkish <gnome-turk@gnome.org>\n"
@@ -18,12 +18,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
 msgid "Nucleus"
 msgstr "Nucleus"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
 msgid "periodic;table;elements;chemistry;"
 msgstr "periyodik;tablo;elementler;kimya;"
 
@@ -301,6 +301,7 @@ msgid "https://en.wikipedia.org/wiki/Hydrogen"
 msgstr "https://tr.wikipedia.org/wiki/Hidrojen"
 
 #: src/periodic_table_data.py:22
+#, fuzzy, python-format
 msgid ""
 "Hydrogen is a chemical element with chemical symbol H and atomic number 1. "
 "With an atomic weight of 1.00794 u, hydrogen is the lightest element on the "
@@ -363,6 +364,14 @@ msgstr "alkali metal"
 #: src/periodic_table_data.py:105
 msgid "https://en.wikipedia.org/wiki/Lithium"
 msgstr "https://tr.wikipedia.org/wiki/Lityum"
+
+#: src/periodic_table_data.py:109
+msgid ""
+"Lithium (from Greek:λίθος lithos, \"stone\") is a chemical element with the "
+"symbol Li and atomic number 3. It is a soft, silver-white metal belonging to "
+"the alkali metal group of chemical elements. Under standard conditions it is "
+"the lightest metal and the least dense solid element."
+msgstr ""
 
 #: src/periodic_table_data.py:137
 msgid "Beryllium"
@@ -439,6 +448,15 @@ msgstr "çok atomlu ametal"
 #: src/periodic_table_data.py:246
 msgid "https://en.wikipedia.org/wiki/Carbon"
 msgstr "https://tr.wikipedia.org/wiki/Karbon"
+
+#: src/periodic_table_data.py:250
+msgid ""
+"Carbon (from Latin:carbo \"coal\") is a chemical element with symbol C and "
+"atomic number 6. On the periodic table, it is the first (row 2) of six "
+"elements in column (group) 14, which have in common the composition of their "
+"outer electron shell. It is nonmetallic and tetravalent—making four "
+"electrons available to form covalent chemical bonds."
+msgstr ""
 
 #: src/periodic_table_data.py:281
 msgid "Nitrogen"
@@ -1190,6 +1208,14 @@ msgstr "Brom"
 msgid "https://en.wikipedia.org/wiki/Bromine"
 msgstr "https://tr.wikipedia.org/wiki/Brom"
 
+#: src/periodic_table_data.py:2000
+msgid ""
+"Bromine (from Ancient Greek:βρῶμος, brómos, meaning \"stench\") is a "
+"chemical element with symbol Br, and atomic number 35. It is a halogen. The "
+"element was isolated independently by two chemists, Carl Jacob Löwig and "
+"Antoine Jerome Balard, in 1825–1826."
+msgstr ""
+
 #: src/periodic_table_data.py:2035
 msgid "Krypton"
 msgstr "Kripton"
@@ -1203,6 +1229,16 @@ msgstr ""
 #: src/periodic_table_data.py:2049
 msgid "https://en.wikipedia.org/wiki/Krypton"
 msgstr "https://tr.wikipedia.org/wiki/Kripton"
+
+#: src/periodic_table_data.py:2053
+msgid ""
+"Krypton (from Greek:κρυπτός kryptos \"the hidden one\") is a chemical "
+"element with symbol Kr and atomic number 36. It is a member of group 18 "
+"(noble gases) elements. A colorless, odorless, tasteless noble gas, krypton "
+"occurs in trace amounts in the atmosphere, is isolated by fractionally "
+"distilling liquefied air, and is often used with other rare gases in "
+"fluorescent lamps."
+msgstr ""
 
 #: src/periodic_table_data.py:2110
 msgid "Rubidium"
@@ -1258,6 +1294,20 @@ msgstr "İtriyum"
 msgid "https://en.wikipedia.org/wiki/Yttrium"
 msgstr "https://tr.wikipedia.org/wiki/%C4%B0triyum"
 
+#: src/periodic_table_data.py:2241
+#, fuzzy
+msgid ""
+"Yttrium is a chemical element with symbol Y and atomic number 39. It is a "
+"silvery-metallic transition metal chemically similar to the lanthanides and "
+"it has often been classified as a \"rare earth element\". Yttrium is almost "
+"always found combined with the lanthanides in rare earth minerals and is "
+"never found in nature as a free element."
+msgstr ""
+"Baryum, Ba kimyasal sembolüne ve 56 atom numarasına sahip bir kimyasal "
+"elementtir. 2. grupta yer alan beşinci elementtir ve yumuşak, gümüşi renkli "
+"bir toprak alkali metaldir. Yüksek kimyasal reaktivitesi nedeniyle doğada "
+"asla serbest halde bulunmaz."
+
 #: src/periodic_table_data.py:2281
 msgid "Zirconium"
 msgstr "Zirkonyum"
@@ -1265,6 +1315,14 @@ msgstr "Zirkonyum"
 #: src/periodic_table_data.py:2295
 msgid "https://en.wikipedia.org/wiki/Zirconium"
 msgstr "https://tr.wikipedia.org/wiki/Zirkonyum"
+
+#: src/periodic_table_data.py:2299
+msgid ""
+"Zirconium is a chemical element with symbol Zr and atomic number 40. The "
+"name of zirconium is taken from the name of the mineral zircon, the most "
+"important source of zirconium. The word zircon comes from the Persian word "
+"zargun زرگون, meaning \"gold-colored\"."
+msgstr ""
 
 #: src/periodic_table_data.py:2333
 msgid "Niobium"
@@ -1418,6 +1476,17 @@ msgstr "parlak beyaz metal"
 #: src/periodic_table_data.py:2673
 msgid "https://en.wikipedia.org/wiki/Silver"
 msgstr "https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F"
+
+#: src/periodic_table_data.py:2677
+msgid ""
+"Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, Latin:"
+"argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or "
+"\"shining\") and atomic number 47. A soft, white, lustrous transition metal, "
+"it possesses the highest electrical conductivity, thermal conductivity and "
+"reflectivity of any metal. The metal occurs naturally in its pure, free form "
+"(native silver), as an alloy with gold and other metals, and in minerals "
+"such as argentite and chlorargyrite."
+msgstr ""
 
 #: src/periodic_table_data.py:2708
 msgid "Cadmium"
@@ -2082,6 +2151,15 @@ msgstr "gümüşi, mavimsi tonlu"
 msgid "https://en.wikipedia.org/wiki/Osmium"
 msgstr "https://tr.wikipedia.org/wiki/Osmiyum"
 
+#: src/periodic_table_data.py:4149
+msgid ""
+"Osmium (from Greek osme (ὀσμή) meaning \"smell\") is a chemical element with "
+"symbol Os and atomic number 76. It is a hard, brittle, bluish-white "
+"transition metal in the platinum group that is found as a trace element in "
+"alloys, mostly in platinum ores. Osmium is the densest naturally occurring "
+"element, with a density of 22.59 g/cm3."
+msgstr ""
+
 #: src/periodic_table_data.py:4180
 msgid "Iridium"
 msgstr "İridyum"
@@ -2118,6 +2196,18 @@ msgstr "Platin"
 #: src/periodic_table_data.py:4243
 msgid "https://en.wikipedia.org/wiki/Platinum"
 msgstr "https://tr.wikipedia.org/wiki/Platin"
+
+#: src/periodic_table_data.py:4247
+#, fuzzy
+msgid ""
+"Platinum is a chemical element with symbol Pt and atomic number 78. It is a "
+"dense, malleable, ductile, highly unreactive, precious, gray-white "
+"transition metal. Its name is derived from the Spanish term platina, which "
+"is literally translated into \"little silver\"."
+msgstr ""
+"Gadolinyum, Gd sembolüne ve 64 atom numarasına sahip bir kimyasal "
+"elementtir. Gümüşi beyaz renkte, dövülebilir ve sünek bir nadir toprak "
+"metalidir. Doğada yalnızca bileşik (tuz) halinde bulunur."
 
 #: src/periodic_table_data.py:4278
 msgid "Gold"
