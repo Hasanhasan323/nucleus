@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-16 16:25+0200\n"
-"PO-Revision-Date: 2025-09-17 09:07+0200\n"
+"PO-Revision-Date: 2025-09-17 09:43+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -356,7 +356,7 @@ msgstr "Lithium"
 
 #: src/periodic_table_data.py:92
 msgid "silvery-white"
-msgstr "silbrich-weiß"
+msgstr "silbrig-weiß"
 
 #: src/periodic_table_data.py:95 src/periodic_table_data.py:491
 #: src/periodic_table_data.py:959 src/periodic_table_data.py:2114
@@ -569,7 +569,7 @@ msgstr "Natrium"
 #: src/periodic_table_data.py:488 src/periodic_table_data.py:2514
 #: src/periodic_table_data.py:2563 src/periodic_table_data.py:4738
 msgid "silvery white metallic"
-msgstr "silbrich weiß metallisch"
+msgstr "silbrig weiß metallisch"
 
 #: src/periodic_table_data.py:501
 msgid "https://en.wikipedia.org/wiki/Sodium"
@@ -814,7 +814,7 @@ msgstr "Kalium"
 
 #: src/periodic_table_data.py:956 src/periodic_table_data.py:3778
 msgid "silvery gray"
-msgstr "silbrich grau"
+msgstr "silbrig grau"
 
 #: src/periodic_table_data.py:969
 msgid "https://en.wikipedia.org/wiki/Potassium"
@@ -884,7 +884,7 @@ msgstr "Scandium"
 #: src/periodic_table_data.py:4181 src/periodic_table_data.py:4230
 #: src/periodic_table_data.py:4378 src/periodic_table_data.py:5102
 msgid "silvery white"
-msgstr "silbrich weiß"
+msgstr "silbrig weiß"
 
 #: src/periodic_table_data.py:1088 src/periodic_table_data.py:1154
 #: src/periodic_table_data.py:1221 src/periodic_table_data.py:1289
@@ -934,11 +934,11 @@ msgstr "Titan"
 
 #: src/periodic_table_data.py:1151
 msgid "silvery grey-white metallic"
-msgstr "silbrich grau-weiß metallisch"
+msgstr "silbrig grau-weiß metallisch"
 
 #: src/periodic_table_data.py:1164
 msgid "https://en.wikipedia.org/wiki/Titanium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Titan_(Element)"
 
 #: src/periodic_table_data.py:1168
 msgid ""
@@ -947,6 +947,16 @@ msgid ""
 "strength. It is highly resistant to corrosion in sea water, aqua regia and "
 "chlorine."
 msgstr ""
+"Titan ist ein chemisches Element mit dem Elementsymbol Ti und der "
+"Ordnungszahl 22. Es gehört zu den Übergangsmetallen und steht im "
+"Periodensystem in der 4. Nebengruppe (4. IUPAC-Gruppe) oder Titangruppe. Das "
+"Metall ist weiß-metallisch glänzend, hat eine geringe Dichte, ist "
+"korrosions- und temperaturbeständig sowie mechanisch fest und duktil.\n"
+"\n"
+"Titan wird heute üblicherweise zu den Leichtmetallen gezählt. Mit einer "
+"Dichte von 4,50 g/cm3 bei Raumtemperatur ist es das schwerste Element dieser "
+"Kategorie und liegt damit nahe an der heute meist verwendeten Grenze "
+"zwischen Leicht- und Schwermetallen von 5 g/cm3. "
 
 #: src/periodic_table_data.py:1217
 msgid "Vanadium"
@@ -958,7 +968,7 @@ msgstr "blau-silber-graues Metall"
 
 #: src/periodic_table_data.py:1231
 msgid "https://en.wikipedia.org/wiki/Vanadium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Vanadium"
 
 #: src/periodic_table_data.py:1235
 msgid ""
@@ -968,6 +978,14 @@ msgid ""
 "artificially, the formation of an oxide layer stabilizes the free metal "
 "somewhat against further oxidation."
 msgstr ""
+"Vanadium, veraltet auch Vanadin, ist ein chemisches Element mit dem Symbol V "
+"und der Ordnungszahl 23. Es ist ein stahlgraues, bläulich schimmerndes, in "
+"reinem Zustand sehr weiches Übergangsmetall. Im Periodensystem bildet das "
+"Metall zusammen mit den schwereren Niob, Tantal und Dubnium die 5. IUPAC-"
+"Gruppe oder Vanadiumgruppe. Der Großteil des Vanadiums wird als sogenanntes "
+"Ferrovanadium in der Stahlherstellung eingesetzt. Der Zusatz von Vanadium in "
+"Chrom-Vanadium-Stählen führt zu einer Erhöhung der Zähigkeit und damit zu "
+"einer erhöhten Widerstandsfähigkeit des Stahls. "
 
 #: src/periodic_table_data.py:1285
 msgid "Chromium"
