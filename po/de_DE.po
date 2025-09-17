@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-16 16:25+0200\n"
-"PO-Revision-Date: 2025-09-17 09:43+0200\n"
+"PO-Revision-Date: 2025-09-17 09:57+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -998,7 +998,7 @@ msgstr "silber metallisch"
 
 #: src/periodic_table_data.py:1299
 msgid "https://en.wikipedia.org/wiki/Chromium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Chrom"
 
 #: src/periodic_table_data.py:1303
 msgid ""
@@ -1007,6 +1007,12 @@ msgid ""
 "brittle metal which takes a high polish, resists tarnishing, and has a high "
 "melting point."
 msgstr ""
+"Chrom (altgriechisch χρῶμα chrṓma, deutsch ‚Farbe‘) ist ein chemisches "
+"Element mit dem Elementsymbol Cr und der Ordnungszahl 24. Es zählt zu den "
+"Übergangsmetallen, im Periodensystem steht es in der 6. Nebengruppe (6. "
+"IUPAC-Gruppe) oder Chromgruppe. Die Verbindungen von Chrom haben viele "
+"verschiedene Farben und werden oft als Pigmente in Farben und Lacken "
+"verwendet. "
 
 #: src/periodic_table_data.py:1354
 msgid "Manganese"
@@ -1014,7 +1020,7 @@ msgstr "Mangan"
 
 #: src/periodic_table_data.py:1368
 msgid "https://en.wikipedia.org/wiki/Manganese"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Mangan"
 
 #: src/periodic_table_data.py:1372
 msgid ""
@@ -1023,6 +1029,10 @@ msgid ""
 "iron, and in many minerals. Manganese is a metal with important industrial "
 "metal alloy uses, particularly in stainless steels."
 msgstr ""
+"Mangan [maŋˈɡaːn] ist ein chemisches Element mit dem Elementsymbol Mn und "
+"der Ordnungszahl 25. Im Periodensystem steht es in der 7. Nebengruppe (7. "
+"IUPAC-Gruppe), der Mangangruppe. Mangan ist ein silberweißes, hartes, sehr "
+"sprödes Übergangsmetall, das in manchen Eigenschaften dem Eisen ähnelt. "
 
 #: src/periodic_table_data.py:1424
 msgid "Iron"
@@ -1030,11 +1040,11 @@ msgstr "Eisen"
 
 #: src/periodic_table_data.py:1425
 msgid "lustrous metallic with a grayish tinge"
-msgstr ""
+msgstr "metallisch glänzend mit einem gräulichen Farbton "
 
 #: src/periodic_table_data.py:1438
 msgid "https://en.wikipedia.org/wiki/Iron"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Eisen"
 
 #: src/periodic_table_data.py:1442
 msgid ""
@@ -1042,6 +1052,13 @@ msgid ""
 "number 26. It is a metal in the first transition series. It is by mass the "
 "most common element on Earth, forming much of Earth's outer and inner core."
 msgstr ""
+"Eisen ist ein chemisches Element mit dem Symbol Fe (für lateinisch ferrum "
+"‚Eisen‘) und der Ordnungszahl 26. Es gehört zu den Übergangsmetallen, die im "
+"Periodensystem die 8. Nebengruppe (Eisen-Platin-Gruppe), nach der neuen "
+"IUPAC­-Zählung die Gruppe 8 (Eisengruppe) bilden. Eisen ist, auf den "
+"Massenanteil (ppmw) bezogen, nach Sauerstoff, Silicium und Aluminium das "
+"vierthäufigste Element in der Erdkruste und nach Aluminium das häufigste "
+"Metall. "
 
 #: src/periodic_table_data.py:1495
 msgid "Cobalt"
