@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-16 16:25+0200\n"
-"PO-Revision-Date: 2025-09-16 22:03+0200\n"
+"PO-Revision-Date: 2025-09-17 09:07+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 48.0\n"
+"X-Generator: Gtranslator 49.0\n"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
@@ -844,7 +844,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1019
 msgid "Calcium"
-msgstr "Kalzium"
+msgstr "Calzium"
 
 #: src/periodic_table_data.py:1033
 msgid "https://en.wikipedia.org/wiki/Calcium"
@@ -909,7 +909,7 @@ msgstr "Übergangsmetall"
 
 #: src/periodic_table_data.py:1098
 msgid "https://en.wikipedia.org/wiki/Scandium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Scandium"
 
 #: src/periodic_table_data.py:1102
 msgid ""
@@ -919,6 +919,14 @@ msgid ""
 "lanthanoids. It was discovered in 1879 by spectral analysis of the minerals "
 "euxenite and gadolinite from Scandinavia."
 msgstr ""
+"Scandium (von lat. Scandia „Skandinavien“; auch Skandium) ist ein chemisches "
+"Element mit dem Symbol Sc und der Ordnungszahl 21. Im Periodensystem steht "
+"es in der 3. Nebengruppe, bzw. der 3. IUPAC-Gruppe oder Scandiumgruppe. Es "
+"ist das erste der Übergangsmetalle und wird auch den Metallen der Seltenen "
+"Erden zugerechnet.\n"
+"\n"
+"Scandium ist ein silbrig-weißes, seltenes, weiches Leichtmetall. Es hat nur "
+"wenige Anwendungen, hauptsächlich wird es für Legierungen verwendet. "
 
 #: src/periodic_table_data.py:1150
 msgid "Titanium"
@@ -926,7 +934,7 @@ msgstr "Titan"
 
 #: src/periodic_table_data.py:1151
 msgid "silvery grey-white metallic"
-msgstr ""
+msgstr "silbrich grau-weiß metallisch"
 
 #: src/periodic_table_data.py:1164
 msgid "https://en.wikipedia.org/wiki/Titanium"
