@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-17 10:29+0200\n"
-"PO-Revision-Date: 2025-09-17 10:41+0200\n"
+"PO-Revision-Date: 2025-09-17 10:57+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -1193,7 +1193,7 @@ msgstr "silber-grau"
 
 #: src/periodic_table_data.py:1728
 msgid "https://en.wikipedia.org/wiki/Zinc"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Zink"
 
 #: src/periodic_table_data.py:1732
 msgid ""
@@ -1202,6 +1202,16 @@ msgid ""
 "In some respects zinc is chemically similar to magnesium:its ion is of "
 "similar size and its only common oxidation state is +2."
 msgstr ""
+"Zink ist ein chemisches Element mit dem Elementsymbol Zn und der "
+"Ordnungszahl 30. Zink wird zu den Übergangsmetallen gezählt, nimmt aber "
+"darin eine Sonderstellung ein, da es wegen der abgeschlossenen d-Schale in "
+"seinen Eigenschaften eher den Erdalkalimetallen ähnelt. Nach der veralteten "
+"Zählung wird die Zinkgruppe als 2. Nebengruppe bezeichnet (analog zu den "
+"Erdalkalimetallen als 2. Hauptgruppe), nach der aktuellen IUPAC-Nomenklatur "
+"bildet Zink mit Cadmium, Quecksilber und dem ausschließlich in der Forschung "
+"relevanten Copernicium die Gruppe 12. Es ist ein bläulich-weißes sprödes "
+"Metall und wird unter anderem zum Verzinken von Eisen und Stahlteilen sowie "
+"für Regenrinnen verwendet. "
 
 #: src/periodic_table_data.py:1780
 msgid "Gallium"
@@ -1209,11 +1219,11 @@ msgstr "Gallium"
 
 #: src/periodic_table_data.py:1781
 msgid "silver-white"
-msgstr ""
+msgstr "silber-weiß"
 
 #: src/periodic_table_data.py:1794
 msgid "https://en.wikipedia.org/wiki/Gallium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Gallium"
 
 #: src/periodic_table_data.py:1798
 msgid ""
@@ -1224,6 +1234,10 @@ msgid ""
 "temperatures, and melts at 29.76 °C (85.57 °F) (slightly above room "
 "temperature)."
 msgstr ""
+"Gallium ist ein selten vorkommendes chemisches Element mit dem Elementsymbol "
+"Ga und der Ordnungszahl 31. Im Periodensystem steht es in der 4. Periode und "
+"ist das dritte Element der 3. Hauptgruppe, 13. IUPAC-Gruppe, oder Borgruppe. "
+"Es ist ein silberweißes, leicht zu verflüssigendes Metall."
 
 #: src/periodic_table_data.py:1829
 msgid "Germanium"
@@ -1231,11 +1245,11 @@ msgstr "Germanium"
 
 #: src/periodic_table_data.py:1830
 msgid "grayish-white"
-msgstr ""
+msgstr "gräulich-weiß"
 
 #: src/periodic_table_data.py:1843
 msgid "https://en.wikipedia.org/wiki/Germanium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Germanium"
 
 #: src/periodic_table_data.py:1847
 msgid ""
@@ -1244,6 +1258,15 @@ msgid ""
 "similar to its group neighbors tin and silicon. Purified germanium is a "
 "semiconductor, with an appearance most similar to elemental silicon."
 msgstr ""
+"Germanium (von lateinisch Germania ‚Deutschland‘, nach dem Land, in dem es "
+"zuerst gefunden wurde) ist ein chemisches Element mit dem Elementsymbol Ge "
+"und der Ordnungszahl 32. Im Periodensystem steht es in der 4. Periode und in "
+"der 4. Hauptgruppe (14. IUPAC-Gruppe, p-Block und Kohlenstoffgruppe). Es "
+"wurde erstmals 1886 im Mineral Argyrodit nachgewiesen.\n"
+"\n"
+"Germanium ist ein glänzend graues, hartes, sprödes Halbmetall (manchmal wird "
+"es noch zu den Metallen gezählt). Es ist auf der Erde weit verbreitet, kommt "
+"aber meistens nur in geringen Konzentrationen vor."
 
 #: src/periodic_table_data.py:1879
 msgid "Arsenic"
@@ -1255,7 +1278,7 @@ msgstr "metallisch grau"
 
 #: src/periodic_table_data.py:1893
 msgid "https://en.wikipedia.org/wiki/Arsenic"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Arsen"
 
 #: src/periodic_table_data.py:1897
 msgid ""
@@ -1263,6 +1286,12 @@ msgid ""
 "occurs in many minerals, usually in conjunction with sulfur and metals, and "
 "also as a pure elemental crystal. Arsenic is a metalloid."
 msgstr ""
+"Arsen [aʁˈzeːn] ist ein chemisches Element mit dem Elementsymbol As und der "
+"Ordnungszahl 33. Im Periodensystem der Elemente steht es in der 4. Periode "
+"und der 5. Hauptgruppe, bzw. 15. IUPAC-Gruppe oder Stickstoffgruppe. Arsen "
+"kommt selten gediegen vor, meistens in Form von Sulfiden. Es gehört zu den "
+"Halbmetallen, da es je nach Modifikation metallische oder nichtmetallische "
+"Eigenschaften zeigt. "
 
 #: src/periodic_table_data.py:1930
 msgid "Selenium"
@@ -1274,7 +1303,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1944
 msgid "https://en.wikipedia.org/wiki/Selenium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Selen"
 
 #: src/periodic_table_data.py:1948
 msgid ""
@@ -1283,6 +1312,13 @@ msgid ""
 "table column-adjacent chalcogen elements sulfur and tellurium. It rarely "
 "occurs in its elemental state in nature, or as pure ore compounds."
 msgstr ""
+"Selen ([zeˈleːn], von altgriechisch σελήνη selḗnē, deutsch ‚Mond‘) ist ein "
+"chemisches Element mit dem Symbol Se und der Ordnungszahl 34. Im "
+"Periodensystem steht es in der 4. Periode sowie der 6. Hauptgruppe, "
+"beziehungsweise der 16. IUPAC-Gruppe und zählt zu den Chalkogenen.\n"
+"\n"
+"Selen ist je nach Modifikation ein Nicht- oder Halbmetall, seine "
+"Eigenschaften ähneln denen von Schwefel und Tellur."
 
 #: src/periodic_table_data.py:1982
 msgid "Bromine"
@@ -2866,7 +2902,7 @@ msgstr "Unbekannt; Laut Vorhersage Edelgas"
 
 #: src/periodic_table_data.py:6281
 msgid "https://en.wikipedia.org/wiki/Oganesson"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Oganesson"
 
 #: src/periodic_table_data.py:6285
 msgid ""
@@ -2876,18 +2912,25 @@ msgid ""
 "the last one of the 7th period. Oganesson is currently the only synthetic "
 "member of group 18."
 msgstr ""
+"Oganesson ist ein chemisches Element und weist Stand 2025 die höchste "
+"nachgewiesene Ordnungszahl 118 auf. Sein Elementsymbol ist Og. Es steht im "
+"Periodensystem der Elemente aufgrund seiner Ordnungszahl in der 18. IUPAC-"
+"Gruppe bzw. in der 8. Hauptgruppe und gehört damit formal zu den Edelgasen. "
+"Ob sich Oganesson wie ein Edelgas verhält, ist unbekannt. Möglicherweise "
+"sind seine chemischen Eigenschaften gar nicht definiert, weil die Atomkerne "
+"zerfallen, bevor sich eine Elektronenkonfiguration ausbildet."
 
 #: src/periodic_table_data.py:6317
 msgid "Ununennium"
-msgstr ""
+msgstr "Ununennium"
 
 #: src/periodic_table_data.py:6321
 msgid "unknown, but predicted to be an alkali metal"
-msgstr ""
+msgstr "Unbekannt; laut Vorhersage Alkalimetall"
 
 #: src/periodic_table_data.py:6331
 msgid "https://en.wikipedia.org/wiki/Ununennium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Ununennium"
 
 #: src/periodic_table_data.py:6335
 msgid ""
@@ -2898,3 +2941,18 @@ msgid ""
 "of the elements, it is expected to be an s-block element, an alkali metal, "
 "and the first element in the eighth period."
 msgstr ""
+"Ununennium ist ein derzeit hypothetisches chemisches Element mit der "
+"Ordnungszahl 119.\n"
+"\n"
+"Im Periodensystem steht es zwischen dem 118Oganesson (2006 erstmals "
+"synthetisiert) und dem hypothetischen 120Unbinilium. Das Element kommt in "
+"der Natur nicht vor, es könnte nur zukünftig durch Kernreaktion hergestellt "
+"werden.\n"
+"\n"
+"Im erweiterten Periodensystem (es liegt außerhalb des „normalen“ "
+"Periodensystems) gehört es formal zu den Alkalimetallen und zu den "
+"Transactinoiden. Der Name ist der temporäre systematische IUPAC-Name und "
+"steht für die drei Ziffern (Un-un-enn-ium) der Ordnungszahl. Des Weiteren "
+"würde mit ihm die bisher unerforschte 8. Periode beginnen. Im Periodensystem "
+"der Elemente wird erwartet, dass es ein s-Block-Element, ein Alkalimetall "
+"und das erste Element der achten Periode ist. "
