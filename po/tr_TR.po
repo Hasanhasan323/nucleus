@@ -7,11 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-<<<<<<< HEAD
-"POT-Creation-Date: 2025-09-17 10:29+0200\n"
-=======
 "POT-Creation-Date: 2025-09-18 13:12+0300\n"
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 "PO-Revision-Date: 2025-08-25 10:56+0300\n"
 "Last-Translator: Erdem Uygun <uygun.erdem@proton.me>\n"
 "Language-Team: Turkish <gnome-turk@gnome.org>\n"
