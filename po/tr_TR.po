@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-18 13:12+0300\n"
+"POT-Creation-Date: 2025-09-24 12:27+0200\n"
 "PO-Revision-Date: 2025-08-25 10:56+0300\n"
 "Last-Translator: Erdem Uygun <uygun.erdem@proton.me>\n"
 "Language-Team: Turkish <gnome-turk@gnome.org>\n"
@@ -856,20 +856,12 @@ msgstr "gümüşi beyaz"
 #: src/periodic_table_data.py:2466 src/periodic_table_data.py:2517
 #: src/periodic_table_data.py:2566 src/periodic_table_data.py:2615
 #: src/periodic_table_data.py:2663 src/periodic_table_data.py:2712
-<<<<<<< HEAD
-#: src/periodic_table_data.py:3935 src/periodic_table_data.py:3986
-#: src/periodic_table_data.py:4035 src/periodic_table_data.py:4084
-#: src/periodic_table_data.py:4135 src/periodic_table_data.py:4184
-#: src/periodic_table_data.py:4233 src/periodic_table_data.py:4282
-#: src/periodic_table_data.py:4331 src/periodic_table_data.py:5569
-=======
 #: src/periodic_table_data.py:3883 src/periodic_table_data.py:3935
 #: src/periodic_table_data.py:3986 src/periodic_table_data.py:4035
 #: src/periodic_table_data.py:4084 src/periodic_table_data.py:4135
 #: src/periodic_table_data.py:4184 src/periodic_table_data.py:4233
 #: src/periodic_table_data.py:4282 src/periodic_table_data.py:4331
 #: src/periodic_table_data.py:5517 src/periodic_table_data.py:5569
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 #: src/periodic_table_data.py:5621 src/periodic_table_data.py:5671
 #: src/periodic_table_data.py:5721 src/periodic_table_data.py:5771
 #: src/periodic_table_data.py:5971
@@ -1486,7 +1478,6 @@ msgstr "parlak beyaz metal"
 msgid "https://en.wikipedia.org/wiki/Silver"
 msgstr "https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9F"
 
-<<<<<<< HEAD
 #: src/periodic_table_data.py:2677
 msgid ""
 "Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, Latin:"
@@ -1498,8 +1489,6 @@ msgid ""
 "such as argentite and chlorargyrite."
 msgstr ""
 
-=======
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 #: src/periodic_table_data.py:2708
 msgid "Cadmium"
 msgstr "Kadmiyum"
@@ -1729,10 +1718,6 @@ msgstr "Lantan"
 #: src/periodic_table_data.py:3577 src/periodic_table_data.py:3628
 #: src/periodic_table_data.py:3679 src/periodic_table_data.py:3730
 #: src/periodic_table_data.py:3781 src/periodic_table_data.py:3832
-<<<<<<< HEAD
-#: src/periodic_table_data.py:3883
-=======
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 msgid "lanthanide"
 msgstr "lantanit"
 
@@ -2166,7 +2151,6 @@ msgstr "gümüşi, mavimsi tonlu"
 msgid "https://en.wikipedia.org/wiki/Osmium"
 msgstr "https://tr.wikipedia.org/wiki/Osmiyum"
 
-<<<<<<< HEAD
 #: src/periodic_table_data.py:4149
 msgid ""
 "Osmium (from Greek osme (ὀσμή) meaning \"smell\") is a chemical element with "
@@ -2176,8 +2160,6 @@ msgid ""
 "element, with a density of 22.59 g/cm3."
 msgstr ""
 
-=======
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 #: src/periodic_table_data.py:4180
 msgid "Iridium"
 msgstr "İridyum"
@@ -2215,7 +2197,6 @@ msgstr "Platin"
 msgid "https://en.wikipedia.org/wiki/Platinum"
 msgstr "https://tr.wikipedia.org/wiki/Platin"
 
-<<<<<<< HEAD
 #: src/periodic_table_data.py:4247
 #, fuzzy
 msgid ""
@@ -2228,8 +2209,6 @@ msgstr ""
 "elementtir. Gümüşi beyaz renkte, dövülebilir ve sünek bir nadir toprak "
 "metalidir. Doğada yalnızca bileşik (tuz) halinde bulunur."
 
-=======
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 #: src/periodic_table_data.py:4278
 msgid "Gold"
 msgstr "Altın"
@@ -2497,10 +2476,6 @@ msgstr "Aktinyum"
 #: src/periodic_table_data.py:5207 src/periodic_table_data.py:5258
 #: src/periodic_table_data.py:5309 src/periodic_table_data.py:5361
 #: src/periodic_table_data.py:5413 src/periodic_table_data.py:5465
-<<<<<<< HEAD
-#: src/periodic_table_data.py:5517
-=======
->>>>>>> 5c39d7292219853f56096fdcfac6a5f1a3861bb5
 msgid "actinide"
 msgstr "aktinit"
 
