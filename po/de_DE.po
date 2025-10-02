@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-18 13:12+0300\n"
+"POT-Creation-Date: 2025-09-24 12:27+0200\n"
 "PO-Revision-Date: 2025-08-23 12:25+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 48.0\n"
+"X-Generator: Gtranslator 49.0\n"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
@@ -31,7 +31,7 @@ msgstr "Periodensystem;Elemente;Chemie;Atom"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
 msgid "Browse the chemical elements"
-msgstr ""
+msgstr "Durchsuche die chemischen Elemente"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
 msgid ""
@@ -40,6 +40,10 @@ msgid ""
 "representation. There is also search functionality which gives you the "
 "elements in a list for efficient viewing"
 msgstr ""
+"Nucleus zeigt das Periodensystem der Elemente und verschiedene Eigenschaften "
+"der Elemente, teils auch visuell, an. Weiterhin gibt es eine Suche, die es "
+"ermöglicht Elemente zu finden, oder auf kleinen Bildschirmen als Ersatz für "
+"das Periodensystem dienen kann."
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
 msgid "Lo"
@@ -127,7 +131,7 @@ msgstr "Physikalische Eigenschaften"
 
 #: src/ui/element-info.blp:99
 msgid "Atomic Properties"
-msgstr ""
+msgstr "Atomare Eigenschaften"
 
 #: src/ui/element-info.blp:110
 msgid "Protons"
@@ -334,6 +338,18 @@ msgid ""
 "the noble gas group in the periodic table. Its boiling and melting points "
 "are the lowest among all the elements."
 msgstr ""
+"Helium (von altgriechisch ἥλιος hélios, deutsch ‚Sonne‘) ist ein chemisches "
+"Element und hat die Ordnungszahl 2. Sein Elementsymbol ist He. Im "
+"Periodensystem steht es in der 18. IUPAC-Gruppe, der früheren VIII. "
+"Hauptgruppe und zählt damit zu den Edelgasen. Es ist ein farbloses, "
+"geruchloses, geschmacksneutrales und ungiftiges Gas.\n"
+"Helium bleibt bis zu sehr tiefen Temperaturen gasförmig, erst nahe dem "
+"absoluten Nullpunkt wird es flüssig. Es ist die einzige Substanz, die selbst "
+"am absoluten Nullpunkt (0 K bzw. −273,15 °C) unter Normaldruck nicht fest "
+"wird. Neben Neon ist Helium das einzige Element, für welches selbst unter "
+"Extrembedingungen bis jetzt keine Verbindungen nachgewiesen werden konnten, "
+"die nicht sofort nach der Bildung zerfallen sind. Helium kommt nur atomar "
+"vor. "
 
 #: src/periodic_table_data.py:91
 msgid "Lithium"
@@ -341,7 +357,7 @@ msgstr "Lithium"
 
 #: src/periodic_table_data.py:92
 msgid "silvery-white"
-msgstr ""
+msgstr "silbrig-weiß"
 
 #: src/periodic_table_data.py:95 src/periodic_table_data.py:491
 #: src/periodic_table_data.py:959 src/periodic_table_data.py:2114
@@ -353,13 +369,32 @@ msgstr "Alkalimetall"
 msgid "https://en.wikipedia.org/wiki/Lithium"
 msgstr "https://de.wikipedia.org/wiki/Lithium"
 
+#: src/periodic_table_data.py:109
+msgid ""
+"Lithium (from Greek:λίθος lithos, \"stone\") is a chemical element with the "
+"symbol Li and atomic number 3. It is a soft, silver-white metal belonging to "
+"the alkali metal group of chemical elements. Under standard conditions it is "
+"the lightest metal and the least dense solid element."
+msgstr ""
+"Lithium (von altgriechisch λίθος líthos, deutsch ‚Stein‘, Aussprache "
+"[ˈliːtsi̯ʊm] oder [ˈliːti̯ʊm]) ist ein chemisches Element mit dem Symbol Li "
+"und der Ordnungszahl 3. Es ist ein Element der 1. IUPAC-Gruppe, der Gruppe "
+"der Alkalimetalle, und gehört zur zweiten Periode des Periodensystems der "
+"Elemente. Lithium ist ein Leichtmetall und besitzt die geringste Dichte der "
+"unter Standardbedingungen festen Elemente.\n"
+"\n"
+"Lithium kommt in der Natur aufgrund seiner hohen Reaktivität nicht elementar "
+"vor. Bei Raumtemperatur ist es nur in völlig trockener Luft über längere "
+"Zeit stabil, reagiert aber langsam zu Lithiumnitrid (Li3N). In feuchter Luft "
+"bildet sich an der Oberfläche schnell eine mattgraue Lithiumhydroxid-Schicht."
+
 #: src/periodic_table_data.py:137
 msgid "Beryllium"
 msgstr "Beryllium"
 
 #: src/periodic_table_data.py:138
 msgid "white-gray metallic"
-msgstr ""
+msgstr "weiß-grau metallisch"
 
 #: src/periodic_table_data.py:141 src/periodic_table_data.py:546
 #: src/periodic_table_data.py:1023 src/periodic_table_data.py:2170
@@ -369,7 +404,7 @@ msgstr "Erdalkalimetall"
 
 #: src/periodic_table_data.py:151
 msgid "https://en.wikipedia.org/wiki/Beryllium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Beryllium"
 
 #: src/periodic_table_data.py:155
 msgid ""
@@ -378,6 +413,11 @@ msgid ""
 "the universe. It is a divalent element which occurs naturally only in "
 "combination with other elements in minerals."
 msgstr ""
+"Beryllium ist ein chemisches Element mit dem Symbol Be und der Ordnungszahl "
+"4. Sein Name leitet sich ab vom Mineral Beryll, einem berylliumhaltigen "
+"Edelstein. Beryllium gehört zu den seltener vorkommenden Metallen.\n"
+"Im Periodensystem steht Beryllium in der zweiten Hauptgruppe (2. IUPAC-"
+"Gruppe) und zählt daher zu den Erdalkalimetallen."
 
 #: src/periodic_table_data.py:184
 msgid "Boron"
@@ -396,7 +436,7 @@ msgstr "Halbmetall"
 
 #: src/periodic_table_data.py:198
 msgid "https://en.wikipedia.org/wiki/Boron"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Bor"
 
 #: src/periodic_table_data.py:202
 msgid ""
@@ -406,6 +446,13 @@ msgid ""
 "the Earth's crust. Boron is concentrated on Earth by the water-solubility of "
 "its more common naturally occurring compounds, the borate minerals."
 msgstr ""
+"Bor ist ein chemisches Element mit dem Symbol B und der Ordnungszahl 5. Im "
+"Periodensystem steht es in der 3. Hauptgruppe, bzw. der 13. IUPAC-Gruppe, "
+"der Borgruppe, sowie der zweiten Periode. Das dreiwertige, seltene "
+"Halbmetall kommt in Form seiner Sauerstoffverbindungen als Borax und Kernit "
+"in einigen abbauwürdigen Lagerstätten vor. Bor existiert in mehreren "
+"Modifikationen: Amorphes Bor ist ein braunes Pulver, von kristallinem Bor "
+"sind mehrere allotrope Modifikationen bekannt."
 
 #: src/periodic_table_data.py:232
 msgid "Carbon"
@@ -419,6 +466,20 @@ msgstr ""
 #: src/periodic_table_data.py:246
 msgid "https://en.wikipedia.org/wiki/Carbon"
 msgstr "https://de.wikipedia.org/wiki/Kohlenstoff"
+
+#: src/periodic_table_data.py:250
+msgid ""
+"Carbon (from Latin:carbo \"coal\") is a chemical element with symbol C and "
+"atomic number 6. On the periodic table, it is the first (row 2) of six "
+"elements in column (group) 14, which have in common the composition of their "
+"outer electron shell. It is nonmetallic and tetravalent—making four "
+"electrons available to form covalent chemical bonds."
+msgstr ""
+"Kohlenstoff (von urgerm. kul-a-, kul-ō(n)- ,Kohle‘) oder Carbon (von lat. "
+"carbō ,Holzkohle‘, latinisiert Carboneum oder Carbonium) ist ein chemisches "
+"Element mit dem Elementsymbol C und der Ordnungszahl 6. Im Periodensystem "
+"steht es in der vierten Hauptgruppe bzw. der 14. IUPAC-Gruppe oder "
+"Kohlenstoffgruppe sowie der zweiten Periode. "
 
 #: src/periodic_table_data.py:281
 msgid "Nitrogen"
@@ -508,11 +569,11 @@ msgstr "Neon"
 msgid ""
 "colorless gas exhibiting an orange-red glow when placed in a high voltage "
 "electric field"
-msgstr ""
+msgstr "farbloses gas; leuchtet in einem Hochspannungsfeld orange-rot"
 
 #: src/periodic_table_data.py:448
 msgid "https://en.wikipedia.org/wiki/Neon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Bor"
 
 #: src/periodic_table_data.py:452
 msgid ""
@@ -521,6 +582,19 @@ msgid ""
 "inert monatomic gas under standard conditions, with about two-thirds the "
 "density of air."
 msgstr ""
+"Neon (griechisch νέος néos, deutsch ‚neu‘) ist ein chemisches Element mit "
+"dem Elementsymbol Ne und der Ordnungszahl 10.\n"
+"\n"
+"Im Periodensystem steht es in der 8. Hauptgruppe, bzw. der 18. IUPAC-Gruppe "
+"und zählt daher zu den Edelgasen. Wie die anderen Edelgase ist es ein "
+"farbloses, äußerst reaktionsträges, einatomiges Gas. In vielen Eigenschaften "
+"wie Schmelz- und Siedepunkt oder Dichte steht es zwischen dem leichteren "
+"Helium und dem schwereren Argon.\n"
+"\n"
+"Im Universum gehört Neon zu den häufigsten Elementen, auf der Erde ist es "
+"dagegen relativ selten, da wie bei Helium ein großer Teil des Gases in das "
+"Weltall entwichen ist. Vorwiegend ist es in der Erdatmosphäre zu finden, nur "
+"geringe Mengen sind in Gesteinen eingeschlossen. "
 
 #: src/periodic_table_data.py:487
 msgid "Sodium"
@@ -529,7 +603,7 @@ msgstr "Natrium"
 #: src/periodic_table_data.py:488 src/periodic_table_data.py:2514
 #: src/periodic_table_data.py:2563 src/periodic_table_data.py:4738
 msgid "silvery white metallic"
-msgstr ""
+msgstr "silbrig weiß metallisch"
 
 #: src/periodic_table_data.py:501
 msgid "https://en.wikipedia.org/wiki/Sodium"
@@ -559,7 +633,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:556
 msgid "https://en.wikipedia.org/wiki/Magnesium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Magnesium"
 
 #: src/periodic_table_data.py:560
 msgid ""
@@ -570,6 +644,13 @@ msgid ""
 "electron shell producing a similar crystal structure. Magnesium is the ninth "
 "most abundant element in the universe."
 msgstr ""
+"Magnesium ist ein chemisches Element mit dem Elementsymbol Mg (Alchemie: ⚩) "
+"und der Ordnungszahl 12. Im Periodensystem der Elemente steht es in der "
+"zweiten Hauptgruppe bzw. der 2. IUPAC-Gruppe und gehört damit zu den "
+"Erdalkalimetallen.\n"
+"\n"
+"Magnesium ist eines der zehn häufigsten Elemente der Erdkruste. Es kommt in "
+"zahlreichen Mineralen, im Meerwasser, sowie im Blattgrün der Pflanzen vor. "
 
 #: src/periodic_table_data.py:598
 msgid "Aluminium"
@@ -577,7 +658,7 @@ msgstr "Aluminium"
 
 #: src/periodic_table_data.py:599
 msgid "silvery gray metallic"
-msgstr ""
+msgstr "silbrig grau metallisch"
 
 #: src/periodic_table_data.py:602 src/periodic_table_data.py:1784
 #: src/periodic_table_data.py:2761 src/periodic_table_data.py:2811
@@ -589,7 +670,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:612
 msgid "https://en.wikipedia.org/wiki/Aluminium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Aluminium"
 
 #: src/periodic_table_data.py:616
 msgid ""
@@ -599,6 +680,14 @@ msgid ""
 "element (after oxygen and silicon), and the most abundant metal, in the "
 "Earth's crust."
 msgstr ""
+"Aluminium ist ein chemisches Element mit dem Elementsymbol Al und der "
+"Ordnungszahl 13.\n"
+"\n"
+"Im Periodensystem gehört Aluminium zur dritten Hauptgruppe und zur 13. IUPAC-"
+"Gruppe, der Borgruppe, die früher als Gruppe der Erdmetalle bezeichnet "
+"wurde. Es gibt zahlreiche Aluminiumverbindungen. Aluminium ist ein silbrig-"
+"weißes Leichtmetall. In der Erdhülle ist es, nach Sauerstoff und Silicium, "
+"das dritthäufigste Element und in der Erdkruste das häufigste Metall."
 
 #: src/periodic_table_data.py:655
 msgid "Silicon"
@@ -610,7 +699,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:669
 msgid "https://en.wikipedia.org/wiki/Silicon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Silicium"
 
 #: src/periodic_table_data.py:673
 msgid ""
@@ -619,6 +708,16 @@ msgid ""
 "below it in the table. Controversy about silicon's character dates to its "
 "discovery."
 msgstr ""
+"Silicium, oder auch Silizium, ist ein chemisches Element mit dem Symbol Si "
+"und der Ordnungszahl 14. Es steht in der 4. Hauptgruppe (Kohlenstoffgruppe), "
+"bzw. der 14. IUPAC-Gruppe, und der 3. Periode des Periodensystems der "
+"Elemente. In der Erdhülle ist es, auf den Massenanteil bezogen, nach "
+"Sauerstoff das zweithäufigste Element.\n"
+"\n"
+"Silicium ist ein klassisches Halbmetall, weist daher sowohl Eigenschaften "
+"von Metallen als auch von Nichtmetallen auf und ist ein Elementhalbleiter. "
+"Reines, elementares Silicium besitzt eine grau-schwarze Farbe und weist "
+"einen typisch metallischen, oftmals bronzenen bis bläulichen Glanz auf. "
 
 #: src/periodic_table_data.py:713
 msgid "Phosphorus"
@@ -630,7 +729,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:727
 msgid "https://en.wikipedia.org/wiki/Phosphorus"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Phosphor"
 
 #: src/periodic_table_data.py:731
 msgid ""
@@ -641,6 +740,11 @@ msgid ""
 "always present in their maximally oxidised state, as inorganic phosphate "
 "rocks."
 msgstr ""
+"Phosphor (von altgriechisch φωσφόρος phōsphóros, deutsch ‚lichttragend; "
+"Lichtträger, auch Lichtbringer‘; vom Leuchten des weißen Phosphors bei der "
+"Reaktion mit Sauerstoff) ist ein chemisches Element mit dem Symbol P und der "
+"Ordnungszahl 15. Im Periodensystem steht es in der fünften Hauptgruppe, bzw. "
+"15. IUPAC-Gruppe oder Stickstoffgruppe. "
 
 #: src/periodic_table_data.py:772
 msgid "Sulfur"
@@ -652,7 +756,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:786
 msgid "https://en.wikipedia.org/wiki/Sulfur"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Schwefel"
 
 #: src/periodic_table_data.py:790
 msgid ""
@@ -661,6 +765,12 @@ msgid ""
 "Under normal conditions, sulfur atoms form cyclic octatomic molecules with "
 "chemical formula S8."
 msgstr ""
+"Schwefel (lateinisch sulpur und gräzisiert Sulphur bzw. Sulfur) ist ein "
+"chemisches Element mit dem Elementsymbol S und der Ordnungszahl 16. Er zählt "
+"zu den Chalkogenen in der sechzehnten Gruppe des Periodensystems. In der "
+"Häufigkeit der in der Lithosphäre vorkommenden Elemente steht er an 16. "
+"Stelle. Elementarer Schwefel ist ein bei 25 °C gelber, nichtmetallischer "
+"Feststoff, der eine Vielzahl allotroper Modifikationen bildet."
 
 #: src/periodic_table_data.py:832
 msgid "Chlorine"
@@ -672,7 +782,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:846
 msgid "https://en.wikipedia.org/wiki/Chlorine"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Chlor"
 
 #: src/periodic_table_data.py:850
 msgid ""
@@ -680,6 +790,20 @@ msgid ""
 "has a relative atomic mass of 35.5. Chlorine is in the halogen group (17) "
 "and is the second lightest halogen following fluorine."
 msgstr ""
+"Chlor [kloːɐ̯] ist ein chemisches Element mit dem Symbol Cl und der "
+"Ordnungszahl 17. Im Periodensystem der Elemente steht es in der 7. "
+"Hauptgruppe und gehört damit zusammen mit Fluor, Brom, Iod, Astat und "
+"Tenness zur 17. IUPAC-Gruppe, den Halogenen. Elementares Chlor liegt unter "
+"Normalbedingungen in Form des zweiatomigen Moleküls Cl2 gasförmig vor. Es "
+"ist eines der reaktivsten Elemente und reagiert mit fast allen anderen "
+"Elementen und vielen Verbindungen. Die hohe Reaktivität bedingt auch die "
+"Giftigkeit des elementaren Chlors. Der Name des Elementes leitet sich vom "
+"altgriechischen χλωρός chlōrós („hellgrün“) ab. Dieser Name wurde nach der "
+"typischen gelbgrünen Farbe des Chlorgases gewählt.\n"
+"\n"
+"In der Natur kommt Chlor nicht elementar, sondern nur gebunden in "
+"verschiedenen Verbindungen vor. Die wichtigsten Verbindungen sind die "
+"Chloride, in denen Chlor in Form des Anions Cl− auftritt."
 
 #: src/periodic_table_data.py:893
 msgid "Argon"
@@ -693,7 +817,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:907
 msgid "https://en.wikipedia.org/wiki/Argon"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Argon"
 
 #: src/periodic_table_data.py:911
 msgid ""
@@ -706,18 +830,29 @@ msgid ""
 "dioxide (400 ppmv), and more than 500 times as abundant as the next most "
 "common noble gas, neon (18 ppmv)."
 msgstr ""
+"Argon (altgriechisch ἀργός argós „untätig, träge“) ist ein chemisches "
+"Element mit dem Symbol Ar (bis 1957 nur A) und der Ordnungszahl 18. Im "
+"Periodensystem steht es in der 8. Hauptgruppe bzw. der 18. IUPAC-Gruppe und "
+"zählt daher zu den Edelgasen. Wie die anderen Edelgase ist es ein farbloses, "
+"äußerst reaktionsträges, einatomiges Gas. In vielen Eigenschaften wie "
+"Schmelz- und Siedepunkt oder Dichte steht es zwischen dem leichteren Neon "
+"und dem schwereren Krypton.\n"
+"\n"
+"Argon ist das häufigste auf der Erde vorkommende Edelgas, der Anteil an der "
+"Atmosphäre beträgt etwa 0,934 %. Damit ist Argon der dritthäufigste "
+"Bestandteil der Erdatmosphäre."
 
 #: src/periodic_table_data.py:955
 msgid "Potassium"
-msgstr ""
+msgstr "Kalium"
 
 #: src/periodic_table_data.py:956 src/periodic_table_data.py:3778
 msgid "silvery gray"
-msgstr ""
+msgstr "silbrig grau"
 
 #: src/periodic_table_data.py:969
 msgid "https://en.wikipedia.org/wiki/Potassium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Kalium"
 
 #: src/periodic_table_data.py:973
 msgid ""
@@ -729,14 +864,25 @@ msgid ""
 "give up to create an atom with a positive charge - a cation, and combine "
 "with anions to form salts."
 msgstr ""
+"Kalium (lateinisch, von arabisch القلية, DMG al-qalya ‚Pflanzenasche‘) ist "
+"ein chemisches Element mit dem Elementsymbol K (früher vereinzelt auch Ka) "
+"und der Ordnungszahl 19. Im Periodensystem steht es in der ersten "
+"Hauptgruppe bzw. der 1. IUPAC-Gruppe und zählt zu den Alkalimetallen.\n"
+"\n"
+"In reiner Form ist Kalium ein silbergraues, sehr reaktives, sehr weiches, "
+"duktiles und ätzendes Metall. Durch Oxidation kann es bläulich oder gelblich "
+"aussehen. Kalium ist das siebthäufigste Element in der Erdhülle und kommt in "
+"zahlreichen Mineralen vor. Aufgrund seiner enormen Reaktionsfreudigkeit ist "
+"es in reiner Form in der Natur überhaupt nicht anzutreffen, auch wird es "
+"deshalb meistens in Mineralöl aufbewahrt. "
 
 #: src/periodic_table_data.py:1019
 msgid "Calcium"
-msgstr "Kalzium"
+msgstr "Calzium"
 
 #: src/periodic_table_data.py:1033
 msgid "https://en.wikipedia.org/wiki/Calcium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Calcium"
 
 #: src/periodic_table_data.py:1037
 msgid ""
@@ -746,10 +892,21 @@ msgid ""
 "ion in seawater by both molarity and mass, after sodium, chloride, "
 "magnesium, and sulfate."
 msgstr ""
+"Calcium (eingedeutscht Kalzium geschrieben) ist ein chemisches Element mit "
+"dem Elementsymbol Ca und der Ordnungszahl 20. Im Periodensystem steht es in "
+"der zweiten Hauptgruppe bzw. der 2. IUPAC-Gruppe und zählt daher zu den "
+"Erdalkalimetallen. Die Schreibweise Calcium entspricht der IUPAC-Norm und "
+"gilt als fachsprachlich.\n"
+"\n"
+"Elementares Calcium ist ein glänzend silberweißes, weiches und duktiles "
+"Metall. In der Erdhülle kommt Calcium nur in gebundener Form vor und ist, "
+"auf den Massenanteil (ppmw) bezogen, nach Sauerstoff, Silicium, Aluminium "
+"und Eisen das fünfthäufigste Element. Auch ist es das häufigste Metall im "
+"menschlichen Körper. "
 
 #: src/periodic_table_data.py:1084
 msgid "Scandium"
-msgstr ""
+msgstr "Scandium"
 
 #: src/periodic_table_data.py:1085 src/periodic_table_data.py:2224
 #: src/periodic_table_data.py:2282 src/periodic_table_data.py:2612
@@ -761,7 +918,7 @@ msgstr ""
 #: src/periodic_table_data.py:4181 src/periodic_table_data.py:4230
 #: src/periodic_table_data.py:4378 src/periodic_table_data.py:5102
 msgid "silvery white"
-msgstr ""
+msgstr "silbrig weiß"
 
 #: src/periodic_table_data.py:1088 src/periodic_table_data.py:1154
 #: src/periodic_table_data.py:1221 src/periodic_table_data.py:1289
@@ -787,7 +944,7 @@ msgstr "Übergangsmetall"
 
 #: src/periodic_table_data.py:1098
 msgid "https://en.wikipedia.org/wiki/Scandium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Scandium"
 
 #: src/periodic_table_data.py:1102
 msgid ""
@@ -797,6 +954,14 @@ msgid ""
 "lanthanoids. It was discovered in 1879 by spectral analysis of the minerals "
 "euxenite and gadolinite from Scandinavia."
 msgstr ""
+"Scandium (von lat. Scandia „Skandinavien“; auch Skandium) ist ein chemisches "
+"Element mit dem Symbol Sc und der Ordnungszahl 21. Im Periodensystem steht "
+"es in der 3. Nebengruppe, bzw. der 3. IUPAC-Gruppe oder Scandiumgruppe. Es "
+"ist das erste der Übergangsmetalle und wird auch den Metallen der Seltenen "
+"Erden zugerechnet.\n"
+"\n"
+"Scandium ist ein silbrig-weißes, seltenes, weiches Leichtmetall. Es hat nur "
+"wenige Anwendungen, hauptsächlich wird es für Legierungen verwendet. "
 
 #: src/periodic_table_data.py:1150
 msgid "Titanium"
@@ -804,11 +969,11 @@ msgstr "Titan"
 
 #: src/periodic_table_data.py:1151
 msgid "silvery grey-white metallic"
-msgstr ""
+msgstr "silbrig grau-weiß metallisch"
 
 #: src/periodic_table_data.py:1164
 msgid "https://en.wikipedia.org/wiki/Titanium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Titan_(Element)"
 
 #: src/periodic_table_data.py:1168
 msgid ""
@@ -817,10 +982,20 @@ msgid ""
 "strength. It is highly resistant to corrosion in sea water, aqua regia and "
 "chlorine."
 msgstr ""
+"Titan ist ein chemisches Element mit dem Elementsymbol Ti und der "
+"Ordnungszahl 22. Es gehört zu den Übergangsmetallen und steht im "
+"Periodensystem in der 4. Nebengruppe (4. IUPAC-Gruppe) oder Titangruppe. Das "
+"Metall ist weiß-metallisch glänzend, hat eine geringe Dichte, ist "
+"korrosions- und temperaturbeständig sowie mechanisch fest und duktil.\n"
+"\n"
+"Titan wird heute üblicherweise zu den Leichtmetallen gezählt. Mit einer "
+"Dichte von 4,50 g/cm3 bei Raumtemperatur ist es das schwerste Element dieser "
+"Kategorie und liegt damit nahe an der heute meist verwendeten Grenze "
+"zwischen Leicht- und Schwermetallen von 5 g/cm3. "
 
 #: src/periodic_table_data.py:1217
 msgid "Vanadium"
-msgstr ""
+msgstr "Vanadium"
 
 #: src/periodic_table_data.py:1218
 msgid "blue-silver-grey metal"
@@ -828,7 +1003,7 @@ msgstr "blau-silber-graues Metall"
 
 #: src/periodic_table_data.py:1231
 msgid "https://en.wikipedia.org/wiki/Vanadium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Vanadium"
 
 #: src/periodic_table_data.py:1235
 msgid ""
@@ -838,6 +1013,14 @@ msgid ""
 "artificially, the formation of an oxide layer stabilizes the free metal "
 "somewhat against further oxidation."
 msgstr ""
+"Vanadium, veraltet auch Vanadin, ist ein chemisches Element mit dem Symbol V "
+"und der Ordnungszahl 23. Es ist ein stahlgraues, bläulich schimmerndes, in "
+"reinem Zustand sehr weiches Übergangsmetall. Im Periodensystem bildet das "
+"Metall zusammen mit den schwereren Niob, Tantal und Dubnium die 5. IUPAC-"
+"Gruppe oder Vanadiumgruppe. Der Großteil des Vanadiums wird als sogenanntes "
+"Ferrovanadium in der Stahlherstellung eingesetzt. Der Zusatz von Vanadium in "
+"Chrom-Vanadium-Stählen führt zu einer Erhöhung der Zähigkeit und damit zu "
+"einer erhöhten Widerstandsfähigkeit des Stahls. "
 
 #: src/periodic_table_data.py:1285
 msgid "Chromium"
@@ -850,7 +1033,7 @@ msgstr "silber metallisch"
 
 #: src/periodic_table_data.py:1299
 msgid "https://en.wikipedia.org/wiki/Chromium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Chrom"
 
 #: src/periodic_table_data.py:1303
 msgid ""
@@ -859,6 +1042,12 @@ msgid ""
 "brittle metal which takes a high polish, resists tarnishing, and has a high "
 "melting point."
 msgstr ""
+"Chrom (altgriechisch χρῶμα chrṓma, deutsch ‚Farbe‘) ist ein chemisches "
+"Element mit dem Elementsymbol Cr und der Ordnungszahl 24. Es zählt zu den "
+"Übergangsmetallen, im Periodensystem steht es in der 6. Nebengruppe (6. "
+"IUPAC-Gruppe) oder Chromgruppe. Die Verbindungen von Chrom haben viele "
+"verschiedene Farben und werden oft als Pigmente in Farben und Lacken "
+"verwendet. "
 
 #: src/periodic_table_data.py:1354
 msgid "Manganese"
@@ -866,7 +1055,7 @@ msgstr "Mangan"
 
 #: src/periodic_table_data.py:1368
 msgid "https://en.wikipedia.org/wiki/Manganese"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Mangan"
 
 #: src/periodic_table_data.py:1372
 msgid ""
@@ -875,6 +1064,10 @@ msgid ""
 "iron, and in many minerals. Manganese is a metal with important industrial "
 "metal alloy uses, particularly in stainless steels."
 msgstr ""
+"Mangan [maŋˈɡaːn] ist ein chemisches Element mit dem Elementsymbol Mn und "
+"der Ordnungszahl 25. Im Periodensystem steht es in der 7. Nebengruppe (7. "
+"IUPAC-Gruppe), der Mangangruppe. Mangan ist ein silberweißes, hartes, sehr "
+"sprödes Übergangsmetall, das in manchen Eigenschaften dem Eisen ähnelt. "
 
 #: src/periodic_table_data.py:1424
 msgid "Iron"
@@ -882,11 +1075,11 @@ msgstr "Eisen"
 
 #: src/periodic_table_data.py:1425
 msgid "lustrous metallic with a grayish tinge"
-msgstr ""
+msgstr "metallisch glänzend mit einem gräulichen Farbton "
 
 #: src/periodic_table_data.py:1438
 msgid "https://en.wikipedia.org/wiki/Iron"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Eisen"
 
 #: src/periodic_table_data.py:1442
 msgid ""
@@ -894,6 +1087,13 @@ msgid ""
 "number 26. It is a metal in the first transition series. It is by mass the "
 "most common element on Earth, forming much of Earth's outer and inner core."
 msgstr ""
+"Eisen ist ein chemisches Element mit dem Symbol Fe (für lateinisch ferrum "
+"‚Eisen‘) und der Ordnungszahl 26. Es gehört zu den Übergangsmetallen, die im "
+"Periodensystem die 8. Nebengruppe (Eisen-Platin-Gruppe), nach der neuen "
+"IUPAC­-Zählung die Gruppe 8 (Eisengruppe) bilden. Eisen ist, auf den "
+"Massenanteil (ppmw) bezogen, nach Sauerstoff, Silicium und Aluminium das "
+"vierthäufigste Element in der Erdkruste und nach Aluminium das häufigste "
+"Metall. "
 
 #: src/periodic_table_data.py:1495
 msgid "Cobalt"
@@ -901,11 +1101,11 @@ msgstr "Kobalt"
 
 #: src/periodic_table_data.py:1496
 msgid "hard lustrous gray metal"
-msgstr ""
+msgstr "stahlgrauer metallisch glänzender Feststoff"
 
 #: src/periodic_table_data.py:1509
 msgid "https://en.wikipedia.org/wiki/Cobalt"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Cobalt"
 
 #: src/periodic_table_data.py:1513
 msgid ""
@@ -915,6 +1115,15 @@ msgid ""
 "free element, produced by reductive smelting, is a hard, lustrous, silver-"
 "gray metal."
 msgstr ""
+"Cobalt (chemische Fachsprache; lateinisch cobaltum, standardsprachlich "
+"Kobalt; vom Erstbeschreiber Georg Brandt (1694–1768) nach dem Kobalterz als "
+"Ausgangsmaterial Cobalt Rex benannt) ist ein chemisches Element mit dem "
+"Elementsymbol Co und der Ordnungszahl 27. Es steht in der 9. Gruppe bzw. "
+"Cobaltgruppe des Periodensystems. In der älteren Zählweise zählt es zur 8. "
+"Nebengruppe oder Eisen-Platin-Gruppe.\n"
+"\n"
+"Cobalt ist ein silbergraues, hartes und eher sprödes Metall, welches bereits "
+"seit 1739 bekannt ist."
 
 #: src/periodic_table_data.py:1567
 msgid "Nickel"
@@ -926,7 +1135,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1581
 msgid "https://en.wikipedia.org/wiki/Nickel"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Nickel"
 
 #: src/periodic_table_data.py:1585
 msgid ""
@@ -934,6 +1143,15 @@ msgid ""
 "silvery-white lustrous metal with a slight golden tinge. Nickel belongs to "
 "the transition metals and is hard and ductile."
 msgstr ""
+"Nickel ist ein chemisches Element mit dem Elementsymbol Ni und der "
+"Ordnungszahl 28. Es zählt zu den Übergangsmetallen, im Periodensystem steht "
+"es nach der älteren Zählweise in der 8. Nebengruppe oder Eisen-Platin-"
+"Gruppe, nach der neueren in der Gruppe 10 oder Nickelgruppe.\n"
+"\n"
+"Es ist ein silbriges, duktiles, ferromagnetisches Metall mit einem "
+"messingartigen Schimmer. Es ist bereits seit 1751 bekannt. Das Metall hat "
+"viele Anwendungen, hauptsächlich wird es für Legierungen genutzt. Es ist "
+"unter anderem ein wichtiger Bestandteil von Edelstahl."
 
 #: src/periodic_table_data.py:1640
 msgid "Copper"
@@ -941,11 +1159,11 @@ msgstr "Kupfer"
 
 #: src/periodic_table_data.py:1641
 msgid "red-orange metallic luster"
-msgstr ""
+msgstr "rotbrauner, metallischer Feststoff"
 
 #: src/periodic_table_data.py:1654
 msgid "https://en.wikipedia.org/wiki/Copper"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Kupfer"
 
 #: src/periodic_table_data.py:1658
 msgid ""
@@ -954,6 +1172,17 @@ msgid ""
 "and electrical conductivity. A freshly exposed surface of pure copper has a "
 "reddish-orange color."
 msgstr ""
+"Kupfer (lateinisch cuprum) ist ein chemisches Element mit dem Elementsymbol "
+"Cu und der Ordnungszahl 29. Es ist ein Übergangsmetall, im Periodensystem "
+"steht es in der 4. Periode und der 1. Nebengruppe (nach neuer Zählung Gruppe "
+"11) oder Kupfergruppe. Der lateinische Name cuprum ist abgeleitet von (aes) "
+"cyprium „Erz von der griechischen Insel Zypern“, auf der im Altertum Kupfer "
+"gewonnen wurde.\n"
+"\n"
+"Kupfer ist ein rotbraunes, relativ weiches, formbares, korrosionsbeständiges "
+"Halbedelmetall. Es gehört wohl zu den ersten Elementen, die dem Menschen "
+"bekannt sind. Kupfer wird aufgrund seiner hohen elektrischen Leitfähigkeit "
+"für Stromleitungen verwendet."
 
 #: src/periodic_table_data.py:1714
 msgid "Zinc"
@@ -965,7 +1194,7 @@ msgstr "silber-grau"
 
 #: src/periodic_table_data.py:1728
 msgid "https://en.wikipedia.org/wiki/Zinc"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Zink"
 
 #: src/periodic_table_data.py:1732
 msgid ""
@@ -974,6 +1203,16 @@ msgid ""
 "In some respects zinc is chemically similar to magnesium:its ion is of "
 "similar size and its only common oxidation state is +2."
 msgstr ""
+"Zink ist ein chemisches Element mit dem Elementsymbol Zn und der "
+"Ordnungszahl 30. Zink wird zu den Übergangsmetallen gezählt, nimmt aber "
+"darin eine Sonderstellung ein, da es wegen der abgeschlossenen d-Schale in "
+"seinen Eigenschaften eher den Erdalkalimetallen ähnelt. Nach der veralteten "
+"Zählung wird die Zinkgruppe als 2. Nebengruppe bezeichnet (analog zu den "
+"Erdalkalimetallen als 2. Hauptgruppe), nach der aktuellen IUPAC-Nomenklatur "
+"bildet Zink mit Cadmium, Quecksilber und dem ausschließlich in der Forschung "
+"relevanten Copernicium die Gruppe 12. Es ist ein bläulich-weißes sprödes "
+"Metall und wird unter anderem zum Verzinken von Eisen und Stahlteilen sowie "
+"für Regenrinnen verwendet. "
 
 #: src/periodic_table_data.py:1780
 msgid "Gallium"
@@ -981,11 +1220,11 @@ msgstr "Gallium"
 
 #: src/periodic_table_data.py:1781
 msgid "silver-white"
-msgstr ""
+msgstr "silber-weiß"
 
 #: src/periodic_table_data.py:1794
 msgid "https://en.wikipedia.org/wiki/Gallium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Gallium"
 
 #: src/periodic_table_data.py:1798
 msgid ""
@@ -996,6 +1235,10 @@ msgid ""
 "temperatures, and melts at 29.76 °C (85.57 °F) (slightly above room "
 "temperature)."
 msgstr ""
+"Gallium ist ein selten vorkommendes chemisches Element mit dem Elementsymbol "
+"Ga und der Ordnungszahl 31. Im Periodensystem steht es in der 4. Periode und "
+"ist das dritte Element der 3. Hauptgruppe, 13. IUPAC-Gruppe, oder Borgruppe. "
+"Es ist ein silberweißes, leicht zu verflüssigendes Metall."
 
 #: src/periodic_table_data.py:1829
 msgid "Germanium"
@@ -1003,11 +1246,11 @@ msgstr "Germanium"
 
 #: src/periodic_table_data.py:1830
 msgid "grayish-white"
-msgstr ""
+msgstr "gräulich-weiß"
 
 #: src/periodic_table_data.py:1843
 msgid "https://en.wikipedia.org/wiki/Germanium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Germanium"
 
 #: src/periodic_table_data.py:1847
 msgid ""
@@ -1016,6 +1259,15 @@ msgid ""
 "similar to its group neighbors tin and silicon. Purified germanium is a "
 "semiconductor, with an appearance most similar to elemental silicon."
 msgstr ""
+"Germanium (von lateinisch Germania ‚Deutschland‘, nach dem Land, in dem es "
+"zuerst gefunden wurde) ist ein chemisches Element mit dem Elementsymbol Ge "
+"und der Ordnungszahl 32. Im Periodensystem steht es in der 4. Periode und in "
+"der 4. Hauptgruppe (14. IUPAC-Gruppe, p-Block und Kohlenstoffgruppe). Es "
+"wurde erstmals 1886 im Mineral Argyrodit nachgewiesen.\n"
+"\n"
+"Germanium ist ein glänzend graues, hartes, sprödes Halbmetall (manchmal wird "
+"es noch zu den Metallen gezählt). Es ist auf der Erde weit verbreitet, kommt "
+"aber meistens nur in geringen Konzentrationen vor."
 
 #: src/periodic_table_data.py:1879
 msgid "Arsenic"
@@ -1027,7 +1279,7 @@ msgstr "metallisch grau"
 
 #: src/periodic_table_data.py:1893
 msgid "https://en.wikipedia.org/wiki/Arsenic"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Arsen"
 
 #: src/periodic_table_data.py:1897
 msgid ""
@@ -1035,6 +1287,12 @@ msgid ""
 "occurs in many minerals, usually in conjunction with sulfur and metals, and "
 "also as a pure elemental crystal. Arsenic is a metalloid."
 msgstr ""
+"Arsen [aʁˈzeːn] ist ein chemisches Element mit dem Elementsymbol As und der "
+"Ordnungszahl 33. Im Periodensystem der Elemente steht es in der 4. Periode "
+"und der 5. Hauptgruppe, bzw. 15. IUPAC-Gruppe oder Stickstoffgruppe. Arsen "
+"kommt selten gediegen vor, meistens in Form von Sulfiden. Es gehört zu den "
+"Halbmetallen, da es je nach Modifikation metallische oder nichtmetallische "
+"Eigenschaften zeigt. "
 
 #: src/periodic_table_data.py:1930
 msgid "Selenium"
@@ -1046,7 +1304,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:1944
 msgid "https://en.wikipedia.org/wiki/Selenium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Selen"
 
 #: src/periodic_table_data.py:1948
 msgid ""
@@ -1055,6 +1313,13 @@ msgid ""
 "table column-adjacent chalcogen elements sulfur and tellurium. It rarely "
 "occurs in its elemental state in nature, or as pure ore compounds."
 msgstr ""
+"Selen ([zeˈleːn], von altgriechisch σελήνη selḗnē, deutsch ‚Mond‘) ist ein "
+"chemisches Element mit dem Symbol Se und der Ordnungszahl 34. Im "
+"Periodensystem steht es in der 4. Periode sowie der 6. Hauptgruppe, "
+"beziehungsweise der 16. IUPAC-Gruppe und zählt zu den Chalkogenen.\n"
+"\n"
+"Selen ist je nach Modifikation ein Nicht- oder Halbmetall, seine "
+"Eigenschaften ähneln denen von Schwefel und Tellur."
 
 #: src/periodic_table_data.py:1982
 msgid "Bromine"
@@ -1062,6 +1327,14 @@ msgstr "Brom"
 
 #: src/periodic_table_data.py:1996
 msgid "https://en.wikipedia.org/wiki/Bromine"
+msgstr ""
+
+#: src/periodic_table_data.py:2000
+msgid ""
+"Bromine (from Ancient Greek:βρῶμος, brómos, meaning \"stench\") is a "
+"chemical element with symbol Br, and atomic number 35. It is a halogen. The "
+"element was isolated independently by two chemists, Carl Jacob Löwig and "
+"Antoine Jerome Balard, in 1825–1826."
 msgstr ""
 
 #: src/periodic_table_data.py:2035
@@ -1076,9 +1349,19 @@ msgstr ""
 msgid "https://en.wikipedia.org/wiki/Krypton"
 msgstr ""
 
+#: src/periodic_table_data.py:2053
+msgid ""
+"Krypton (from Greek:κρυπτός kryptos \"the hidden one\") is a chemical "
+"element with symbol Kr and atomic number 36. It is a member of group 18 "
+"(noble gases) elements. A colorless, odorless, tasteless noble gas, krypton "
+"occurs in trace amounts in the atmosphere, is isolated by fractionally "
+"distilling liquefied air, and is often used with other rare gases in "
+"fluorescent lamps."
+msgstr ""
+
 #: src/periodic_table_data.py:2110
 msgid "Rubidium"
-msgstr ""
+msgstr "Rubidium"
 
 #: src/periodic_table_data.py:2111
 msgid "grey white"
@@ -1099,7 +1382,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2166
 msgid "Strontium"
-msgstr ""
+msgstr "Strontium"
 
 #: src/periodic_table_data.py:2180
 msgid "https://en.wikipedia.org/wiki/Strontium"
@@ -1115,23 +1398,40 @@ msgstr ""
 
 #: src/periodic_table_data.py:2223
 msgid "Yttrium"
-msgstr ""
+msgstr "Yttrium"
 
 #: src/periodic_table_data.py:2237
 msgid "https://en.wikipedia.org/wiki/Yttrium"
 msgstr ""
 
+#: src/periodic_table_data.py:2241
+msgid ""
+"Yttrium is a chemical element with symbol Y and atomic number 39. It is a "
+"silvery-metallic transition metal chemically similar to the lanthanides and "
+"it has often been classified as a \"rare earth element\". Yttrium is almost "
+"always found combined with the lanthanides in rare earth minerals and is "
+"never found in nature as a free element."
+msgstr ""
+
 #: src/periodic_table_data.py:2281
 msgid "Zirconium"
-msgstr ""
+msgstr "Zirkonium"
 
 #: src/periodic_table_data.py:2295
 msgid "https://en.wikipedia.org/wiki/Zirconium"
 msgstr ""
 
+#: src/periodic_table_data.py:2299
+msgid ""
+"Zirconium is a chemical element with symbol Zr and atomic number 40. The "
+"name of zirconium is taken from the name of the mineral zircon, the most "
+"important source of zirconium. The word zircon comes from the Persian word "
+"zargun زرگون, meaning \"gold-colored\"."
+msgstr ""
+
 #: src/periodic_table_data.py:2333
 msgid "Niobium"
-msgstr ""
+msgstr "Niob"
 
 #: src/periodic_table_data.py:2334
 msgid "gray metallic, bluish when oxidized"
@@ -1152,7 +1452,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2386
 msgid "Molybdenum"
-msgstr ""
+msgstr "Molybdän"
 
 #: src/periodic_table_data.py:2387
 msgid "gray metallic"
@@ -1174,7 +1474,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2462
 msgid "Technetium"
-msgstr ""
+msgstr "Technetium"
 
 #: src/periodic_table_data.py:2463
 msgid "shiny gray metal"
@@ -1195,7 +1495,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2513
 msgid "Ruthenium"
-msgstr ""
+msgstr "Ruthenium"
 
 #: src/periodic_table_data.py:2527
 msgid "https://en.wikipedia.org/wiki/Ruthenium"
@@ -1211,7 +1511,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2562
 msgid "Rhodium"
-msgstr ""
+msgstr "Rhodium"
 
 #: src/periodic_table_data.py:2576
 msgid "https://en.wikipedia.org/wiki/Rhodium"
@@ -1226,7 +1526,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2611
 msgid "Palladium"
-msgstr ""
+msgstr "Palladium"
 
 #: src/periodic_table_data.py:2625
 msgid "https://en.wikipedia.org/wiki/Palladium"
@@ -1243,7 +1543,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2659
 msgid "Silver"
-msgstr ""
+msgstr "Silber"
 
 #: src/periodic_table_data.py:2660
 msgid "lustrous white metal"
@@ -1253,9 +1553,20 @@ msgstr ""
 msgid "https://en.wikipedia.org/wiki/Silver"
 msgstr ""
 
+#: src/periodic_table_data.py:2677
+msgid ""
+"Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, Latin:"
+"argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or "
+"\"shining\") and atomic number 47. A soft, white, lustrous transition metal, "
+"it possesses the highest electrical conductivity, thermal conductivity and "
+"reflectivity of any metal. The metal occurs naturally in its pure, free form "
+"(native silver), as an alloy with gold and other metals, and in minerals "
+"such as argentite and chlorargyrite."
+msgstr ""
+
 #: src/periodic_table_data.py:2708
 msgid "Cadmium"
-msgstr ""
+msgstr "Cadmium"
 
 #: src/periodic_table_data.py:2709
 msgid "silvery bluish-gray metallic"
@@ -1276,7 +1587,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:2757
 msgid "Indium"
-msgstr ""
+msgstr "Indium"
 
 #: src/periodic_table_data.py:2758 src/periodic_table_data.py:2859
 msgid "silvery lustrous gray"
@@ -1784,6 +2095,15 @@ msgstr ""
 msgid "https://en.wikipedia.org/wiki/Osmium"
 msgstr ""
 
+#: src/periodic_table_data.py:4149
+msgid ""
+"Osmium (from Greek osme (ὀσμή) meaning \"smell\") is a chemical element with "
+"symbol Os and atomic number 76. It is a hard, brittle, bluish-white "
+"transition metal in the platinum group that is found as a trace element in "
+"alloys, mostly in platinum ores. Osmium is the densest naturally occurring "
+"element, with a density of 22.59 g/cm3."
+msgstr ""
+
 #: src/periodic_table_data.py:4180
 msgid "Iridium"
 msgstr "Iridium"
@@ -1810,6 +2130,14 @@ msgstr "Platin"
 
 #: src/periodic_table_data.py:4243
 msgid "https://en.wikipedia.org/wiki/Platinum"
+msgstr ""
+
+#: src/periodic_table_data.py:4247
+msgid ""
+"Platinum is a chemical element with symbol Pt and atomic number 78. It is a "
+"dense, malleable, ductile, highly unreactive, precious, gray-white "
+"transition metal. Its name is derived from the Spanish term platina, which "
+"is literally translated into \"little silver\"."
 msgstr ""
 
 #: src/periodic_table_data.py:4278
@@ -2231,7 +2559,7 @@ msgstr "Einsteinium"
 
 #: src/periodic_table_data.py:5306
 msgid "silver-colored"
-msgstr ""
+msgstr "silberfarben"
 
 #: src/periodic_table_data.py:5319
 msgid "https://en.wikipedia.org/wiki/Einsteinium"
@@ -2314,7 +2642,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5565
 msgid "Rutherfordium"
-msgstr ""
+msgstr "Rutherfordium"
 
 #: src/periodic_table_data.py:5579
 msgid "https://en.wikipedia.org/wiki/Rutherfordium"
@@ -2332,7 +2660,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5617
 msgid "Dubnium"
-msgstr ""
+msgstr "Dubnium"
 
 #: src/periodic_table_data.py:5631
 msgid "https://en.wikipedia.org/wiki/Dubnium"
@@ -2364,7 +2692,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5717
 msgid "Bohrium"
-msgstr ""
+msgstr "Bohrium"
 
 #: src/periodic_table_data.py:5731
 msgid "https://en.wikipedia.org/wiki/Bohrium"
@@ -2381,7 +2709,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5767
 msgid "Hassium"
-msgstr ""
+msgstr "Hassium"
 
 #: src/periodic_table_data.py:5781
 msgid "https://en.wikipedia.org/wiki/Hassium"
@@ -2400,7 +2728,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5817
 msgid "Meitnerium"
-msgstr ""
+msgstr "Meitnerium"
 
 #: src/periodic_table_data.py:5821 src/periodic_table_data.py:5871
 #: src/periodic_table_data.py:5921 src/periodic_table_data.py:6021
@@ -2421,7 +2749,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5867
 msgid "Darmstadtium"
-msgstr ""
+msgstr "Darmstadtium"
 
 #: src/periodic_table_data.py:5881
 msgid "https://en.wikipedia.org/wiki/Darmstadtium"
@@ -2436,7 +2764,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5917
 msgid "Roentgenium"
-msgstr ""
+msgstr "Roentgenium"
 
 #: src/periodic_table_data.py:5931
 msgid "https://en.wikipedia.org/wiki/Roentgenium"
@@ -2454,7 +2782,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:5967
 msgid "Copernicium"
-msgstr ""
+msgstr "Copernicium"
 
 #: src/periodic_table_data.py:5981
 msgid "https://en.wikipedia.org/wiki/Copernicium"
@@ -2471,7 +2799,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6017
 msgid "Nihonium"
-msgstr ""
+msgstr "Nihonium"
 
 #: src/periodic_table_data.py:6031
 msgid "https://en.wikipedia.org/wiki/Ununtrium"
@@ -2487,7 +2815,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6067
 msgid "Flerovium"
-msgstr ""
+msgstr "Flerovium"
 
 #: src/periodic_table_data.py:6081
 msgid "https://en.wikipedia.org/wiki/Flerovium"
@@ -2504,7 +2832,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6117
 msgid "Moscovium"
-msgstr ""
+msgstr "Moscovium"
 
 #: src/periodic_table_data.py:6121 src/periodic_table_data.py:6171
 msgid "unknown, probably post-transition metal"
@@ -2525,7 +2853,7 @@ msgstr ""
 
 #: src/periodic_table_data.py:6167
 msgid "Livermorium"
-msgstr ""
+msgstr "Livermorium"
 
 #: src/periodic_table_data.py:6181
 msgid "https://en.wikipedia.org/wiki/Livermorium"
@@ -2565,15 +2893,15 @@ msgstr ""
 
 #: src/periodic_table_data.py:6267
 msgid "Oganesson"
-msgstr ""
+msgstr "Oganesson"
 
 #: src/periodic_table_data.py:6271
 msgid "unknown, predicted to be noble gas"
-msgstr ""
+msgstr "Unbekannt; Laut Vorhersage Edelgas"
 
 #: src/periodic_table_data.py:6281
 msgid "https://en.wikipedia.org/wiki/Oganesson"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Oganesson"
 
 #: src/periodic_table_data.py:6285
 msgid ""
@@ -2583,18 +2911,25 @@ msgid ""
 "the last one of the 7th period. Oganesson is currently the only synthetic "
 "member of group 18."
 msgstr ""
+"Oganesson ist ein chemisches Element und weist Stand 2025 die höchste "
+"nachgewiesene Ordnungszahl 118 auf. Sein Elementsymbol ist Og. Es steht im "
+"Periodensystem der Elemente aufgrund seiner Ordnungszahl in der 18. IUPAC-"
+"Gruppe bzw. in der 8. Hauptgruppe und gehört damit formal zu den Edelgasen. "
+"Ob sich Oganesson wie ein Edelgas verhält, ist unbekannt. Möglicherweise "
+"sind seine chemischen Eigenschaften gar nicht definiert, weil die Atomkerne "
+"zerfallen, bevor sich eine Elektronenkonfiguration ausbildet."
 
 #: src/periodic_table_data.py:6317
 msgid "Ununennium"
-msgstr ""
+msgstr "Ununennium"
 
 #: src/periodic_table_data.py:6321
 msgid "unknown, but predicted to be an alkali metal"
-msgstr ""
+msgstr "Unbekannt; laut Vorhersage Alkalimetall"
 
 #: src/periodic_table_data.py:6331
 msgid "https://en.wikipedia.org/wiki/Ununennium"
-msgstr ""
+msgstr "https://de.wikipedia.org/wiki/Ununennium"
 
 #: src/periodic_table_data.py:6335
 msgid ""
@@ -2605,3 +2940,18 @@ msgid ""
 "of the elements, it is expected to be an s-block element, an alkali metal, "
 "and the first element in the eighth period."
 msgstr ""
+"Ununennium ist ein derzeit hypothetisches chemisches Element mit der "
+"Ordnungszahl 119.\n"
+"\n"
+"Im Periodensystem steht es zwischen dem 118Oganesson (2006 erstmals "
+"synthetisiert) und dem hypothetischen 120Unbinilium. Das Element kommt in "
+"der Natur nicht vor, es könnte nur zukünftig durch Kernreaktion hergestellt "
+"werden.\n"
+"\n"
+"Im erweiterten Periodensystem (es liegt außerhalb des „normalen“ "
+"Periodensystems) gehört es formal zu den Alkalimetallen und zu den "
+"Transactinoiden. Der Name ist der temporäre systematische IUPAC-Name und "
+"steht für die drei Ziffern (Un-un-enn-ium) der Ordnungszahl. Des Weiteren "
+"würde mit ihm die bisher unerforschte 8. Periode beginnen. Im Periodensystem "
+"der Elemente wird erwartet, dass es ein s-Block-Element, ein Alkalimetall "
+"und das erste Element der achten Periode ist. "
