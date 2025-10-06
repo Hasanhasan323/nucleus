@@ -45,7 +45,9 @@ data = {
             "isotopes": [
                 {
                     "nucleon_count": 2,
-                    "name": _("Deuterium")
+                    "name": _("Deuterium"),
+                    "source": _("https://en.wikipedia.org/wiki/Deuterium"),
+                    "summary": _('Deuterium (hydrogen-2, symbol 2H or D, also known as heavy hydrogen) is one of two stable isotopes of hydrogen; the other is protium, or hydrogen-1, 1H. The deuterium nucleus (deuteron) contains one proton and one neutron, whereas the far more common 1H has no neutrons.\n\nThe name deuterium comes from Greek deuteros, meaning "second". American chemist Harold Urey discovered deuterium in 1931. Urey and others produced samples of heavy water in which the 2H had been highly concentrated. The discovery of deuterium won Urey a Nobel Prize in 1934.')
                 }
             ]
         },
