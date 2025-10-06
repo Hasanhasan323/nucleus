@@ -206,14 +206,16 @@ class NucleusWindow(Adw.ApplicationWindow):
     def on_isotope_chosen(self, dropdown, _pspec):
         name = self.isotope_chooser.props.selected_item.props.string
         nucleon_count = regex.findall("(\d+)", name)[0]
-        print(nucleon_count)
         data = self.isotope_chooser.element.copy()
-        for isotope in data["isotopes"]:
-            if isotope["nucleon_count"] == nucleon_count:
-                break
-        for key in isotope:
-            data[key] = isotope[key]
-        data["half-life:isotope"] = isotope["nucleon_count"]
+        if "isotopes" in data:
+            for isotope in data["isotopes"]:
+                if isotope["nucleon_count"] == nucleon_count:
+                    break
+            for key in isotope:
+                data[key] = isotope[key]
+            data["half-life:isotope"] = isotope["nucleon_count"]
+            for key in isotope:
+                data[key] = isotope[key]
         self.load_chem_info(data)
 
     def open_element_details(self, data):
@@ -224,7 +226,7 @@ class NucleusWindow(Adw.ApplicationWindow):
                 if "name" in isotope:
                     name = f"{isotope["name"]} ({isotope["nucleon_count"]})"
                 else:
-                    name = str(isotope["nucleon_count"])
+                    name = str(data["name"] + isotope["nucleon_count"])
                 isotopes.append(name)
         self.isotope_chooser.element = data
         self.isotope_chooser.set_model(isotopes)
