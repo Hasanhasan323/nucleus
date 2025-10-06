@@ -220,11 +220,11 @@ class NucleusWindow(Adw.ApplicationWindow):
 
     def open_element_details(self, data):
         isotopes = Gtk.StringList()
-        isotopes.append(f"{data["name"]} ({round(data["atomic_mass"])})")
+        isotopes.append(data["name"] + " (" + _("General") + ")")
         if "isotopes" in data:
             for isotope in data["isotopes"]:
                 if "name" in isotope:
-                    name = f"{isotope["name"]} ({isotope["nucleon_count"]})"
+                    name = f"{isotope["name"]} ({data["symbol"]}{isotope["nucleon_count"]})"
                 else:
                     name = str(data["name"] + isotope["nucleon_count"])
                 isotopes.append(name)
