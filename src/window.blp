@@ -178,7 +178,7 @@ template $NucleusWindow: Adw.ApplicationWindow {
       Adw.HeaderBar element_view_header {
         show-title: bind template.show_sidebar_title;
         // The bottom sheet takes the main window title as that's the only parent with a title so we need this title widget
-        title-widget: Adw.WindowTitle {
+        title-widget: Adw.WindowTitle sidebar_title {
           title: bind template.current_element_name;
         };
 
