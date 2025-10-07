@@ -64,7 +64,8 @@ data = {
                     "discovered_by": "Ernest Rutherford, Mark Oliphant, Paul Harteck",
                     "atomic_mass": 3.0160495,
                     "melt": 20.65,
-                    "boil": 25.05
+                    "boil": 25.05,
+                    "source": _("https://en.wikipedia.org/wiki/Tritium")
                 }
             ]
         },
