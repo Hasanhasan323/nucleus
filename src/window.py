@@ -215,8 +215,6 @@ class NucleusWindow(Adw.ApplicationWindow):
             for key in isotope:
                 data[key] = isotope[key]
             data["half-life:isotope"] = isotope["nucleon_count"]
-            for key in isotope:
-                data[key] = isotope[key]
         self.load_chem_info(data)
 
     def open_element_details(self, data):
