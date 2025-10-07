@@ -230,6 +230,10 @@ class NucleusWindow(Adw.ApplicationWindow):
                 isotopes.append(name)
         self.isotope_chooser.element = data
         self.isotope_chooser.set_model(isotopes)
+        if len(isotopes) == 1:
+            self.isotope_chooser.hide()
+        else:
+            self.isotope_chooser.show()
         self.bottom_sheet.props.open = True
         self.split_view.props.show_sidebar = True
         self.load_chem_info(data)
