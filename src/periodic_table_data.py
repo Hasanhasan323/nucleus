@@ -115,16 +115,39 @@ data = {
             "block": "s",
             "isotopes": [
                 {
-                    "nucleon_count": 4
+                    "nucleon_count": 4,
+                    "source": _("https://en.wikipedia.org/wiki/Helium-4"),
+                    "summary": _("Helium-4 (4He) is a stable isotope of the element helium. It is by far the more abundant of the two naturally occurring isotopes of helium, making up virtually all the helium on Earth. Its nucleus consists of two protons and two neutrons and is identical to an alpha particle.")
                 },
                 {
-                    "nucleon_count": 3
+                    "nucleon_count": 3,
+                    "source": _("https://en.wikipedia.org/wiki/Helium-3"),
+                    "summary": _("Helium-3 (3He) is a light, stable isotope of helium with two protons and one neutron. (In contrast, the most common isotope, helium-4, has two protons and two neutrons.) Helium-3 and hydrogen-1 are the only stable nuclides with more protons than neutrons. It was discovered in 1939. Helium-3 atoms are fermionic and become a superfluid at the temperature of 2.491 mK.")
                 },
                 {
                     "nucleon_count": 2,
                     "name": _("Diproton"),
                     "summary": _("Helium-2, 2He, is extremely unstable. Its nucleus, a diproton, consists of two protons with no neutrons. According to theoretical calculations, it would be much more stable (but still β+ decay to deuterium) if the strong force were 2% greater. Its instability is due to spin–spin interactions in the nuclear force and the Pauli exclusion principle, which states that within a given quantum system two or more identical particles with the same half-integer spins (that is, fermions) cannot simultaneously occupy the same quantum state; so 2He's two protons have opposite-aligned spins and the diproton itself has negative binding energy."),
                     "source": _("https://en.wikipedia.org/wiki/Isotopes_of_helium#Helium-2_(diproton)")
+                },
+                {
+                    "nucleon_count": 5,
+                    "source": _("https://en.wikipedia.org/wiki/Isotopes_of_helium#Helium-5"),
+                    "summary": _("Helium-5 is extremely unstable, decaying to helium-4 with a half-life of 602 yoctoseconds."),
+                    "half-life": 602,
+                    "half-life:unit": _("yoctoseconds")
+                },
+                {
+                    "nucleon_count": 6,
+                    "source": _("https://en.wikipedia.org/wiki/Isotopes_of_helium#Helium-6_and_helium-8"),
+                    "half-life": 806.9,
+                    "half-life:unit": _("milliseconds")
+                },
+                {
+                    "nucleon_count": 8,
+                    "source": _("https://en.wikipedia.org/wiki/Isotopes_of_helium#Helium-6_and_helium-8"),
+                    "half-life": 119.5,
+                    "half-life:unit": _("milliseconds")
                 }
             ]
         },
