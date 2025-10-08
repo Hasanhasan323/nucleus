@@ -212,9 +212,10 @@ class NucleusWindow(Adw.ApplicationWindow):
             for isotope in data["isotopes"]:
                 if isotope["nucleon_count"] == nucleon_count[0]:
                     break
-            empty = ["named_by", "discovered_by", "density", "molar_heat", "atomic_mass"]
+            empty = ["named_by", "discovered_by", "density", "molar_heat"]
             for key in empty:
                 data[key] = "---"
+            data["atomic_mass"] = isotope["nucleon_count"] # Needed for calculating neutrons
             for key in isotope:
                 data[key] = isotope[key]
             data["half-life:isotope"] = isotope["nucleon_count"]
