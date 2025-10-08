@@ -112,7 +112,21 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Helium-glow.jpg",
                 "attribution": "Jurii, CC BY 3.0 <https://creativecommons.org/licenses/by/3.0>, via Wikimedia Commons, source: https://images-of-elements.com/helium.php"
             },
-            "block": "s"
+            "block": "s",
+            "isotopes": [
+                {
+                    "nucleon_count": 4
+                },
+                {
+                    "nucleon_count": 3
+                },
+                {
+                    "nucleon_count": 2,
+                    "name": _("Diproton"),
+                    "summary": _("Helium-2, 2He, is extremely unstable. Its nucleus, a diproton, consists of two protons with no neutrons. According to theoretical calculations, it would be much more stable (but still β+ decay to deuterium) if the strong force were 2% greater. Its instability is due to spin–spin interactions in the nuclear force and the Pauli exclusion principle, which states that within a given quantum system two or more identical particles with the same half-integer spins (that is, fermions) cannot simultaneously occupy the same quantum state; so 2He's two protons have opposite-aligned spins and the diproton itself has negative binding energy."),
+                    "source": _("https://en.wikipedia.org/wiki/Isotopes_of_helium#Helium-2_(diproton)")
+                }
+            ]
         },
         {
             "name": _("Lithium"),
