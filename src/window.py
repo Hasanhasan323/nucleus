@@ -212,7 +212,7 @@ class NucleusWindow(Adw.ApplicationWindow):
             for isotope in data["isotopes"]:
                 if isotope["nucleon_count"] == nucleon_count[0]:
                     break
-            empty = ["named_by", "discovered_by", "density", "molar_heat"]
+            empty = ["named_by", "discovered_by", "density", "molar_heat", "atomic_mass"]
             for key in empty:
                 data[key] = "---"
             for key in isotope:
