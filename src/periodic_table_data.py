@@ -65,7 +65,7 @@ data = {
                     "atomic_mass": 3.0160495,
                     "melt": 20.65,
                     "boil": 25.05,
-                    "source": _("https://en.wikipedia.org/wiki/Tritium")
+                    "source": _("https://en.wikipedia.org/wiki/Tritium"),
                     "summary": _("Tritium (from Ancient Greek τρίτος (trítos) 'third') or hydrogen-3 (symbol T or 3H) is a rare and radioactive isotope of hydrogen with a half-life of 12.32 years. The tritium nucleus (t, sometimes called a triton) contains one proton and two neutrons, whereas the nucleus of the common isotope hydrogen-1 (protium) contains one proton and no neutrons, and that of non-radioactive hydrogen-2 (deuterium) contains one proton and one neutron. Tritium is the heaviest particle-bound isotope of hydrogen. It is one of the few nuclides with a distinct name. The use of the name hydrogen-3, though more systematic, is much less common.\n\nNaturally occurring tritium is extremely rare on Earth. The atmosphere has only trace amounts, formed by the interaction of its gases with cosmic rays. It can be produced artificially by irradiation of lithium or lithium-bearing ceramic pebbles in a nuclear reactor and is a low-abundance byproduct in normal operations of nuclear reactors.")
                 }
             ]
