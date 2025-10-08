@@ -210,7 +210,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         data = self.isotope_chooser.element.copy()
         if "isotopes" in data and nucleon_count != []:
             for isotope in data["isotopes"]:
-                if isotope["nucleon_count"] == nucleon_count[0]:
+                if isotope["nucleon_count"] == int(nucleon_count[0]):
                     break
             empty = ["named_by", "discovered_by", "density", "molar_heat"]
             for key in empty:
