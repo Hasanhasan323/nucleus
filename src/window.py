@@ -228,7 +228,7 @@ class NucleusWindow(Adw.ApplicationWindow):
                 if "name" in isotope:
                     name = f"{isotope["name"]} ({data["symbol"]}-{isotope["nucleon_count"]})"
                 else:
-                    name = str(data["name"] + "-" + isotope["nucleon_count"])
+                    name = str(data["name"] + "-" + str(isotope["nucleon_count"]))
                 isotopes.append(name)
         self.isotope_chooser.element = data
         self.isotope_chooser.set_model(isotopes)

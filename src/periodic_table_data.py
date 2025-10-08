@@ -302,7 +302,14 @@ data = {
                 "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pure_Carbon.png",
                 "attribution": "Texas Lane, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons"
             },
-            "block": "p"
+            "block": "p",
+            "isotopes": [
+                {
+                    "nucleon_count": 14,
+                    "atomic_mass": 14.003242,
+                    "half-life": 5730
+                }
+            ]
         },
         {
             "name": _("Nitrogen"),
