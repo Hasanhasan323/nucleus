@@ -344,7 +344,25 @@ data = {
                 {
                     "nucleon_count": 14,
                     "atomic_mass": 14.003242,
-                    "half-life": 5730
+                    "half-life": 5730,
+                    "source": _("https://en.wikipedia.org/wiki/Carbon-14"),
+                    "name": _("Radiocarbon"),
+                    "summary": _("Carbon-14, C-14, 14C or radiocarbon, is a radioactive isotope of carbon with an atomic nucleus containing 6 protons and 8 neutrons. Its presence in organic matter is the basis of the radiocarbon dating method pioneered by Willard Libby and colleagues (1949) to date archaeological, geological and hydrogeological samples. Carbon-14 was discovered on February 27, 1940, by Martin Kamen and Sam Ruben at the University of California Radiation Laboratory in Berkeley, California. Its existence had been suggested by Franz Kurie in 1934.")
+                },
+                {
+                    "nucleon_count": 11,
+                    "source": _("https://en.wikipedia.org/wiki/Isotopes_of_carbon#Carbon-11"),
+                    "summary": _("Carbon-11 or 11 C is a radioactive isotope of carbon that decays to boron-11 with a half-life to 20.34 minutes. This decay mainly occurs due to positron emission, with around 0.19–0.23% of decays instead occurring by electron capture.\nIt is produced by hitting nitrogen with protons of around 16.5 MeV in a cyclotron. The causes the endothermic reaction\nIt can also be produced by fragmentation of 12C by shooting high-energy 12C at a target.\n\nCarbon-11 is commonly used as a radioisotope for the radioactive labeling of molecules in positron emission tomography.")
+                },
+                {
+                    "nucleon_count": 13,
+                    "source": _("https://en.wikipedia.org/wiki/Carbon-13"),
+                    "summary": _("Carbon-13 (13C) is a natural, stable isotope of carbon with a nucleus containing six protons and seven neutrons. It constitutes about 1.07% of natural carbon and is one of the so-called environmental isotopes.")
+                },
+                {
+                    "nucleon_count": 12,
+                    "source": _("https://en.wikipedia.org/wiki/Carbon-12"),
+                    "summary": _("Carbon-12 (12C) is the most abundant of the two stable isotopes of carbon (carbon-13 being the other), amounting to 98.93% of element carbon on Earth; its abundance is due to the triple-alpha process by which it is created in stars. Carbon-12 is of particular importance in its use as the standard from which atomic masses of all nuclides are measured, thus, its atomic mass is exactly 12 daltons by definition. Carbon-12 is composed of 6 protons, 6 neutrons, and 6 electrons.")
                 }
             ]
         },
