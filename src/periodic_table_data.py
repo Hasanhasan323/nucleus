@@ -44,6 +44,13 @@ data = {
             "block": "s",
             "isotopes": [
                 {
+                    "nucleon_count": 1,
+                    "name": _("Protium"),
+                    "source": _("https://en.wikipedia.org/wiki/Isotopes_of_hydrogen#Hydrogen-1_(protium)"),
+                    "summary": _("1H (atomic mass 1.007825031898 u) is the most common hydrogen isotope, with an abundance of > 99.98%. Its nucleus consists of only a single proton, so it has the formal name protium.\n\nThe proton has never been observed to decay, so 1H is considered stable. It is the only stable nuclide with no neutrons. Some Grand Unified Theories proposed in the 1970s predict that proton decay can occur with a half-life between 1028 and 1036 years.[14] If so, then 1H (and all nuclei now believed to be stable) are only observationally stable. As of 2018, experiments have shown that the mean lifetime of the proton is > 3.6×1029 years."),
+                    "atomic_mass": 1.007825031898
+                },
+                {
                     "nucleon_count": 2,
                     "name": _("Deuterium"),
                     "symbol": "D",
