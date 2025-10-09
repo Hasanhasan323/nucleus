@@ -214,7 +214,7 @@ class NucleusWindow(Adw.ApplicationWindow):
                     break
             empty = ["named_by", "discovered_by", "density", "molar_heat"]
             for key in empty:
-                data[key] = "---"
+                data[key] = None
             data["atomic_mass"] = isotope["nucleon_count"] # Needed for calculating neutrons
             for key in isotope:
                 data[key] = isotope[key]
