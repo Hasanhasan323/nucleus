@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-24 12:27+0200\n"
+"POT-Creation-Date: 2025-10-10 07:17+0300\n"
 "PO-Revision-Date: 2025-08-23 12:25+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Gtranslator 49.0\n"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
 msgid "Nucleus"
 msgstr "Nucleus"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
 msgid "periodic;table;elements;chemistry;"
 msgstr "Periodensystem;Elemente;Chemie;Atom"
 
@@ -34,8 +34,9 @@ msgid "Browse the chemical elements"
 msgstr "Durchsuche die chemischen Elemente"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
+#, fuzzy
 msgid ""
-"Nuclues gives you the ability to view the periodic table of the elements, as "
+"Nucleus gives you the ability to view the periodic table of the elements, as "
 "well as a variety of properties for each element, some with a visual "
 "representation. There is also search functionality which gives you the "
 "elements in a list for efficient viewing"
@@ -299,7 +300,6 @@ msgid "https://en.wikipedia.org/wiki/Hydrogen"
 msgstr "https://de.wikipedia.org/wiki/Wasserstoff"
 
 #: src/periodic_table_data.py:22
-#, python-format
 msgid ""
 "Hydrogen is a chemical element with chemical symbol H and atomic number 1. "
 "With an atomic weight of 1.00794 u, hydrogen is the lightest element on the "
@@ -1555,8 +1555,8 @@ msgstr ""
 
 #: src/periodic_table_data.py:2677
 msgid ""
-"Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, Latin:"
-"argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or "
+"Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, "
+"Latin:argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or "
 "\"shining\") and atomic number 47. A soft, white, lustrous transition metal, "
 "it possesses the highest electrical conductivity, thermal conductivity and "
 "reflectivity of any metal. The metal occurs naturally in its pure, free form "
