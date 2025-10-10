@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-24 12:27+0200\n"
+"POT-Creation-Date: 2025-10-10 07:17+0300\n"
 "PO-Revision-Date: 2025-08-08 20:52-0300\n"
 "Last-Translator: John peter sa <johnppetersa@gmail.com>\n"
 "Language-Team: \n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.6\n"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
 msgid "Nucleus"
 msgstr "Núcleo"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
 msgid "periodic;table;elements;chemistry;"
 msgstr "periódico; tabela; elementos; química;"
 
@@ -32,8 +32,9 @@ msgid "Browse the chemical elements"
 msgstr "Navegue pelos elementos químicos"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
+#, fuzzy
 msgid ""
-"Nuclues gives you the ability to view the periodic table of the elements, as "
+"Nucleus gives you the ability to view the periodic table of the elements, as "
 "well as a variety of properties for each element, some with a visual "
 "representation. There is also search functionality which gives you the "
 "elements in a list for efficient viewing"
@@ -304,7 +305,6 @@ msgid "https://en.wikipedia.org/wiki/Hydrogen"
 msgstr ""
 
 #: src/periodic_table_data.py:22
-#, python-format
 msgid ""
 "Hydrogen is a chemical element with chemical symbol H and atomic number 1. "
 "With an atomic weight of 1.00794 u, hydrogen is the lightest element on the "
@@ -1282,8 +1282,8 @@ msgstr ""
 
 #: src/periodic_table_data.py:2677
 msgid ""
-"Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, Latin:"
-"argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or "
+"Silver is a chemical element with symbol Ag (Greek:άργυρος árguros, "
+"Latin:argentum, both from the Indo-European root *h₂erǵ- for \"grey\" or "
 "\"shining\") and atomic number 47. A soft, white, lustrous transition metal, "
 "it possesses the highest electrical conductivity, thermal conductivity and "
 "reflectivity of any metal. The metal occurs naturally in its pure, free form "
