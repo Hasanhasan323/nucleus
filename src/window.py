@@ -226,11 +226,12 @@ class NucleusWindow(Adw.ApplicationWindow):
         isotopes.append(data["name"] + " (" + _("General") + ")")
         if "isotopes" in data:
             for isotope in data["isotopes"]:
-                if "name" in isotope:
-                    name = f"{isotope["name"]} ({data["symbol"]}-{isotope["nucleon_count"]})"
-                else:
-                    name = str(data["name"] + "-" + str(isotope["nucleon_count"]))
-                isotopes.append(name)
+                if "hide" not in isotope:
+                    if "name" in isotope:
+                        name = f"{isotope["name"]} ({data["symbol"]}-{isotope["nucleon_count"]})"
+                    else:
+                        name = str(data["name"] + "-" + str(isotope["nucleon_count"]))
+                    isotopes.append(name)
         self.isotope_chooser.element = data
         self.isotope_chooser.set_model(isotopes)
         if len(isotopes) == 1:
