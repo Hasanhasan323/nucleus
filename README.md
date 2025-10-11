@@ -16,6 +16,12 @@
 1. Clone the repository
 2. Press play in GNOME Builder
 
+# Contributing
+## Translating
+You can translate Nucleus on [Weblate](https://translate.codeberg.org/projects/nucleus/nucleus/)
+
+[![Translation status](https://translate.codeberg.org/widget/nucleus/multi-auto.svg)](https://translate.codeberg.org/engage/nucleus/)
+
 # Credits
 Periodic table data JSON provided by Bowserinator at https://github.com/Bowserinator/Periodic-Table-JSON
 
