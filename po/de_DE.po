@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-10 07:17+0300\n"
-"PO-Revision-Date: 2025-10-11 12:09+0000\n"
+"PO-Revision-Date: 2025-10-12 11:05+0000\n"
 "Last-Translator: ostfriese4 <ostfriese4@noreply.codeberg.org>\n"
 "Language-Team: German <https://translate.codeberg.org/projects/nucleus/"
 "nucleus/de/>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13.2\n"
+"X-Generator: Weblate 5.13.3\n"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
@@ -54,12 +54,16 @@ msgstr ""
 msgid ""
 "Main page containing the periodic table and a sidebar with element properties"
 msgstr ""
+"Die Hauptseite mit dem Periodensystem und einer Seitenliste mit "
+"Elementeigenschaften"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:37
 msgid ""
 "Search page containing a list of elements and the sidebar with more "
 "properties"
 msgstr ""
+"Die Suche mit einer Liste von Elementen und einer Seitenleiste mit mehr "
+"Elementeigenschaften"
 
 #. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
 #: src/main.py:55
