@@ -4,7 +4,7 @@ gnome = import('gnome')
 
 blueprints = custom_target('blueprints',
   input: files(
-    'gtk/help-overlay.blp',
+    'gtk/shortcuts-dialog.blp',
     'window.blp',
     'ui/grid-card.blp',
     'ui/element-info.blp',

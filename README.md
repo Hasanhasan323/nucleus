@@ -4,6 +4,10 @@
   # Nucleus
 
   Browse the chemical elements
+
+  [![Ceasefire Now](https://badge.techforpalestine.org/default)](https://techforpalestine.org/learn-more)
+  
+  [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
   
   <img src="data/screenshots/1.png">
 </div>
@@ -11,6 +15,12 @@
 # Building instructions
 1. Clone the repository
 2. Press play in GNOME Builder
+
+# Contributing
+## Translating
+You can translate Nucleus on [Weblate](https://translate.codeberg.org/projects/nucleus/nucleus/)
+
+[![Translation status](https://translate.codeberg.org/widget/nucleus/multi-auto.svg)](https://translate.codeberg.org/engage/nucleus/)
 
 # Credits
 Periodic table data JSON provided by Bowserinator at https://github.com/Bowserinator/Periodic-Table-JSON

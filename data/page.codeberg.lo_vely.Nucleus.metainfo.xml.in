@@ -7,7 +7,7 @@
   <name>Nucleus</name>
   <summary>Browse the chemical elements</summary>
   <description>
-    <p>Nuclues gives you the ability to view the periodic table of the elements, as well as a variety of properties for each element, some with a visual representation. There is also search functionality which gives you the elements in a list for efficient viewing</p>
+    <p>Nucleus gives you the ability to view the periodic table of the elements, as well as a variety of properties for each element, some with a visual representation. There is also search functionality which gives you the elements in a list for efficient viewing</p>
   </description>
 
   <developer id="page.codeberg.lo_vely">
@@ -21,6 +21,16 @@
   <translation type="gettext">nucleus</translation>
   <launchable type="desktop-id">page.codeberg.lo_vely.Nucleus.desktop</launchable>
   <content_rating type="oars-1.1" />
+
+  <recommends>
+    <display_length compare="ge">360</display_length>
+  </recommends>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
 
   <branding>
     <color type="primary" scheme_preference="light">#99c1f1</color>
