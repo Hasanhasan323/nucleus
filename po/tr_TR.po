@@ -3200,6 +3200,3 @@ msgstr ""
 "Ununenniyum ve Uue, kalıcı bir ad belirlenene kadar IUPAC tarafından verilen "
 "geçici sistematik ad ve semboldür. Periyodik tabloda s-blokta yer alması, "
 "bir alkali metal ve sekizinci periyodun ilk elementi olması beklenmektedir."
-
-#~ msgid "Lo"
-#~ msgstr "Lo"

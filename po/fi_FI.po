@@ -2687,6 +2687,3 @@ msgid ""
 "of the elements, it is expected to be an s-block element, an alkali metal, "
 "and the first element in the eighth period."
 msgstr ""
-
-#~ msgid "Lo"
-#~ msgstr "Lo"
