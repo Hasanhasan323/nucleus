@@ -17,7 +17,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-import gi, json
+import gi
 from gi.repository import Gtk
 
 

@@ -17,7 +17,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-import gi, json
+import gi
 import re as regex
 from gi.repository import Adw, Gtk, Gio, GObject
 
@@ -188,13 +188,13 @@ class NucleusWindow(Adw.ApplicationWindow):
 
 
     def on_bottom_sheet_open_changed(self, _x, _y):
-        if self.bottom_sheet.props.open == False:
+        if not self.bottom_sheet.props.open:
             self.close_element_details()
 
 
     @Gtk.Template.Callback()
     def close_element_details(self, _clicked_button=None):
-        if not self.last_selected_element == None:
+        if self.last_selected_element is not None:
             self.last_selected_element.props.active = False
             self.last_selected_element.grab_focus()
 
@@ -209,7 +209,7 @@ class NucleusWindow(Adw.ApplicationWindow):
 
 
     def on_grid_card_clicked(self, button, data):
-        if self.last_selected_element == None:
+        if self.last_selected_element is None:
             self.last_selected_element = button
 
         if button != self.last_selected_element:
@@ -219,7 +219,7 @@ class NucleusWindow(Adw.ApplicationWindow):
             self.open_element_details(data)
 
         elif button == self.last_selected_element:
-            if self.split_view.props.show_sidebar == False:
+            if not self.split_view.props.show_sidebar:
                 self.open_element_details(data)
             else:
                 self.close_element_details()
@@ -232,7 +232,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         info.electron_shell_row.connect("activated", self._present_shell_dialog, data)
         self.current_element_name = data['name']
 
-        if self.close_sidebar_button.props.visible == True:
+        if self.close_sidebar_button.props.visible:
             self.close_sidebar_button.grab_focus()
 
         self.sidebar_scrolled_window.props.child = info

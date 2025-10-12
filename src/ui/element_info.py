@@ -93,12 +93,12 @@ class NucleusElementInfo(Gtk.Box):
         self.element_property.props.label = data['category'].capitalize()
         get_category_color(self.element_card, data['category'], activatable=False)
 
-        if not data['cpk-hex'] is None:
+        if data['cpk-hex'] is not None:
             self.cpk_color_row.props.subtitle = f"#{data['cpk-hex']}"
             self.cpk_color_row.props.sensitive = True
 
             css_provider = Gtk.CssProvider()
-            thing = css_provider.load_from_string(f".cpk-color {{background: #{data['cpk-hex']};}}")
+            css_provider.load_from_string(f".cpk-color {{background: #{data['cpk-hex']};}}")
             self.cpk_color_preview.get_style_context().add_provider(
                 css_provider,
                 Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION
@@ -164,7 +164,7 @@ class NucleusElementInfo(Gtk.Box):
 
         if 'unit' in property:
             if self.data['phase'] == 'Gas' and property['property_name'] == 'density':
-                row.props.subtitle += f" g/L"
+                row.props.subtitle += " g/L"
             else:
                 row.props.subtitle += f" {property['unit']}"
 
