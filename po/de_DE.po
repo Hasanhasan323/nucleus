@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-10 07:17+0300\n"
+"POT-Creation-Date: 2025-10-11 17:07+0200\n"
 "PO-Revision-Date: 2025-08-23 12:25+0200\n"
 "Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
 "Language-Team: German\n"
@@ -46,16 +46,12 @@ msgstr ""
 "ermöglicht Elemente zu finden, oder auf kleinen Bildschirmen als Ersatz für "
 "das Periodensystem dienen kann."
 
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
-msgid "Lo"
-msgstr ""
-
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:33
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:43
 msgid ""
 "Main page containing the periodic table and a sidebar with element properties"
 msgstr ""
 
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:37
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:47
 msgid ""
 "Search page containing a list of elements and the sidebar with more "
 "properties"

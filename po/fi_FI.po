@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-09-24 12:27+0200\n"
+"POT-Creation-Date: 2025-10-11 17:07+0200\n"
 "PO-Revision-Date: 2025-10-09 20:03+0300\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos+l10n@iki.fi>\n"
 "Language-Team: \n"
@@ -18,12 +18,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.7\n"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
 msgid "Nucleus"
 msgstr "Nucleus"
 
-#: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
+#: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
 msgid "periodic;table;elements;chemistry;"
 msgstr "periodic;table;elements;chemistry;kemia;elementit;alkuaineet;jaksollinen;"
 
@@ -32,8 +32,9 @@ msgid "Browse the chemical elements"
 msgstr "Selaa alkuaineita"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
+#, fuzzy
 msgid ""
-"Nuclues gives you the ability to view the periodic table of the elements, as "
+"Nucleus gives you the ability to view the periodic table of the elements, as "
 "well as a variety of properties for each element, some with a visual "
 "representation. There is also search functionality which gives you the "
 "elements in a list for efficient viewing"
@@ -43,18 +44,14 @@ msgstr ""
 "visuaalisella esityksellä. Lisäksi sovelluksessa on hakutoiminto, joka "
 "listaa alkuaineet selaamista varten"
 
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
-msgid "Lo"
-msgstr "Lo"
-
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:33
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:43
 msgid ""
 "Main page containing the periodic table and a sidebar with element properties"
 msgstr ""
 "Päänäkymä sisältäen jaksollisen järjestelmän ja sivupalkin alkuaineen "
 "ominaisuuksilla"
 
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:37
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:47
 msgid ""
 "Search page containing a list of elements and the sidebar with more "
 "properties"
@@ -301,7 +298,6 @@ msgid "https://en.wikipedia.org/wiki/Hydrogen"
 msgstr "https://fi.wikipedia.org/wiki/Vety"
 
 #: src/periodic_table_data.py:22
-#, python-format
 msgid ""
 "Hydrogen is a chemical element with chemical symbol H and atomic number 1. "
 "With an atomic weight of 1.00794 u, hydrogen is the lightest element on the "
