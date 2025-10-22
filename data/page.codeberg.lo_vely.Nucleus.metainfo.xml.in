@@ -49,6 +49,29 @@
   </screenshots>
 
   <releases>
+    <release version="2" date="2025-10-22">
+      <description translate="no">
+        <p>This update brings translation support for Nucleus and a few minor additions and tweaks.</p>
+        <ul>
+          <li>Added a search shortcut</li>
+          <li>Added a status page for when no results were found in the search page</li>
+          <li>Electron shell dialog is now sized dynamically instead of being fixed</li>
+          <li>Fixed Named by property for Vanadium, Cadmium and Promethium</li>
+          <li>Added support for radioactivity</li>
+          <li>Moved Lu/Lr in the d-block</li>
+          <li>Made it possible to search for element symbols</li>
+          <li>Capitalized row titles in element info</li>
+          <li>Updated to GNOME 49 runtime</li>
+          <li>Ported to the new shortcuts dialog</li>
+
+          <li>Added Brazil Portuguese translation</li>
+          <li>Added Turkish translation</li>
+          <li>Added German translation</li>
+          <li>Added Finnish translation</li>
+        </ul>
+      </description>
+    </release>
+
     <release version="1" date="2025-07-28">
       <description translate="no">
         <p>Initial release!</p>
