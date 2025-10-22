@@ -48,7 +48,8 @@ class NucleusApplication(Adw.Application):
 
     def on_about_action(self, *args):
         about = Adw.AboutDialog.new_from_appdata(
-            "/page/codeberg/lo_vely/Nucleus/page.codeberg.lo_vely.Nucleus.metainfo.xml"
+            "/page/codeberg/lo_vely/Nucleus/page.codeberg.lo_vely.Nucleus.metainfo.xml",
+            "2"
         )
         about.set_copyright("© 2024 Lo")
         # Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
