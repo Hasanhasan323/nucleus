@@ -54,6 +54,12 @@ class NucleusApplication(Adw.Application):
         about.set_copyright("© 2024 Lo")
         # Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
         about.set_translator_credits(_('translator-credits'))
+        about.add_legal_section(
+            _("Data"),
+            _("Chemistry data provided by Wikipedia"),
+            Gtk.License.CUSTOM,
+            _("Licensed under Attribution-ShareAlike 4.0 International \n<a href='https://creativecommons.org/licenses/by-sa/4.0/'>https://creativecommons.org/licenses/by-sa/4.0/</a>"),
+        )
         about.present(self.props.active_window)
 
 
