@@ -9,16 +9,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-10-11 17:07+0200\n"
-"PO-Revision-Date: 2025-08-23 12:25+0200\n"
-"Last-Translator: Jonas Harer <jonas.harer@icloud.com>\n"
-"Language-Team: German\n"
-"Language: de\n"
+"POT-Creation-Date: 2025-10-10 07:17+0300\n"
+"PO-Revision-Date: 2026-02-25 12:56+0000\n"
+"Last-Translator: ostfriese4 <ostfriese4@noreply.codeberg.org>\n"
+"Language-Team: German <https://translate.codeberg.org/projects/nucleus/"
+"nucleus/de/>\n"
+"Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 49.0\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.15.2\n"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
@@ -27,14 +28,13 @@ msgstr "Nucleus"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:8
 msgid "periodic;table;elements;chemistry;"
-msgstr "Periodensystem;Elemente;Chemie;Atom"
+msgstr "Periodensystem;Elemente;Chemie;Atom;"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
 msgid "Browse the chemical elements"
 msgstr "Durchsuche die chemischen Elemente"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:10
-#, fuzzy
 msgid ""
 "Nucleus gives you the ability to view the periodic table of the elements, as "
 "well as a variety of properties for each element, some with a visual "
@@ -44,18 +44,26 @@ msgstr ""
 "Nucleus zeigt das Periodensystem der Elemente und verschiedene Eigenschaften "
 "der Elemente, teils auch visuell, an. Weiterhin gibt es eine Suche, die es "
 "ermöglicht Elemente zu finden, oder auf kleinen Bildschirmen als Ersatz für "
-"das Periodensystem dienen kann."
+"das Periodensystem dienen kann"
 
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:43
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:14
+msgid "Lo"
+msgstr ""
+
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:33
 msgid ""
 "Main page containing the periodic table and a sidebar with element properties"
 msgstr ""
+"Die Hauptseite mit dem Periodensystem und einer Seitenliste mit "
+"Elementeigenschaften"
 
-#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:47
+#: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:37
 msgid ""
 "Search page containing a list of elements and the sidebar with more "
 "properties"
 msgstr ""
+"Die Suche mit einer Liste von Elementen und einer Seitenleiste mit mehr "
+"Elementeigenschaften"
 
 #. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
 #: src/main.py:55
@@ -148,7 +156,7 @@ msgstr "Andere Eigenschaften"
 
 #: src/ui/element-info.blp:143
 msgid "CPK Color"
-msgstr ""
+msgstr "CPK Farbe"
 
 #: src/ui/element_info.py:110
 msgid "Summary"
@@ -713,7 +721,7 @@ msgstr ""
 "Silicium ist ein klassisches Halbmetall, weist daher sowohl Eigenschaften "
 "von Metallen als auch von Nichtmetallen auf und ist ein Elementhalbleiter. "
 "Reines, elementares Silicium besitzt eine grau-schwarze Farbe und weist "
-"einen typisch metallischen, oftmals bronzenen bis bläulichen Glanz auf. "
+"einen typisch metallischen, oftmals bronzenen bis bläulichen Glanz auf."
 
 #: src/periodic_table_data.py:713
 msgid "Phosphorus"
@@ -1083,8 +1091,8 @@ msgid ""
 "number 26. It is a metal in the first transition series. It is by mass the "
 "most common element on Earth, forming much of Earth's outer and inner core."
 msgstr ""
-"Eisen ist ein chemisches Element mit dem Symbol Fe (für lateinisch ferrum "
-"‚Eisen‘) und der Ordnungszahl 26. Es gehört zu den Übergangsmetallen, die im "
+"Eisen ist ein chemisches Element mit dem Symbol Fe (für lateinisch ferrum ‚"
+"Eisen‘) und der Ordnungszahl 26. Es gehört zu den Übergangsmetallen, die im "
 "Periodensystem die 8. Nebengruppe (Eisen-Platin-Gruppe), nach der neuen "
 "IUPAC­-Zählung die Gruppe 8 (Eisengruppe) bilden. Eisen ist, auf den "
 "Massenanteil (ppmw) bezogen, nach Sauerstoff, Silicium und Aluminium das "
