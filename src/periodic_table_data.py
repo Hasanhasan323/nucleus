@@ -6317,7 +6317,7 @@ data = {
             "name": _("Ununennium"),
             "appearance": None,
             "atomic_mass": 315,
-            "boil": 630,
+            "boil": 903,
             "category": _("unknown, but predicted to be an alkali metal"),
             "density": 3,
             "discovered_by": "GSI Helmholtz Centre for Heavy Ion Research",
@@ -6351,8 +6351,11 @@ data = {
             "electron_configuration": "1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p6 8s1",
             "electron_configuration_semantic": "*[Uuo] 8s1",
             "electron_affinity": 63.87,
-            "electronegativity_pauling": None,
-            "ionization_energies": [],
+            "electronegativity_pauling": 0.86,
+            "ionization_energies": [
+                463.1,
+                1698.1
+            ],
             "cpk-hex": None,
             "image":{
                 "title": "No Image Found",
