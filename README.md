@@ -16,12 +16,6 @@
 1. Clone the repository
 2. Press play in GNOME Builder
 
-# Contributing
-## Translating
-You can translate Nucleus on [Weblate](https://translate.codeberg.org/projects/nucleus/nucleus/)
-
-[![Translation status](https://translate.codeberg.org/widget/nucleus/multi-auto.svg)](https://translate.codeberg.org/engage/nucleus/)
-
 # Credits
 Nucleus uses a modified version of https://github.com/Bowserinator/Periodic-Table-JSON by Bowserinator which is licensed under [Creative Commons Attribution-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0). Nucleus also uses Wikipedia text which is licensed under [Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
 
