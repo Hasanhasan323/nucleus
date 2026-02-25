@@ -8,15 +8,17 @@ msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-10-11 17:07+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-02-25 13:19+0000\n"
+"Last-Translator: lo-vely <lo-vely@noreply.codeberg.org>\n"
+"Language-Team: Romanian <https://translate.codeberg.org/projects/nucleus/"
+"nucleus/ro/>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
+"X-Generator: Weblate 5.15.2\n"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:2
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
@@ -61,7 +63,7 @@ msgstr ""
 
 #: src/window.blp:79
 msgid "About Nucleus"
-msgstr ""
+msgstr "Despre Nucleu"
 
 #: src/window.blp:93
 msgid "Search elements"
