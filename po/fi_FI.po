@@ -3,20 +3,21 @@
 # This file is distributed under the same license as the nucleus package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: nucleus\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-09-24 12:27+0200\n"
-"PO-Revision-Date: 2025-10-09 20:03+0300\n"
-"Last-Translator: Jiri Grönroos <jiri.gronroos+l10n@iki.fi>\n"
-"Language-Team: \n"
-"Language: fi\n"
+"PO-Revision-Date: 2026-02-25 12:56+0000\n"
+"Last-Translator: Anonymous <anonymous@noreply.codeberg.org>\n"
+"Language-Team: Finnish <https://translate.codeberg.org/projects/nucleus/"
+"nucleus/fi/>\n"
+"Language: fi_FI\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.7\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.15.2\n"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:3
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:7 src/window.blp:5
@@ -25,7 +26,8 @@ msgstr "Nucleus"
 
 #: data/page.codeberg.lo_vely.Nucleus.desktop.in:9
 msgid "periodic;table;elements;chemistry;"
-msgstr "periodic;table;elements;chemistry;kemia;elementit;alkuaineet;jaksollinen;"
+msgstr ""
+"periodic;table;elements;chemistry;kemia;elementit;alkuaineet;jaksollinen;"
 
 #: data/page.codeberg.lo_vely.Nucleus.metainfo.xml.in:8
 msgid "Browse the chemical elements"
