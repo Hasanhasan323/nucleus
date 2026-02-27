@@ -9,7 +9,7 @@
   
   [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
 
-  <a href='https://flathub.org/apps/org.gimp.GIMP'>
+  <a href='https://flathub.orghttps://flathub.org/en/apps/page.codeberg.lo_vely.Nucleus/apps/page.codeberg.lo_vely.Nucleus'>
     <img width='240' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
   </a>
   
