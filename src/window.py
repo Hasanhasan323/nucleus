@@ -100,7 +100,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         for number in range(1, 19):
             self.periodic_table.attach(
                 child=Gtk.Label(
-                    label=number,
+                    label=str(number),
                     margin_bottom=6,
                     css_classes=['dimmed']
                 ),
@@ -113,7 +113,7 @@ class NucleusWindow(Adw.ApplicationWindow):
         for number in range(1, 9):
             self.periodic_table.attach(
                 child=Gtk.Label(
-                    label=number,
+                    label=str(number),
                     margin_end=6,
                     css_classes=['dimmed']
                 ),
