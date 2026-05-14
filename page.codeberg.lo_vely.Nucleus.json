@@ -1,7 +1,7 @@
 {
     "id" : "page.codeberg.lo_vely.Nucleus",
     "runtime" : "org.gnome.Platform",
-    "runtime-version" : "49",
+    "runtime-version" : "50",
     "sdk" : "org.gnome.Sdk",
     "command" : "nucleus",
     "finish-args" : [
